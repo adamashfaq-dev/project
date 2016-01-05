@@ -1,0 +1,1 @@
+Commit at 2016-01-05T09:25:51 - Clean up unused variables
