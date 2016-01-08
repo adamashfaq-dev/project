@@ -3,3 +3,4 @@ Commit at 2016-01-05T09:18:51 - Clean up unused variables
 Commit at 2016-01-05T03:33:18 - Update README with setup instructions
 Commit at 2016-01-06T01:03:39 - Clean up unused variables
 Commit at 2016-01-06T23:16:17 - Add unit tests for core module
+Commit at 2016-01-08T01:23:20 - Merge branch 'feature/update'
