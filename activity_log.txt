@@ -8190,3 +8190,4 @@ Commit at 2016-01-07T06:02:56 - Fix broken link in documentation
 Commit at 2016-01-06T20:26:22 - Fix broken link in documentation
 Commit at 2016-01-07T22:54:39 - Update project dependencies
 Commit at 2016-01-09T01:00:01 - Initial commit for new module
+Commit at 2016-01-08T21:09:34 - Patch security vulnerability
