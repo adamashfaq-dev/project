@@ -9,3 +9,4 @@ Commit at 2016-01-12T03:08:04 - Patch security vulnerability
 Commit at 2016-01-14T03:26:15 - Merge branch 'feature/update'
 Commit at 2016-01-13T23:40:56 - Clean up unused variables
 Commit at 2016-01-13T23:16:45 - Fix edge case in data parsing
+Commit at 2016-01-13T19:40:15 - Fix broken link in documentation
