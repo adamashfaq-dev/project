@@ -12,3 +12,4 @@ Commit at 2016-01-13T23:16:45 - Fix edge case in data parsing
 Commit at 2016-01-13T19:40:15 - Fix broken link in documentation
 Commit at 2016-01-14T00:38:10 - Update README with setup instructions
 Commit at 2016-01-14T19:10:51 - Patch security vulnerability
+Commit at 2016-01-14T20:37:43 - Improve UI spacing and layout
