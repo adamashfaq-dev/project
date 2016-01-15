@@ -8206,3 +8206,4 @@ Commit at 2016-01-13T20:24:20 - Patch security vulnerability
 Commit at 2016-01-14T03:46:05 - Revert previous change
 Commit at 2016-01-14T00:33:52 - Patch security vulnerability
 Commit at 2016-01-14T01:23:31 - Hotfix for null reference bug
+Commit at 2016-01-14T19:02:50 - Update README with setup instructions
