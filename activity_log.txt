@@ -22,3 +22,4 @@ Commit at 2016-01-16T02:19:03 - Add unit tests for core module
 Commit at 2016-01-16T06:06:52 - Fix broken link in documentation
 Commit at 2016-01-16T01:28:51 - Optimize query performance
 Commit at 2016-01-18T19:47:14 - Merge branch 'feature/update'
+Commit at 2016-01-18T21:11:29 - Merge branch 'feature/update'
