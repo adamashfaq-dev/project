@@ -8217,3 +8217,4 @@ Commit at 2016-01-17T22:44:56 - Initial commit for new module
 Commit at 2016-01-18T08:09:09 - Minor typo fixes
 Commit at 2016-01-21T02:41:44 - Improve UI spacing and layout
 Commit at 2016-01-20T23:14:05 - Optimize query performance
+Commit at 2016-01-21T01:25:48 - Hotfix for null reference bug
