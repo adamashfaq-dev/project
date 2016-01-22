@@ -8219,3 +8219,4 @@ Commit at 2016-01-21T02:41:44 - Improve UI spacing and layout
 Commit at 2016-01-20T23:14:05 - Optimize query performance
 Commit at 2016-01-21T01:25:48 - Hotfix for null reference bug
 Commit at 2016-01-21T21:32:00 - Clean up unused variables
+Commit at 2016-01-22T00:32:01 - Fix broken link in documentation
