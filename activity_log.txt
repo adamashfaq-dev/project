@@ -8222,3 +8222,4 @@ Commit at 2016-01-21T21:32:00 - Clean up unused variables
 Commit at 2016-01-22T00:32:01 - Fix broken link in documentation
 Commit at 2016-01-23T06:23:02 - Implement error handling middleware
 Commit at 2016-01-23T08:39:58 - Fix broken link in documentation
+Commit at 2016-01-23T02:49:55 - Revert previous change
