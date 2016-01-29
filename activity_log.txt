@@ -49,3 +49,4 @@ Commit at 2016-01-27T00:12:15 - Implement error handling middleware
 Commit at 2016-01-27T01:42:38 - Patch security vulnerability
 Commit at 2016-01-27T22:09:34 - Fix edge case in data parsing
 Commit at 2016-01-29T01:09:38 - Clean up unused variables
+Commit at 2016-01-29T02:51:33 - Update README with setup instructions
