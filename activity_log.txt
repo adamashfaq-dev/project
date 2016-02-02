@@ -8230,3 +8230,4 @@ Commit at 2016-01-27T20:38:11 - Update CI/CD pipeline config
 Commit at 2016-01-29T02:14:26 - Hotfix for null reference bug
 Commit at 2016-01-30T01:54:42 - Add unit tests for core module
 Commit at 2016-01-30T19:44:53 - WIP: experimenting with new layout
+Commit at 2016-02-02T02:47:27 - Fix broken link in documentation
