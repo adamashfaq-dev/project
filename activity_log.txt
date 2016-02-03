@@ -8232,3 +8232,4 @@ Commit at 2016-01-30T01:54:42 - Add unit tests for core module
 Commit at 2016-01-30T19:44:53 - WIP: experimenting with new layout
 Commit at 2016-02-02T02:47:27 - Fix broken link in documentation
 Commit at 2016-02-03T00:54:11 - Hotfix for null reference bug
+Commit at 2016-02-02T20:34:11 - Implement error handling middleware
