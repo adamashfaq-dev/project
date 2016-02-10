@@ -67,3 +67,4 @@ Commit at 2016-02-08T19:38:27 - Add unit tests for core module
 Commit at 2016-02-09T19:58:14 - Hotfix for null reference bug
 Commit at 2016-02-09T20:43:16 - WIP: experimenting with new layout
 Commit at 2016-02-09T21:29:48 - Add unit tests for core module
+Commit at 2016-02-09T19:30:43 - Revert previous change
