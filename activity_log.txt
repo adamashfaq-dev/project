@@ -64,3 +64,4 @@ Commit at 2016-02-06T02:55:08 - Hotfix for null reference bug
 Commit at 2016-02-08T21:15:57 - Refactor component architecture
 Commit at 2016-02-09T02:46:19 - Patch security vulnerability
 Commit at 2016-02-08T19:38:27 - Add unit tests for core module
+Commit at 2016-02-09T19:58:14 - Hotfix for null reference bug
