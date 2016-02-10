@@ -8240,3 +8240,4 @@ Commit at 2016-02-06T03:50:25 - Revert previous change
 Commit at 2016-02-09T02:41:23 - Clean up unused variables
 Commit at 2016-02-08T20:04:26 - Initial commit for new module
 Commit at 2016-02-09T21:06:12 - Update project dependencies
+Commit at 2016-02-09T19:26:04 - Hotfix for null reference bug
