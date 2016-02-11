@@ -8243,3 +8243,4 @@ Commit at 2016-02-09T21:06:12 - Update project dependencies
 Commit at 2016-02-09T19:26:04 - Hotfix for null reference bug
 Commit at 2016-02-11T06:26:30 - Implement error handling middleware
 Commit at 2016-02-11T09:57:35 - Implement error handling middleware
+Commit at 2016-02-11T06:53:02 - Revert previous change
