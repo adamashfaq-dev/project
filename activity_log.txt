@@ -8247,3 +8247,4 @@ Commit at 2016-02-11T06:53:02 - Revert previous change
 Commit at 2016-02-10T21:46:37 - Implement error handling middleware
 Commit at 2016-02-11T08:08:11 - Implement error handling middleware
 Commit at 2016-02-11T03:47:35 - Merge branch 'feature/update'
+Commit at 2016-02-11T19:16:09 - Minor typo fixes
