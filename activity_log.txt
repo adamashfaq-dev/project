@@ -8256,3 +8256,4 @@ Commit at 2016-02-12T19:20:56 - WIP: experimenting with new layout
 Commit at 2016-02-12T21:09:55 - Hotfix for null reference bug
 Commit at 2016-02-15T20:37:37 - Refactor component architecture
 Commit at 2016-02-16T03:46:49 - Update project dependencies
+Commit at 2016-02-15T20:29:41 - Hotfix for null reference bug
