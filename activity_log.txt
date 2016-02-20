@@ -8266,3 +8266,4 @@ Commit at 2016-02-18T20:04:52 - Add unit tests for core module
 Commit at 2016-02-18T20:45:29 - Hotfix for null reference bug
 Commit at 2016-02-19T03:07:00 - Update CI/CD pipeline config
 Commit at 2016-02-19T00:07:06 - Hotfix for null reference bug
+Commit at 2016-02-20T02:50:30 - Implement error handling middleware
