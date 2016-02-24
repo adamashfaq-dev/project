@@ -103,3 +103,4 @@ Commit at 2016-02-23T08:23:26 - Update project dependencies
 Commit at 2016-02-23T00:46:44 - Add unit tests for core module
 Commit at 2016-02-22T19:59:19 - Add unit tests for core module
 Commit at 2016-02-22T19:20:56 - Update project dependencies
+Commit at 2016-02-24T01:15:44 - Hotfix for null reference bug
