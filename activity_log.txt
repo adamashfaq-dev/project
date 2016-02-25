@@ -107,3 +107,4 @@ Commit at 2016-02-24T01:15:44 - Hotfix for null reference bug
 Commit at 2016-02-23T22:05:08 - Fix broken link in documentation
 Commit at 2016-02-23T20:00:37 - Refactor component architecture
 Commit at 2016-02-24T20:26:48 - WIP: experimenting with new layout
+Commit at 2016-02-25T06:03:47 - Patch security vulnerability
