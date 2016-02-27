@@ -8278,3 +8278,4 @@ Commit at 2016-02-23T21:33:57 - Fix broken link in documentation
 Commit at 2016-02-26T02:11:46 - Fix edge case in data parsing
 Commit at 2016-02-26T20:28:01 - Add unit tests for core module
 Commit at 2016-02-27T03:10:08 - Fix broken link in documentation
+Commit at 2016-02-27T03:57:29 - Patch security vulnerability
