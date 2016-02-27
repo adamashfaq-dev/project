@@ -8276,3 +8276,4 @@ Commit at 2016-02-22T20:32:14 - Add unit tests for core module
 Commit at 2016-02-24T03:20:10 - Initial commit for new module
 Commit at 2016-02-23T21:33:57 - Fix broken link in documentation
 Commit at 2016-02-26T02:11:46 - Fix edge case in data parsing
+Commit at 2016-02-26T20:28:01 - Add unit tests for core module
