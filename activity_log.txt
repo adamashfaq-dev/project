@@ -8283,3 +8283,4 @@ Commit at 2016-03-03T21:26:41 - Implement error handling middleware
 Commit at 2016-03-04T03:02:28 - Minor typo fixes
 Commit at 2016-03-04T00:31:58 - Initial commit for new module
 Commit at 2016-03-03T19:44:42 - Improve UI spacing and layout
+Commit at 2016-03-04T02:41:31 - Add unit tests for core module
