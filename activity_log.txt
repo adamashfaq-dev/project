@@ -8291,3 +8291,4 @@ Commit at 2016-03-03T19:30:52 - Improve UI spacing and layout
 Commit at 2016-03-04T07:44:59 - WIP: experimenting with new layout
 Commit at 2016-03-04T00:09:57 - Clean up unused variables
 Commit at 2016-03-05T08:11:23 - Clean up unused variables
+Commit at 2016-03-04T22:51:51 - Fix edge case in data parsing
