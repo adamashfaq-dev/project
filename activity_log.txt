@@ -8299,3 +8299,4 @@ Commit at 2016-03-07T21:50:47 - Revert previous change
 Commit at 2016-03-08T22:46:21 - Refactor component architecture
 Commit at 2016-03-08T22:15:33 - Merge branch 'feature/update'
 Commit at 2016-03-09T03:55:32 - Merge branch 'feature/update'
+Commit at 2016-03-08T19:43:15 - Implement error handling middleware
