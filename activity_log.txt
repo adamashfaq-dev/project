@@ -122,3 +122,4 @@ Commit at 2016-03-04T23:27:46 - Revert previous change
 Commit at 2016-03-04T23:46:49 - Revert previous change
 Commit at 2016-03-08T03:46:15 - Refactor component architecture
 Commit at 2016-03-07T22:33:50 - Clean up unused variables
+Commit at 2016-03-09T01:30:08 - Update README with setup instructions
