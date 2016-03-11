@@ -8303,3 +8303,4 @@ Commit at 2016-03-08T19:43:15 - Implement error handling middleware
 Commit at 2016-03-10T03:14:58 - Minor typo fixes
 Commit at 2016-03-10T01:43:32 - Improve UI spacing and layout
 Commit at 2016-03-10T20:05:24 - Refactor component architecture
+Commit at 2016-03-10T19:46:12 - Fix broken link in documentation
