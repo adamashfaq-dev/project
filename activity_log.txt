@@ -138,3 +138,4 @@ Commit at 2016-03-18T03:41:43 - Patch security vulnerability
 Commit at 2016-03-17T22:18:49 - Merge branch 'feature/update'
 Commit at 2016-03-18T01:51:29 - Add unit tests for core module
 Commit at 2016-03-19T09:21:16 - Fix broken link in documentation
+Commit at 2016-03-19T01:35:38 - Improve UI spacing and layout
