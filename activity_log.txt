@@ -8330,3 +8330,4 @@ Commit at 2016-03-19T23:27:02 - Patch security vulnerability
 Commit at 2016-03-19T23:01:25 - Hotfix for null reference bug
 Commit at 2016-03-19T23:12:11 - Minor typo fixes
 Commit at 2016-03-21T19:47:58 - WIP: experimenting with new layout
+Commit at 2016-03-21T22:45:25 - Optimize query performance
