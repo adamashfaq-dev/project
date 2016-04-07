@@ -8353,3 +8353,4 @@ Commit at 2016-04-07T03:27:37 - Clean up unused variables
 Commit at 2016-04-06T21:50:40 - Revert previous change
 Commit at 2016-04-07T07:20:06 - Refactor component architecture
 Commit at 2016-04-06T19:05:47 - Merge branch 'feature/update'
+Commit at 2016-04-07T08:51:02 - Update README with setup instructions
