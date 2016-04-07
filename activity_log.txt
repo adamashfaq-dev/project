@@ -8349,3 +8349,4 @@ Commit at 2016-04-01T22:24:40 - Add unit tests for core module
 Commit at 2016-04-01T20:26:04 - Improve UI spacing and layout
 Commit at 2016-04-03T23:41:46 - Patch security vulnerability
 Commit at 2016-04-05T22:17:53 - WIP: experimenting with new layout
+Commit at 2016-04-07T03:27:37 - Clean up unused variables
