@@ -8360,3 +8360,4 @@ Commit at 2016-04-06T19:57:38 - Update README with setup instructions
 Commit at 2016-04-07T03:44:46 - Initial commit for new module
 Commit at 2016-04-06T21:12:29 - Update project dependencies
 Commit at 2016-04-06T22:37:29 - Merge branch 'feature/update'
+Commit at 2016-04-07T07:14:53 - Fix broken link in documentation
