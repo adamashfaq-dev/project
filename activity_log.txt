@@ -168,3 +168,4 @@ Commit at 2016-04-08T23:39:00 - Revert previous change
 Commit at 2016-04-08T19:43:59 - Fix broken link in documentation
 Commit at 2016-04-09T03:17:47 - Fix edge case in data parsing
 Commit at 2016-04-11T22:21:32 - Update README with setup instructions
+Commit at 2016-04-12T01:09:00 - Clean up unused variables
