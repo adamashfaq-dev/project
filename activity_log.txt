@@ -8377,3 +8377,4 @@ Commit at 2016-04-14T19:32:52 - Patch security vulnerability
 Commit at 2016-04-14T20:24:40 - WIP: experimenting with new layout
 Commit at 2016-04-14T21:37:56 - Initial commit for new module
 Commit at 2016-04-14T23:05:01 - Optimize query performance
+Commit at 2016-04-16T00:41:51 - Hotfix for null reference bug
