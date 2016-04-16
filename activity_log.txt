@@ -183,3 +183,4 @@ Commit at 2016-04-15T02:12:51 - WIP: experimenting with new layout
 Commit at 2016-04-15T22:31:14 - Merge branch 'feature/update'
 Commit at 2016-04-15T22:12:43 - Update README with setup instructions
 Commit at 2016-04-15T22:55:36 - Revert previous change
+Commit at 2016-04-16T00:58:10 - Refactor component architecture
