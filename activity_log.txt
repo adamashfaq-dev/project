@@ -8383,3 +8383,4 @@ Commit at 2016-04-15T20:24:21 - Improve UI spacing and layout
 Commit at 2016-04-15T23:45:17 - WIP: experimenting with new layout
 Commit at 2016-04-16T08:41:54 - WIP: experimenting with new layout
 Commit at 2016-04-19T20:45:10 - Fix edge case in data parsing
+Commit at 2016-04-20T06:14:44 - Patch security vulnerability
