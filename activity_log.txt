@@ -8391,3 +8391,4 @@ Commit at 2016-04-20T20:03:34 - Initial commit for new module
 Commit at 2016-04-20T20:59:56 - Fix edge case in data parsing
 Commit at 2016-04-22T02:54:14 - Improve UI spacing and layout
 Commit at 2016-04-21T22:09:39 - Clean up unused variables
+Commit at 2016-04-21T19:54:10 - Revert previous change
