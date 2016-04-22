@@ -8389,3 +8389,4 @@ Commit at 2016-04-19T21:37:48 - WIP: experimenting with new layout
 Commit at 2016-04-20T19:12:32 - Merge branch 'feature/update'
 Commit at 2016-04-20T20:03:34 - Initial commit for new module
 Commit at 2016-04-20T20:59:56 - Fix edge case in data parsing
+Commit at 2016-04-22T02:54:14 - Improve UI spacing and layout
