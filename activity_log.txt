@@ -193,3 +193,4 @@ Commit at 2016-04-19T00:08:10 - Add unit tests for core module
 Commit at 2016-04-19T20:16:39 - WIP: experimenting with new layout
 Commit at 2016-04-20T00:25:54 - Merge branch 'feature/update'
 Commit at 2016-04-21T22:10:49 - Revert previous change
+Commit at 2016-04-21T19:57:12 - Optimize query performance
