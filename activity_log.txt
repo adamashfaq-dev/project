@@ -206,3 +206,4 @@ Commit at 2016-05-02T19:36:41 - Initial commit for new module
 Commit at 2016-05-03T23:39:59 - Implement error handling middleware
 Commit at 2016-05-05T21:21:44 - Implement error handling middleware
 Commit at 2016-05-06T01:19:43 - Initial commit for new module
+Commit at 2016-05-06T20:26:30 - Clean up unused variables
