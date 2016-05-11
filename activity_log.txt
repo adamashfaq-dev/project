@@ -8422,3 +8422,4 @@ Commit at 2016-05-09T21:23:04 - Minor typo fixes
 Commit at 2016-05-09T22:41:55 - Initial commit for new module
 Commit at 2016-05-11T03:53:08 - Revert previous change
 Commit at 2016-05-10T21:52:07 - Fix broken link in documentation
+Commit at 2016-05-11T00:24:17 - Hotfix for null reference bug
