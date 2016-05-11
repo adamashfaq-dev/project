@@ -211,3 +211,4 @@ Commit at 2016-05-06T22:38:43 - Update project dependencies
 Commit at 2016-05-07T06:20:15 - Optimize query performance
 Commit at 2016-05-09T19:39:22 - Fix edge case in data parsing
 Commit at 2016-05-09T23:42:05 - Patch security vulnerability
+Commit at 2016-05-11T02:07:17 - Fix broken link in documentation
