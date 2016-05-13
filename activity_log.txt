@@ -8426,3 +8426,4 @@ Commit at 2016-05-11T00:24:17 - Hotfix for null reference bug
 Commit at 2016-05-12T20:08:12 - Fix broken link in documentation
 Commit at 2016-05-12T21:19:22 - Add unit tests for core module
 Commit at 2016-05-12T23:04:48 - Revert previous change
+Commit at 2016-05-12T23:53:57 - Fix broken link in documentation
