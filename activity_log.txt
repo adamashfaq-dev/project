@@ -217,3 +217,4 @@ Commit at 2016-05-10T21:11:49 - Add unit tests for core module
 Commit at 2016-05-12T09:35:18 - Optimize query performance
 Commit at 2016-05-11T19:12:12 - Update project dependencies
 Commit at 2016-05-11T22:53:36 - Add unit tests for core module
+Commit at 2016-05-12T20:30:37 - Hotfix for null reference bug
