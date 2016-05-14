@@ -8431,3 +8431,4 @@ Commit at 2016-05-12T22:40:05 - Revert previous change
 Commit at 2016-05-13T22:46:36 - Merge branch 'feature/update'
 Commit at 2016-05-14T03:52:57 - Fix edge case in data parsing
 Commit at 2016-05-13T20:52:09 - Update README with setup instructions
+Commit at 2016-05-14T02:17:26 - Revert previous change
