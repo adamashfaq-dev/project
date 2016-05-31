@@ -8455,3 +8455,4 @@ Commit at 2016-05-26T00:14:48 - Merge branch 'feature/update'
 Commit at 2016-05-27T03:54:51 - Update project dependencies
 Commit at 2016-05-29T03:09:18 - Initial commit for new module
 Commit at 2016-05-28T19:07:33 - Add unit tests for core module
+Commit at 2016-05-31T00:49:16 - Minor typo fixes
