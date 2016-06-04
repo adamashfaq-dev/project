@@ -8458,3 +8458,4 @@ Commit at 2016-05-28T19:07:33 - Add unit tests for core module
 Commit at 2016-05-31T00:49:16 - Minor typo fixes
 Commit at 2016-06-01T01:12:25 - Merge branch 'feature/update'
 Commit at 2016-06-03T01:37:22 - Minor typo fixes
+Commit at 2016-06-04T00:04:42 - Revert previous change
