@@ -256,3 +256,4 @@ Commit at 2016-06-06T22:29:46 - Update project dependencies
 Commit at 2016-06-07T03:36:40 - Clean up unused variables
 Commit at 2016-06-07T21:49:02 - Add unit tests for core module
 Commit at 2016-06-08T00:36:28 - Optimize query performance
+Commit at 2016-06-07T22:00:07 - Merge branch 'feature/update'
