@@ -8480,3 +8480,4 @@ Commit at 2016-06-14T02:16:05 - WIP: experimenting with new layout
 Commit at 2016-06-13T21:19:20 - Optimize query performance
 Commit at 2016-06-14T21:51:17 - Initial commit for new module
 Commit at 2016-06-15T02:50:34 - Fix edge case in data parsing
+Commit at 2016-06-14T19:18:54 - Revert previous change
