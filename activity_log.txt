@@ -274,3 +274,4 @@ Commit at 2016-06-15T21:21:29 - Add unit tests for core module
 Commit at 2016-06-16T00:15:14 - Update README with setup instructions
 Commit at 2016-06-16T01:38:56 - Optimize query performance
 Commit at 2016-06-15T22:14:40 - Optimize query performance
+Commit at 2016-06-16T00:54:39 - Merge branch 'feature/update'
