@@ -270,3 +270,4 @@ Commit at 2016-06-14T00:21:44 - Hotfix for null reference bug
 Commit at 2016-06-15T03:02:31 - Implement error handling middleware
 Commit at 2016-06-14T20:49:27 - Update README with setup instructions
 Commit at 2016-06-14T19:44:41 - Improve UI spacing and layout
+Commit at 2016-06-15T21:21:29 - Add unit tests for core module
