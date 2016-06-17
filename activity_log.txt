@@ -8483,3 +8483,4 @@ Commit at 2016-06-15T02:50:34 - Fix edge case in data parsing
 Commit at 2016-06-14T19:18:54 - Revert previous change
 Commit at 2016-06-14T21:46:18 - Implement error handling middleware
 Commit at 2016-06-16T23:27:47 - Add unit tests for core module
+Commit at 2016-06-16T19:44:38 - Optimize query performance
