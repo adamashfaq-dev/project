@@ -8486,3 +8486,4 @@ Commit at 2016-06-16T23:27:47 - Add unit tests for core module
 Commit at 2016-06-16T19:44:38 - Optimize query performance
 Commit at 2016-06-17T09:08:48 - Hotfix for null reference bug
 Commit at 2016-06-17T01:20:49 - Update README with setup instructions
+Commit at 2016-06-18T00:56:14 - Merge branch 'feature/update'
