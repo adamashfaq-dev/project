@@ -291,3 +291,4 @@ Commit at 2016-06-21T02:36:36 - Minor typo fixes
 Commit at 2016-06-22T00:43:15 - WIP: experimenting with new layout
 Commit at 2016-06-21T20:35:51 - Clean up unused variables
 Commit at 2016-06-21T19:21:09 - Revert previous change
+Commit at 2016-06-21T19:46:06 - Improve UI spacing and layout
