@@ -288,3 +288,4 @@ Commit at 2016-06-21T00:14:35 - Fix broken link in documentation
 Commit at 2016-06-20T22:49:54 - Minor typo fixes
 Commit at 2016-06-21T03:59:35 - Initial commit for new module
 Commit at 2016-06-21T02:36:36 - Minor typo fixes
+Commit at 2016-06-22T00:43:15 - WIP: experimenting with new layout
