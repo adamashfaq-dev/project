@@ -293,3 +293,4 @@ Commit at 2016-06-21T20:35:51 - Clean up unused variables
 Commit at 2016-06-21T19:21:09 - Revert previous change
 Commit at 2016-06-21T19:46:06 - Improve UI spacing and layout
 Commit at 2016-06-23T03:07:10 - Revert previous change
+Commit at 2016-06-22T23:02:45 - Fix broken link in documentation
