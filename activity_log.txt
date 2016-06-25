@@ -298,3 +298,4 @@ Commit at 2016-06-23T01:39:09 - Improve UI spacing and layout
 Commit at 2016-06-23T03:36:19 - Update project dependencies
 Commit at 2016-06-23T21:17:10 - Update project dependencies
 Commit at 2016-06-24T22:44:09 - Hotfix for null reference bug
+Commit at 2016-06-25T09:26:51 - Update CI/CD pipeline config
