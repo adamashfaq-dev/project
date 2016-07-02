@@ -304,3 +304,4 @@ Commit at 2016-06-27T21:36:22 - Patch security vulnerability
 Commit at 2016-06-27T22:55:34 - Clean up unused variables
 Commit at 2016-06-28T23:24:56 - Hotfix for null reference bug
 Commit at 2016-06-30T02:56:37 - Optimize query performance
+Commit at 2016-07-02T00:28:23 - Update README with setup instructions
