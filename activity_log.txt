@@ -8501,3 +8501,4 @@ Commit at 2016-06-30T07:16:10 - Patch security vulnerability
 Commit at 2016-07-01T01:49:59 - Merge branch 'feature/update'
 Commit at 2016-07-01T23:52:44 - Fix broken link in documentation
 Commit at 2016-07-03T20:02:48 - Update CI/CD pipeline config
+Commit at 2016-07-05T21:52:24 - Update README with setup instructions
