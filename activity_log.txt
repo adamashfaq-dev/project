@@ -8510,3 +8510,4 @@ Commit at 2016-07-06T20:47:50 - Revert previous change
 Commit at 2016-07-07T19:27:53 - Fix edge case in data parsing
 Commit at 2016-07-09T01:06:39 - Clean up unused variables
 Commit at 2016-07-09T03:14:35 - Minor typo fixes
+Commit at 2016-07-09T03:20:16 - Implement error handling middleware
