@@ -8512,3 +8512,4 @@ Commit at 2016-07-09T01:06:39 - Clean up unused variables
 Commit at 2016-07-09T03:14:35 - Minor typo fixes
 Commit at 2016-07-09T03:20:16 - Implement error handling middleware
 Commit at 2016-07-08T21:18:04 - Update README with setup instructions
+Commit at 2016-07-09T02:20:06 - Fix broken link in documentation
