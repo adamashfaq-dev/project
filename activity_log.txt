@@ -8527,3 +8527,4 @@ Commit at 2016-07-12T02:47:18 - Revert previous change
 Commit at 2016-07-14T00:46:06 - WIP: experimenting with new layout
 Commit at 2016-07-13T23:40:44 - Update CI/CD pipeline config
 Commit at 2016-07-13T23:11:42 - Initial commit for new module
+Commit at 2016-07-14T23:34:54 - Clean up unused variables
