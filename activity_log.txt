@@ -323,3 +323,4 @@ Commit at 2016-07-12T22:18:47 - Hotfix for null reference bug
 Commit at 2016-07-13T02:07:26 - Add unit tests for core module
 Commit at 2016-07-13T07:51:40 - Hotfix for null reference bug
 Commit at 2016-07-12T20:40:28 - Merge branch 'feature/update'
+Commit at 2016-07-15T00:54:47 - Fix edge case in data parsing
