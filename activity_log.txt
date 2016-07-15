@@ -325,3 +325,4 @@ Commit at 2016-07-13T07:51:40 - Hotfix for null reference bug
 Commit at 2016-07-12T20:40:28 - Merge branch 'feature/update'
 Commit at 2016-07-15T00:54:47 - Fix edge case in data parsing
 Commit at 2016-07-14T19:59:19 - Patch security vulnerability
+Commit at 2016-07-15T00:08:00 - Minor typo fixes
