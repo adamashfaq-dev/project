@@ -338,3 +338,4 @@ Commit at 2016-07-18T01:58:16 - Merge branch 'feature/update'
 Commit at 2016-07-18T03:53:50 - Update CI/CD pipeline config
 Commit at 2016-07-18T00:24:32 - Fix edge case in data parsing
 Commit at 2016-07-19T00:52:46 - Update CI/CD pipeline config
+Commit at 2016-07-19T00:17:45 - Fix broken link in documentation
