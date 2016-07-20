@@ -8538,3 +8538,4 @@ Commit at 2016-07-16T02:47:46 - Clean up unused variables
 Commit at 2016-07-15T19:08:31 - Clean up unused variables
 Commit at 2016-07-20T03:28:24 - Optimize query performance
 Commit at 2016-07-19T23:06:02 - Update CI/CD pipeline config
+Commit at 2016-07-19T20:30:24 - Update README with setup instructions
