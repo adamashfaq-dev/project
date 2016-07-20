@@ -345,3 +345,4 @@ Commit at 2016-07-19T03:37:23 - WIP: experimenting with new layout
 Commit at 2016-07-18T19:04:17 - Revert previous change
 Commit at 2016-07-19T01:40:09 - Add unit tests for core module
 Commit at 2016-07-20T06:32:02 - Clean up unused variables
+Commit at 2016-07-19T23:38:00 - Implement error handling middleware
