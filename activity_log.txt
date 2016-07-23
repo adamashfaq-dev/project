@@ -351,3 +351,4 @@ Commit at 2016-07-20T23:38:16 - Update project dependencies
 Commit at 2016-07-21T03:43:52 - Hotfix for null reference bug
 Commit at 2016-07-22T01:31:57 - Implement error handling middleware
 Commit at 2016-07-21T21:14:09 - Refactor component architecture
+Commit at 2016-07-22T22:09:26 - Revert previous change
