@@ -8546,3 +8546,4 @@ Commit at 2016-07-22T01:50:29 - Implement error handling middleware
 Commit at 2016-07-22T02:34:42 - Update project dependencies
 Commit at 2016-07-22T20:16:17 - Optimize query performance
 Commit at 2016-07-23T03:22:18 - Minor typo fixes
+Commit at 2016-07-23T19:40:15 - Update README with setup instructions
