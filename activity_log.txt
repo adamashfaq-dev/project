@@ -356,3 +356,4 @@ Commit at 2016-07-23T01:22:26 - Fix broken link in documentation
 Commit at 2016-07-23T02:15:04 - Clean up unused variables
 Commit at 2016-07-25T23:00:53 - WIP: experimenting with new layout
 Commit at 2016-07-26T00:10:47 - Initial commit for new module
+Commit at 2016-07-27T03:45:23 - Hotfix for null reference bug
