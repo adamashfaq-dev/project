@@ -8550,3 +8550,4 @@ Commit at 2016-07-23T19:40:15 - Update README with setup instructions
 Commit at 2016-07-24T01:53:06 - Merge branch 'feature/update'
 Commit at 2016-07-23T20:30:14 - Minor typo fixes
 Commit at 2016-07-26T21:07:14 - Update CI/CD pipeline config
+Commit at 2016-07-26T19:57:30 - Fix broken link in documentation
