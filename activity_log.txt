@@ -8552,3 +8552,4 @@ Commit at 2016-07-23T20:30:14 - Minor typo fixes
 Commit at 2016-07-26T21:07:14 - Update CI/CD pipeline config
 Commit at 2016-07-26T19:57:30 - Fix broken link in documentation
 Commit at 2016-07-27T23:49:15 - Add unit tests for core module
+Commit at 2016-07-28T22:08:37 - Update README with setup instructions
