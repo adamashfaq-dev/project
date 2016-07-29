@@ -359,3 +359,4 @@ Commit at 2016-07-26T00:10:47 - Initial commit for new module
 Commit at 2016-07-27T03:45:23 - Hotfix for null reference bug
 Commit at 2016-07-26T21:05:38 - Update CI/CD pipeline config
 Commit at 2016-07-27T09:09:40 - Clean up unused variables
+Commit at 2016-07-29T03:47:57 - Fix broken link in documentation
