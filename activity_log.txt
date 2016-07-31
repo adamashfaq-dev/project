@@ -8553,3 +8553,4 @@ Commit at 2016-07-26T21:07:14 - Update CI/CD pipeline config
 Commit at 2016-07-26T19:57:30 - Fix broken link in documentation
 Commit at 2016-07-27T23:49:15 - Add unit tests for core module
 Commit at 2016-07-28T22:08:37 - Update README with setup instructions
+Commit at 2016-07-30T23:59:23 - Hotfix for null reference bug
