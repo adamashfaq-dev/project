@@ -362,3 +362,4 @@ Commit at 2016-07-27T09:09:40 - Clean up unused variables
 Commit at 2016-07-29T03:47:57 - Fix broken link in documentation
 Commit at 2016-07-29T03:33:49 - Initial commit for new module
 Commit at 2016-07-29T20:17:47 - Merge branch 'feature/update'
+Commit at 2016-08-01T22:41:49 - Hotfix for null reference bug
