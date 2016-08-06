@@ -365,3 +365,4 @@ Commit at 2016-07-29T20:17:47 - Merge branch 'feature/update'
 Commit at 2016-08-01T22:41:49 - Hotfix for null reference bug
 Commit at 2016-08-02T22:33:06 - Update README with setup instructions
 Commit at 2016-08-04T03:12:24 - Refactor component architecture
+Commit at 2016-08-05T22:03:50 - Update CI/CD pipeline config
