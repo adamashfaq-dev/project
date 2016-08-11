@@ -8564,3 +8564,4 @@ Commit at 2016-08-05T22:27:46 - Hotfix for null reference bug
 Commit at 2016-08-08T19:13:19 - Optimize query performance
 Commit at 2016-08-09T02:36:59 - Merge branch 'feature/update'
 Commit at 2016-08-08T22:28:18 - Minor typo fixes
+Commit at 2016-08-10T22:32:39 - Improve UI spacing and layout
