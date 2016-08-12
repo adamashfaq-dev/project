@@ -8567,3 +8567,4 @@ Commit at 2016-08-08T22:28:18 - Minor typo fixes
 Commit at 2016-08-10T22:32:39 - Improve UI spacing and layout
 Commit at 2016-08-11T06:50:40 - WIP: experimenting with new layout
 Commit at 2016-08-10T22:13:55 - Update README with setup instructions
+Commit at 2016-08-12T01:17:55 - Patch security vulnerability
