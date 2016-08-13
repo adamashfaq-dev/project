@@ -379,3 +379,4 @@ Commit at 2016-08-12T20:09:15 - Fix edge case in data parsing
 Commit at 2016-08-13T00:21:53 - Revert previous change
 Commit at 2016-08-12T23:16:51 - Add unit tests for core module
 Commit at 2016-08-12T21:28:12 - Hotfix for null reference bug
+Commit at 2016-08-13T01:59:57 - Patch security vulnerability
