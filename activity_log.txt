@@ -8578,3 +8578,4 @@ Commit at 2016-08-16T02:54:40 - Merge branch 'feature/update'
 Commit at 2016-08-16T00:54:47 - Implement error handling middleware
 Commit at 2016-08-16T19:09:05 - WIP: experimenting with new layout
 Commit at 2016-08-16T22:30:39 - Clean up unused variables
+Commit at 2016-08-16T21:59:35 - Fix broken link in documentation
