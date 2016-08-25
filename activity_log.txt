@@ -8598,3 +8598,4 @@ Commit at 2016-08-23T22:00:50 - Patch security vulnerability
 Commit at 2016-08-24T00:46:04 - Initial commit for new module
 Commit at 2016-08-23T20:17:43 - Fix broken link in documentation
 Commit at 2016-08-24T19:56:51 - Clean up unused variables
+Commit at 2016-08-24T19:22:35 - Update README with setup instructions
