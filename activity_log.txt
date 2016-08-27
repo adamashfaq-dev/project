@@ -396,3 +396,4 @@ Commit at 2016-08-24T07:30:54 - Add unit tests for core module
 Commit at 2016-08-23T21:01:37 - Update project dependencies
 Commit at 2016-08-26T01:47:41 - Revert previous change
 Commit at 2016-08-26T00:44:40 - Fix edge case in data parsing
+Commit at 2016-08-27T02:02:56 - Refactor component architecture
