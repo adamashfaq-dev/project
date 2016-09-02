@@ -403,3 +403,4 @@ Commit at 2016-08-30T00:11:43 - Update README with setup instructions
 Commit at 2016-08-31T01:20:02 - Minor typo fixes
 Commit at 2016-08-31T08:36:59 - Optimize query performance
 Commit at 2016-08-31T23:53:03 - Initial commit for new module
+Commit at 2016-09-01T19:35:10 - Revert previous change
