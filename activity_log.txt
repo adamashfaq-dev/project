@@ -415,3 +415,4 @@ Commit at 2016-09-05T21:32:55 - Merge branch 'feature/update'
 Commit at 2016-09-06T23:36:58 - Refactor component architecture
 Commit at 2016-09-06T23:06:17 - Fix edge case in data parsing
 Commit at 2016-09-07T23:05:05 - Update project dependencies
+Commit at 2016-09-09T03:12:09 - Hotfix for null reference bug
