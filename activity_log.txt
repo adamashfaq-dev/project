@@ -422,3 +422,4 @@ Commit at 2016-09-09T23:06:31 - Update README with setup instructions
 Commit at 2016-09-10T03:37:40 - Fix broken link in documentation
 Commit at 2016-09-09T20:49:55 - Initial commit for new module
 Commit at 2016-09-09T21:21:31 - Patch security vulnerability
+Commit at 2016-09-13T20:04:34 - Add unit tests for core module
