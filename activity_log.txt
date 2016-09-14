@@ -8623,3 +8623,4 @@ Commit at 2016-09-12T22:55:02 - Initial commit for new module
 Commit at 2016-09-12T22:51:35 - Optimize query performance
 Commit at 2016-09-12T21:18:13 - Patch security vulnerability
 Commit at 2016-09-14T02:40:45 - Clean up unused variables
+Commit at 2016-09-14T02:22:18 - Update README with setup instructions
