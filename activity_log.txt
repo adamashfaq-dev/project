@@ -431,3 +431,4 @@ Commit at 2016-09-15T02:42:02 - Initial commit for new module
 Commit at 2016-09-15T03:14:23 - Fix edge case in data parsing
 Commit at 2016-09-15T23:10:49 - Merge branch 'feature/update'
 Commit at 2016-09-16T03:51:45 - Initial commit for new module
+Commit at 2016-09-16T01:26:48 - Add unit tests for core module
