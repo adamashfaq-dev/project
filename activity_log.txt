@@ -8632,3 +8632,4 @@ Commit at 2016-09-15T00:51:21 - Hotfix for null reference bug
 Commit at 2016-09-15T21:34:27 - Merge branch 'feature/update'
 Commit at 2016-09-15T21:35:41 - Merge branch 'feature/update'
 Commit at 2016-09-16T03:30:18 - Add unit tests for core module
+Commit at 2016-09-16T00:38:50 - Update project dependencies
