@@ -8636,3 +8636,4 @@ Commit at 2016-09-16T00:38:50 - Update project dependencies
 Commit at 2016-09-18T19:37:00 - WIP: experimenting with new layout
 Commit at 2016-09-18T20:28:02 - Hotfix for null reference bug
 Commit at 2016-09-19T00:32:42 - Optimize query performance
+Commit at 2016-09-20T09:10:42 - Improve UI spacing and layout
