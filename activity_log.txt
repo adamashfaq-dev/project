@@ -8641,3 +8641,4 @@ Commit at 2016-09-19T19:32:41 - Minor typo fixes
 Commit at 2016-09-20T20:44:39 - Merge branch 'feature/update'
 Commit at 2016-09-21T03:52:42 - Update README with setup instructions
 Commit at 2016-09-21T21:09:26 - Revert previous change
+Commit at 2016-09-21T21:56:14 - Hotfix for null reference bug
