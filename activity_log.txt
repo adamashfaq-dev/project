@@ -8643,3 +8643,4 @@ Commit at 2016-09-21T03:52:42 - Update README with setup instructions
 Commit at 2016-09-21T21:09:26 - Revert previous change
 Commit at 2016-09-21T21:56:14 - Hotfix for null reference bug
 Commit at 2016-09-21T20:20:21 - Fix broken link in documentation
+Commit at 2016-09-22T01:08:00 - Patch security vulnerability
