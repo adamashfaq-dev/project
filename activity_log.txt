@@ -8658,3 +8658,4 @@ Commit at 2016-10-03T22:05:08 - Implement error handling middleware
 Commit at 2016-10-05T06:02:17 - Update project dependencies
 Commit at 2016-10-06T02:16:51 - Fix edge case in data parsing
 Commit at 2016-10-06T00:42:07 - Revert previous change
+Commit at 2016-10-05T23:49:17 - WIP: experimenting with new layout
