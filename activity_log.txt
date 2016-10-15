@@ -8681,3 +8681,4 @@ Commit at 2016-10-13T20:19:23 - Optimize query performance
 Commit at 2016-10-13T20:48:59 - Hotfix for null reference bug
 Commit at 2016-10-14T01:35:12 - Optimize query performance
 Commit at 2016-10-14T23:02:16 - Initial commit for new module
+Commit at 2016-10-14T22:05:57 - Patch security vulnerability
