@@ -480,3 +480,4 @@ Commit at 2016-10-13T02:01:48 - Revert previous change
 Commit at 2016-10-13T01:44:37 - Implement error handling middleware
 Commit at 2016-10-12T21:49:01 - Initial commit for new module
 Commit at 2016-10-12T22:22:49 - Initial commit for new module
+Commit at 2016-10-15T00:51:12 - Improve UI spacing and layout
