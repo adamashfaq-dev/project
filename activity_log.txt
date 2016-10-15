@@ -482,3 +482,4 @@ Commit at 2016-10-12T21:49:01 - Initial commit for new module
 Commit at 2016-10-12T22:22:49 - Initial commit for new module
 Commit at 2016-10-15T00:51:12 - Improve UI spacing and layout
 Commit at 2016-10-14T22:08:43 - Refactor component architecture
+Commit at 2016-10-15T09:13:58 - Add unit tests for core module
