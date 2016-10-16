@@ -8688,3 +8688,4 @@ Commit at 2016-10-15T19:59:42 - Refactor component architecture
 Commit at 2016-10-15T19:48:13 - Optimize query performance
 Commit at 2016-10-16T01:23:06 - Minor typo fixes
 Commit at 2016-10-15T21:42:22 - Add unit tests for core module
+Commit at 2016-10-16T06:38:23 - Fix broken link in documentation
