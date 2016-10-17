@@ -489,3 +489,4 @@ Commit at 2016-10-17T02:05:32 - WIP: experimenting with new layout
 Commit at 2016-10-17T01:21:12 - Clean up unused variables
 Commit at 2016-10-17T01:14:52 - Patch security vulnerability
 Commit at 2016-10-17T08:49:26 - Add unit tests for core module
+Commit at 2016-10-16T23:12:58 - Minor typo fixes
