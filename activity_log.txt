@@ -491,3 +491,4 @@ Commit at 2016-10-17T01:14:52 - Patch security vulnerability
 Commit at 2016-10-17T08:49:26 - Add unit tests for core module
 Commit at 2016-10-16T23:12:58 - Minor typo fixes
 Commit at 2016-10-17T01:01:30 - Update README with setup instructions
+Commit at 2016-10-18T00:10:37 - Merge branch 'feature/update'
