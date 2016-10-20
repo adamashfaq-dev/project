@@ -495,3 +495,4 @@ Commit at 2016-10-18T00:10:37 - Merge branch 'feature/update'
 Commit at 2016-10-17T21:30:56 - Update README with setup instructions
 Commit at 2016-10-18T03:13:18 - Clean up unused variables
 Commit at 2016-10-19T20:00:45 - Optimize query performance
+Commit at 2016-10-19T21:55:13 - Implement error handling middleware
