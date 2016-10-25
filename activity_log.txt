@@ -504,3 +504,4 @@ Commit at 2016-10-21T01:51:53 - WIP: experimenting with new layout
 Commit at 2016-10-20T21:27:00 - Patch security vulnerability
 Commit at 2016-10-22T00:08:49 - Add unit tests for core module
 Commit at 2016-10-21T20:17:02 - WIP: experimenting with new layout
+Commit at 2016-10-24T20:23:51 - Revert previous change
