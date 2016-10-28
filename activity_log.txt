@@ -508,3 +508,4 @@ Commit at 2016-10-24T20:23:51 - Revert previous change
 Commit at 2016-10-24T23:13:34 - Update README with setup instructions
 Commit at 2016-10-27T01:26:04 - Optimize query performance
 Commit at 2016-10-27T21:04:13 - Minor typo fixes
+Commit at 2016-10-28T08:44:17 - Refactor component architecture
