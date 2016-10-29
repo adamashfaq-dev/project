@@ -510,3 +510,4 @@ Commit at 2016-10-27T01:26:04 - Optimize query performance
 Commit at 2016-10-27T21:04:13 - Minor typo fixes
 Commit at 2016-10-28T08:44:17 - Refactor component architecture
 Commit at 2016-10-28T22:21:37 - Update project dependencies
+Commit at 2016-10-28T22:30:46 - Update README with setup instructions
