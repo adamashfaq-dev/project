@@ -8713,3 +8713,4 @@ Commit at 2016-10-28T22:42:31 - Minor typo fixes
 Commit at 2016-10-28T23:43:31 - Minor typo fixes
 Commit at 2016-10-29T03:11:19 - Improve UI spacing and layout
 Commit at 2016-10-28T22:17:29 - Update project dependencies
+Commit at 2016-10-29T00:33:36 - Hotfix for null reference bug
