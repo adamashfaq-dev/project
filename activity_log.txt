@@ -523,3 +523,4 @@ Commit at 2016-11-01T21:36:50 - Fix broken link in documentation
 Commit at 2016-11-01T19:29:11 - Clean up unused variables
 Commit at 2016-11-01T21:45:30 - Update project dependencies
 Commit at 2016-11-01T19:32:41 - Fix broken link in documentation
+Commit at 2016-11-02T01:13:23 - WIP: experimenting with new layout
