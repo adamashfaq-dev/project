@@ -8716,3 +8716,4 @@ Commit at 2016-10-28T22:17:29 - Update project dependencies
 Commit at 2016-10-29T00:33:36 - Hotfix for null reference bug
 Commit at 2016-11-01T03:53:34 - Hotfix for null reference bug
 Commit at 2016-11-02T00:25:37 - Minor typo fixes
+Commit at 2016-11-03T01:00:03 - Merge branch 'feature/update'
