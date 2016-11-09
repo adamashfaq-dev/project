@@ -8722,3 +8722,4 @@ Commit at 2016-11-04T00:56:14 - Hotfix for null reference bug
 Commit at 2016-11-05T01:31:19 - Optimize query performance
 Commit at 2016-11-05T02:59:26 - Minor typo fixes
 Commit at 2016-11-08T19:03:05 - Minor typo fixes
+Commit at 2016-11-09T03:24:16 - Refactor component architecture
