@@ -537,3 +537,4 @@ Commit at 2016-11-09T20:41:15 - Update README with setup instructions
 Commit at 2016-11-10T03:43:26 - Fix broken link in documentation
 Commit at 2016-11-10T07:40:35 - Improve UI spacing and layout
 Commit at 2016-11-10T21:16:05 - Update project dependencies
+Commit at 2016-11-10T20:04:49 - Merge branch 'feature/update'
