@@ -8731,3 +8731,4 @@ Commit at 2016-11-10T02:05:54 - Fix broken link in documentation
 Commit at 2016-11-10T22:00:27 - Revert previous change
 Commit at 2016-11-11T02:42:03 - Add unit tests for core module
 Commit at 2016-11-11T03:49:24 - Initial commit for new module
+Commit at 2016-11-10T23:49:42 - Optimize query performance
