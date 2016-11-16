@@ -8736,3 +8736,4 @@ Commit at 2016-11-15T19:11:16 - Minor typo fixes
 Commit at 2016-11-15T21:53:30 - Minor typo fixes
 Commit at 2016-11-15T19:38:32 - Add unit tests for core module
 Commit at 2016-11-16T03:54:06 - Hotfix for null reference bug
+Commit at 2016-11-16T00:37:43 - WIP: experimenting with new layout
