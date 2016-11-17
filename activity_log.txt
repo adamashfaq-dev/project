@@ -550,3 +550,4 @@ Commit at 2016-11-15T20:14:55 - Fix broken link in documentation
 Commit at 2016-11-17T00:48:21 - Patch security vulnerability
 Commit at 2016-11-17T06:04:40 - Improve UI spacing and layout
 Commit at 2016-11-16T23:23:30 - Implement error handling middleware
+Commit at 2016-11-17T02:51:35 - Fix broken link in documentation
