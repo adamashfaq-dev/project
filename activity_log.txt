@@ -578,3 +578,4 @@ Commit at 2016-11-22T20:11:24 - WIP: experimenting with new layout
 Commit at 2016-11-24T01:06:10 - Improve UI spacing and layout
 Commit at 2016-11-26T01:12:40 - Update README with setup instructions
 Commit at 2016-11-26T03:11:19 - Update CI/CD pipeline config
+Commit at 2016-11-25T20:52:41 - Fix broken link in documentation
