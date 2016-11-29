@@ -587,3 +587,4 @@ Commit at 2016-11-28T19:07:08 - Update README with setup instructions
 Commit at 2016-11-29T00:49:34 - Clean up unused variables
 Commit at 2016-11-29T01:03:19 - Implement error handling middleware
 Commit at 2016-11-29T00:49:44 - Clean up unused variables
+Commit at 2016-11-28T20:16:30 - Revert previous change
