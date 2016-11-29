@@ -8759,3 +8759,4 @@ Commit at 2016-11-24T08:06:48 - Update CI/CD pipeline config
 Commit at 2016-11-25T20:08:55 - Add unit tests for core module
 Commit at 2016-11-25T21:42:15 - Fix edge case in data parsing
 Commit at 2016-11-26T00:12:47 - Update README with setup instructions
+Commit at 2016-11-28T21:54:00 - Hotfix for null reference bug
