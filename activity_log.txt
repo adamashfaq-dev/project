@@ -582,3 +582,4 @@ Commit at 2016-11-25T20:52:41 - Fix broken link in documentation
 Commit at 2016-11-27T20:03:24 - Revert previous change
 Commit at 2016-11-29T02:30:20 - Clean up unused variables
 Commit at 2016-11-28T21:04:20 - Hotfix for null reference bug
+Commit at 2016-11-29T06:01:34 - Minor typo fixes
