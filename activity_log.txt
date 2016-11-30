@@ -592,3 +592,4 @@ Commit at 2016-11-29T03:14:34 - Minor typo fixes
 Commit at 2016-11-28T20:56:35 - Update CI/CD pipeline config
 Commit at 2016-11-28T22:57:46 - Fix broken link in documentation
 Commit at 2016-11-29T23:49:21 - Merge branch 'feature/update'
+Commit at 2016-11-29T23:36:56 - Add unit tests for core module
