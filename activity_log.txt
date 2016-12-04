@@ -8764,3 +8764,4 @@ Commit at 2016-11-29T19:45:28 - Minor typo fixes
 Commit at 2016-12-01T02:11:24 - Improve UI spacing and layout
 Commit at 2016-12-02T00:11:56 - Clean up unused variables
 Commit at 2016-12-02T23:27:00 - Update project dependencies
+Commit at 2016-12-04T03:02:25 - Add unit tests for core module
