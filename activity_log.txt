@@ -597,3 +597,4 @@ Commit at 2016-11-30T21:50:51 - Hotfix for null reference bug
 Commit at 2016-12-02T01:47:17 - Update CI/CD pipeline config
 Commit at 2016-12-02T20:31:10 - Update CI/CD pipeline config
 Commit at 2016-12-02T20:33:22 - Patch security vulnerability
+Commit at 2016-12-05T20:24:20 - Revert previous change
