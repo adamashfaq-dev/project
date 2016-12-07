@@ -8768,3 +8768,4 @@ Commit at 2016-12-04T03:02:25 - Add unit tests for core module
 Commit at 2016-12-04T03:38:09 - WIP: experimenting with new layout
 Commit at 2016-12-05T23:34:07 - Fix edge case in data parsing
 Commit at 2016-12-05T22:40:08 - Clean up unused variables
+Commit at 2016-12-06T23:44:54 - Update README with setup instructions
