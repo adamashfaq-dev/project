@@ -8773,3 +8773,4 @@ Commit at 2016-12-06T20:46:49 - Patch security vulnerability
 Commit at 2016-12-06T23:58:00 - Merge branch 'feature/update'
 Commit at 2016-12-06T22:56:05 - Merge branch 'feature/update'
 Commit at 2016-12-07T01:56:59 - Merge branch 'feature/update'
+Commit at 2016-12-06T20:01:28 - Implement error handling middleware
