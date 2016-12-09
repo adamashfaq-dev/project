@@ -8779,3 +8779,4 @@ Commit at 2016-12-07T23:25:27 - Add unit tests for core module
 Commit at 2016-12-09T06:47:40 - Update CI/CD pipeline config
 Commit at 2016-12-08T20:47:40 - Update project dependencies
 Commit at 2016-12-09T03:40:52 - Hotfix for null reference bug
+Commit at 2016-12-09T02:42:53 - Implement error handling middleware
