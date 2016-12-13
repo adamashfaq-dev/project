@@ -8782,3 +8782,4 @@ Commit at 2016-12-09T03:40:52 - Hotfix for null reference bug
 Commit at 2016-12-09T02:42:53 - Implement error handling middleware
 Commit at 2016-12-12T20:37:14 - Optimize query performance
 Commit at 2016-12-12T23:47:47 - Fix broken link in documentation
+Commit at 2016-12-13T02:07:36 - WIP: experimenting with new layout
