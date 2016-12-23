@@ -635,3 +635,4 @@ Commit at 2016-12-21T00:54:57 - Revert previous change
 Commit at 2016-12-21T20:50:25 - Merge branch 'feature/update'
 Commit at 2016-12-21T21:21:14 - Update CI/CD pipeline config
 Commit at 2016-12-23T03:43:14 - Update CI/CD pipeline config
+Commit at 2016-12-22T22:01:32 - Refactor component architecture
