@@ -8819,3 +8819,4 @@ Commit at 2016-12-22T19:24:57 - Initial commit for new module
 Commit at 2016-12-26T22:17:48 - Update README with setup instructions
 Commit at 2016-12-26T23:44:47 - Optimize query performance
 Commit at 2016-12-26T21:09:33 - Patch security vulnerability
+Commit at 2016-12-27T21:11:32 - Hotfix for null reference bug
