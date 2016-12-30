@@ -640,3 +640,4 @@ Commit at 2016-12-24T01:04:55 - Implement error handling middleware
 Commit at 2016-12-23T22:16:20 - Clean up unused variables
 Commit at 2016-12-28T00:00:39 - Initial commit for new module
 Commit at 2016-12-28T03:41:01 - Hotfix for null reference bug
+Commit at 2016-12-29T23:49:30 - Update CI/CD pipeline config
