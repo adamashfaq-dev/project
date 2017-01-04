@@ -645,3 +645,4 @@ Commit at 2016-12-29T19:55:52 - WIP: experimenting with new layout
 Commit at 2016-12-30T22:48:07 - Update README with setup instructions
 Commit at 2017-01-03T03:44:41 - Revert previous change
 Commit at 2017-01-04T01:35:11 - Update project dependencies
+Commit at 2017-01-03T20:02:07 - Revert previous change
