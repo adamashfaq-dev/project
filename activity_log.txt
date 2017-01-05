@@ -646,3 +646,4 @@ Commit at 2016-12-30T22:48:07 - Update README with setup instructions
 Commit at 2017-01-03T03:44:41 - Revert previous change
 Commit at 2017-01-04T01:35:11 - Update project dependencies
 Commit at 2017-01-03T20:02:07 - Revert previous change
+Commit at 2017-01-04T23:57:14 - Clean up unused variables
