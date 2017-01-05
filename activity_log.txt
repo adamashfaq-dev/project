@@ -648,3 +648,4 @@ Commit at 2017-01-04T01:35:11 - Update project dependencies
 Commit at 2017-01-03T20:02:07 - Revert previous change
 Commit at 2017-01-04T23:57:14 - Clean up unused variables
 Commit at 2017-01-05T03:08:31 - WIP: experimenting with new layout
+Commit at 2017-01-04T23:52:39 - Add unit tests for core module
