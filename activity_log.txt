@@ -651,3 +651,4 @@ Commit at 2017-01-05T03:08:31 - WIP: experimenting with new layout
 Commit at 2017-01-04T23:52:39 - Add unit tests for core module
 Commit at 2017-01-05T19:20:55 - Update README with setup instructions
 Commit at 2017-01-06T22:31:50 - Optimize query performance
+Commit at 2017-01-07T01:47:17 - Clean up unused variables
