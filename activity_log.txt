@@ -8838,3 +8838,4 @@ Commit at 2017-01-08T19:09:29 - Improve UI spacing and layout
 Commit at 2017-01-09T03:39:58 - Implement error handling middleware
 Commit at 2017-01-10T19:11:16 - Implement error handling middleware
 Commit at 2017-01-10T22:29:25 - Hotfix for null reference bug
+Commit at 2017-01-11T20:39:27 - Fix broken link in documentation
