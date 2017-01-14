@@ -661,3 +661,4 @@ Commit at 2017-01-12T00:22:56 - Update project dependencies
 Commit at 2017-01-11T21:31:30 - Fix broken link in documentation
 Commit at 2017-01-14T09:10:58 - Update CI/CD pipeline config
 Commit at 2017-01-14T02:33:54 - Update CI/CD pipeline config
+Commit at 2017-01-14T01:31:04 - Improve UI spacing and layout
