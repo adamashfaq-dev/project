@@ -8856,3 +8856,4 @@ Commit at 2017-01-17T21:51:41 - Hotfix for null reference bug
 Commit at 2017-01-17T20:59:40 - Initial commit for new module
 Commit at 2017-01-17T22:36:12 - Fix edge case in data parsing
 Commit at 2017-01-19T00:05:46 - Fix edge case in data parsing
+Commit at 2017-01-18T20:51:01 - Merge branch 'feature/update'
