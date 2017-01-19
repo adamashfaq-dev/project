@@ -668,3 +668,4 @@ Commit at 2017-01-17T20:58:22 - Update README with setup instructions
 Commit at 2017-01-18T00:19:30 - Revert previous change
 Commit at 2017-01-17T22:08:45 - Add unit tests for core module
 Commit at 2017-01-18T23:35:19 - Fix broken link in documentation
+Commit at 2017-01-19T02:02:07 - Update project dependencies
