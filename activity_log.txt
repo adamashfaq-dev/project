@@ -8860,3 +8860,4 @@ Commit at 2017-01-18T20:51:01 - Merge branch 'feature/update'
 Commit at 2017-01-18T23:30:18 - Update README with setup instructions
 Commit at 2017-01-19T02:34:01 - Add unit tests for core module
 Commit at 2017-01-20T02:20:22 - Revert previous change
+Commit at 2017-01-20T02:46:37 - Patch security vulnerability
