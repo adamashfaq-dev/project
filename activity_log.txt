@@ -672,3 +672,4 @@ Commit at 2017-01-19T02:02:07 - Update project dependencies
 Commit at 2017-01-19T07:24:22 - Hotfix for null reference bug
 Commit at 2017-01-19T01:51:24 - Add unit tests for core module
 Commit at 2017-01-19T03:44:07 - Add unit tests for core module
+Commit at 2017-01-20T07:48:48 - Update CI/CD pipeline config
