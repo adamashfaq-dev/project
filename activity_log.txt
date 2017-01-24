@@ -683,3 +683,4 @@ Commit at 2017-01-21T22:45:37 - Refactor component architecture
 Commit at 2017-01-21T21:20:52 - Update CI/CD pipeline config
 Commit at 2017-01-22T20:27:16 - Minor typo fixes
 Commit at 2017-01-23T01:46:36 - Initial commit for new module
+Commit at 2017-01-23T23:26:15 - Add unit tests for core module
