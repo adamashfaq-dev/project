@@ -8865,3 +8865,4 @@ Commit at 2017-01-19T19:34:44 - Revert previous change
 Commit at 2017-01-20T19:57:08 - Implement error handling middleware
 Commit at 2017-01-21T02:31:37 - Refactor component architecture
 Commit at 2017-01-23T23:43:47 - Minor typo fixes
+Commit at 2017-01-23T20:57:11 - Update README with setup instructions
