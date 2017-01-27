@@ -690,3 +690,4 @@ Commit at 2017-01-24T23:22:42 - WIP: experimenting with new layout
 Commit at 2017-01-26T00:50:27 - Merge branch 'feature/update'
 Commit at 2017-01-26T22:30:23 - Update project dependencies
 Commit at 2017-01-27T01:22:06 - Implement error handling middleware
+Commit at 2017-01-26T20:21:06 - Hotfix for null reference bug
