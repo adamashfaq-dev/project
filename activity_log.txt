@@ -8881,3 +8881,4 @@ Commit at 2017-01-30T22:09:54 - Patch security vulnerability
 Commit at 2017-01-31T07:05:00 - Minor typo fixes
 Commit at 2017-01-31T01:31:14 - Update CI/CD pipeline config
 Commit at 2017-01-30T20:43:16 - Merge branch 'feature/update'
+Commit at 2017-01-31T01:33:36 - Add unit tests for core module
