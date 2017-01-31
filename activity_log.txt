@@ -8884,3 +8884,4 @@ Commit at 2017-01-30T20:43:16 - Merge branch 'feature/update'
 Commit at 2017-01-31T01:33:36 - Add unit tests for core module
 Commit at 2017-01-31T01:58:51 - Update README with setup instructions
 Commit at 2017-01-31T02:56:32 - Update README with setup instructions
+Commit at 2017-01-31T07:16:43 - Revert previous change
