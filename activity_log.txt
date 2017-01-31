@@ -8886,3 +8886,4 @@ Commit at 2017-01-31T01:58:51 - Update README with setup instructions
 Commit at 2017-01-31T02:56:32 - Update README with setup instructions
 Commit at 2017-01-31T07:16:43 - Revert previous change
 Commit at 2017-01-30T23:24:43 - Clean up unused variables
+Commit at 2017-01-30T23:28:57 - Optimize query performance
