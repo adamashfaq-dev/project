@@ -8889,3 +8889,4 @@ Commit at 2017-01-30T23:24:43 - Clean up unused variables
 Commit at 2017-01-30T23:28:57 - Optimize query performance
 Commit at 2017-01-30T19:14:25 - WIP: experimenting with new layout
 Commit at 2017-02-01T09:45:30 - Update project dependencies
+Commit at 2017-01-31T22:35:24 - Revert previous change
