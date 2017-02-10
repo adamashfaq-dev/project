@@ -710,3 +710,4 @@ Commit at 2017-02-08T19:19:05 - Patch security vulnerability
 Commit at 2017-02-09T19:53:02 - Improve UI spacing and layout
 Commit at 2017-02-10T02:06:04 - Optimize query performance
 Commit at 2017-02-09T19:51:10 - Fix broken link in documentation
+Commit at 2017-02-09T22:10:32 - Hotfix for null reference bug
