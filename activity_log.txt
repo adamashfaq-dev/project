@@ -8909,3 +8909,4 @@ Commit at 2017-02-14T03:47:54 - Update README with setup instructions
 Commit at 2017-02-14T01:44:36 - Hotfix for null reference bug
 Commit at 2017-02-14T09:26:57 - Update project dependencies
 Commit at 2017-02-13T19:04:18 - Optimize query performance
+Commit at 2017-02-15T00:17:53 - Fix broken link in documentation
