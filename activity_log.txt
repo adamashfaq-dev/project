@@ -725,3 +725,4 @@ Commit at 2017-02-16T01:36:00 - Add unit tests for core module
 Commit at 2017-02-15T19:06:26 - Update README with setup instructions
 Commit at 2017-02-16T03:32:58 - Update README with setup instructions
 Commit at 2017-02-16T01:05:32 - Implement error handling middleware
+Commit at 2017-02-17T00:06:10 - Minor typo fixes
