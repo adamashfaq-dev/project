@@ -732,3 +732,4 @@ Commit at 2017-02-16T23:06:56 - Minor typo fixes
 Commit at 2017-02-16T20:18:04 - Revert previous change
 Commit at 2017-02-17T21:49:42 - Hotfix for null reference bug
 Commit at 2017-02-17T20:49:02 - Revert previous change
+Commit at 2017-02-17T23:48:52 - Patch security vulnerability
