@@ -730,3 +730,4 @@ Commit at 2017-02-16T22:30:37 - WIP: experimenting with new layout
 Commit at 2017-02-16T23:35:33 - Minor typo fixes
 Commit at 2017-02-16T23:06:56 - Minor typo fixes
 Commit at 2017-02-16T20:18:04 - Revert previous change
+Commit at 2017-02-17T21:49:42 - Hotfix for null reference bug
