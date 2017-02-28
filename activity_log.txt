@@ -747,3 +747,4 @@ Commit at 2017-02-24T07:18:33 - Refactor component architecture
 Commit at 2017-02-25T00:47:01 - Refactor component architecture
 Commit at 2017-02-24T20:38:29 - Implement error handling middleware
 Commit at 2017-02-27T21:18:00 - Add unit tests for core module
+Commit at 2017-02-28T08:46:02 - Add unit tests for core module
