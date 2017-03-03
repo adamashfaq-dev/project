@@ -752,3 +752,4 @@ Commit at 2017-03-01T00:46:13 - Improve UI spacing and layout
 Commit at 2017-03-01T03:30:45 - Hotfix for null reference bug
 Commit at 2017-03-02T03:55:32 - WIP: experimenting with new layout
 Commit at 2017-03-02T23:40:34 - Revert previous change
+Commit at 2017-03-02T21:41:20 - Add unit tests for core module
