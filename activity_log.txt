@@ -8933,3 +8933,4 @@ Commit at 2017-02-26T00:36:26 - Fix broken link in documentation
 Commit at 2017-02-28T09:55:25 - Fix broken link in documentation
 Commit at 2017-02-27T19:47:09 - Clean up unused variables
 Commit at 2017-03-02T03:40:40 - Update CI/CD pipeline config
+Commit at 2017-03-03T03:52:37 - Add unit tests for core module
