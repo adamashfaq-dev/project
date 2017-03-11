@@ -762,3 +762,4 @@ Commit at 2017-03-09T07:29:48 - Optimize query performance
 Commit at 2017-03-09T00:41:52 - Merge branch 'feature/update'
 Commit at 2017-03-09T01:58:39 - Patch security vulnerability
 Commit at 2017-03-08T23:26:14 - Improve UI spacing and layout
+Commit at 2017-03-11T01:29:00 - Fix broken link in documentation
