@@ -766,3 +766,4 @@ Commit at 2017-03-11T01:29:00 - Fix broken link in documentation
 Commit at 2017-03-10T20:09:01 - WIP: experimenting with new layout
 Commit at 2017-03-11T06:36:52 - Optimize query performance
 Commit at 2017-03-11T03:57:01 - Minor typo fixes
+Commit at 2017-03-14T09:41:46 - Add unit tests for core module
