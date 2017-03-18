@@ -775,3 +775,4 @@ Commit at 2017-03-16T02:39:02 - Minor typo fixes
 Commit at 2017-03-16T00:34:02 - Minor typo fixes
 Commit at 2017-03-15T23:46:12 - Refactor component architecture
 Commit at 2017-03-16T02:29:04 - Refactor component architecture
+Commit at 2017-03-18T00:49:29 - Hotfix for null reference bug
