@@ -777,3 +777,4 @@ Commit at 2017-03-15T23:46:12 - Refactor component architecture
 Commit at 2017-03-16T02:29:04 - Refactor component architecture
 Commit at 2017-03-18T00:49:29 - Hotfix for null reference bug
 Commit at 2017-03-17T19:02:14 - Improve UI spacing and layout
+Commit at 2017-03-18T03:43:40 - Hotfix for null reference bug
