@@ -783,3 +783,4 @@ Commit at 2017-03-17T21:48:12 - Update README with setup instructions
 Commit at 2017-03-21T01:47:37 - Fix edge case in data parsing
 Commit at 2017-03-20T23:32:26 - Initial commit for new module
 Commit at 2017-03-21T19:24:23 - Implement error handling middleware
+Commit at 2017-03-22T03:51:20 - Fix broken link in documentation
