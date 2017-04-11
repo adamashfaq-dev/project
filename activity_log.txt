@@ -813,3 +813,4 @@ Commit at 2017-04-07T22:57:51 - Revert previous change
 Commit at 2017-04-07T23:23:04 - Refactor component architecture
 Commit at 2017-04-08T08:58:04 - Revert previous change
 Commit at 2017-04-10T20:09:06 - Clean up unused variables
+Commit at 2017-04-10T21:06:55 - Add unit tests for core module
