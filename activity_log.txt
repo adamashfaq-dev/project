@@ -8993,3 +8993,4 @@ Commit at 2017-04-06T00:23:40 - Update CI/CD pipeline config
 Commit at 2017-04-08T00:52:24 - Hotfix for null reference bug
 Commit at 2017-04-07T19:39:23 - Update README with setup instructions
 Commit at 2017-04-13T06:27:44 - Refactor component architecture
+Commit at 2017-04-13T03:37:44 - Clean up unused variables
