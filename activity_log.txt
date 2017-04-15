@@ -830,3 +830,4 @@ Commit at 2017-04-14T02:13:38 - Merge branch 'feature/update'
 Commit at 2017-04-13T23:54:44 - WIP: experimenting with new layout
 Commit at 2017-04-14T09:15:19 - Hotfix for null reference bug
 Commit at 2017-04-13T22:18:26 - Revert previous change
+Commit at 2017-04-14T22:31:29 - Optimize query performance
