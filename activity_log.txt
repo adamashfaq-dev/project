@@ -9003,3 +9003,4 @@ Commit at 2017-04-17T21:55:57 - Optimize query performance
 Commit at 2017-04-18T01:19:59 - Clean up unused variables
 Commit at 2017-04-17T21:01:32 - Hotfix for null reference bug
 Commit at 2017-04-18T06:30:31 - Revert previous change
+Commit at 2017-04-18T21:48:41 - Improve UI spacing and layout
