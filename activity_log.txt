@@ -848,3 +848,4 @@ Commit at 2017-04-25T23:27:36 - Merge branch 'feature/update'
 Commit at 2017-04-25T20:25:50 - Revert previous change
 Commit at 2017-04-26T03:27:02 - Fix broken link in documentation
 Commit at 2017-04-26T20:48:50 - Update project dependencies
+Commit at 2017-04-26T23:13:43 - WIP: experimenting with new layout
