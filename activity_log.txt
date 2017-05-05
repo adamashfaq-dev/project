@@ -9025,3 +9025,4 @@ Commit at 2017-04-29T01:21:42 - Fix broken link in documentation
 Commit at 2017-04-29T01:45:29 - Add unit tests for core module
 Commit at 2017-05-03T07:17:56 - Initial commit for new module
 Commit at 2017-05-04T02:58:34 - Patch security vulnerability
+Commit at 2017-05-05T00:11:07 - Update README with setup instructions
