@@ -857,3 +857,4 @@ Commit at 2017-05-04T23:31:59 - Update README with setup instructions
 Commit at 2017-05-05T21:05:04 - Fix broken link in documentation
 Commit at 2017-05-05T21:59:16 - Update README with setup instructions
 Commit at 2017-05-09T01:13:13 - Patch security vulnerability
+Commit at 2017-05-09T01:08:56 - Add unit tests for core module
