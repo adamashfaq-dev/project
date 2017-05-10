@@ -9032,3 +9032,4 @@ Commit at 2017-05-05T19:15:00 - Patch security vulnerability
 Commit at 2017-05-05T19:12:29 - Revert previous change
 Commit at 2017-05-09T08:57:00 - Patch security vulnerability
 Commit at 2017-05-08T23:21:46 - Add unit tests for core module
+Commit at 2017-05-09T19:13:46 - Fix broken link in documentation
