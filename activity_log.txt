@@ -9034,3 +9034,4 @@ Commit at 2017-05-09T08:57:00 - Patch security vulnerability
 Commit at 2017-05-08T23:21:46 - Add unit tests for core module
 Commit at 2017-05-09T19:13:46 - Fix broken link in documentation
 Commit at 2017-05-10T07:32:52 - Merge branch 'feature/update'
+Commit at 2017-05-11T03:19:11 - Hotfix for null reference bug
