@@ -860,3 +860,4 @@ Commit at 2017-05-09T01:13:13 - Patch security vulnerability
 Commit at 2017-05-09T01:08:56 - Add unit tests for core module
 Commit at 2017-05-09T23:20:31 - Update CI/CD pipeline config
 Commit at 2017-05-10T02:34:53 - Revert previous change
+Commit at 2017-05-10T20:53:19 - Implement error handling middleware
