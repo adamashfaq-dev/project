@@ -863,3 +863,4 @@ Commit at 2017-05-10T02:34:53 - Revert previous change
 Commit at 2017-05-10T20:53:19 - Implement error handling middleware
 Commit at 2017-05-10T22:06:37 - Fix broken link in documentation
 Commit at 2017-05-10T21:54:26 - Merge branch 'feature/update'
+Commit at 2017-05-12T00:47:23 - Merge branch 'feature/update'
