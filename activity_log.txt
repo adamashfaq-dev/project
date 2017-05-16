@@ -9046,3 +9046,4 @@ Commit at 2017-05-12T20:19:43 - Optimize query performance
 Commit at 2017-05-12T23:07:59 - Optimize query performance
 Commit at 2017-05-15T20:30:53 - Clean up unused variables
 Commit at 2017-05-15T23:10:50 - Initial commit for new module
+Commit at 2017-05-16T01:53:24 - Implement error handling middleware
