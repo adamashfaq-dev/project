@@ -9052,3 +9052,4 @@ Commit at 2017-05-15T21:26:02 - Merge branch 'feature/update'
 Commit at 2017-05-17T00:28:34 - Implement error handling middleware
 Commit at 2017-05-17T06:47:22 - Hotfix for null reference bug
 Commit at 2017-05-17T00:12:43 - Revert previous change
+Commit at 2017-05-16T23:07:15 - Update project dependencies
