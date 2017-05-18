@@ -9055,3 +9055,4 @@ Commit at 2017-05-17T00:12:43 - Revert previous change
 Commit at 2017-05-16T23:07:15 - Update project dependencies
 Commit at 2017-05-18T03:33:06 - Hotfix for null reference bug
 Commit at 2017-05-17T23:01:26 - Clean up unused variables
+Commit at 2017-05-17T20:18:21 - Implement error handling middleware
