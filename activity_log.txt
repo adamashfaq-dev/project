@@ -869,3 +869,4 @@ Commit at 2017-05-16T02:43:45 - Fix edge case in data parsing
 Commit at 2017-05-15T20:50:52 - Optimize query performance
 Commit at 2017-05-15T21:32:04 - Initial commit for new module
 Commit at 2017-05-15T23:51:23 - Update README with setup instructions
+Commit at 2017-05-17T23:29:29 - Optimize query performance
