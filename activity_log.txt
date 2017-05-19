@@ -9057,3 +9057,4 @@ Commit at 2017-05-18T03:33:06 - Hotfix for null reference bug
 Commit at 2017-05-17T23:01:26 - Clean up unused variables
 Commit at 2017-05-17T20:18:21 - Implement error handling middleware
 Commit at 2017-05-18T22:41:18 - Update project dependencies
+Commit at 2017-05-18T20:23:08 - Optimize query performance
