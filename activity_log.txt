@@ -9064,3 +9064,4 @@ Commit at 2017-05-20T01:13:55 - Optimize query performance
 Commit at 2017-05-20T03:42:13 - Improve UI spacing and layout
 Commit at 2017-05-20T00:21:18 - Initial commit for new module
 Commit at 2017-05-20T23:03:07 - Revert previous change
+Commit at 2017-05-20T21:53:39 - Add unit tests for core module
