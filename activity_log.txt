@@ -9068,3 +9068,4 @@ Commit at 2017-05-20T21:53:39 - Add unit tests for core module
 Commit at 2017-05-20T22:27:13 - Improve UI spacing and layout
 Commit at 2017-05-23T00:10:43 - Update README with setup instructions
 Commit at 2017-05-22T23:39:36 - WIP: experimenting with new layout
+Commit at 2017-05-23T02:54:55 - Refactor component architecture
