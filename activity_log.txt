@@ -9070,3 +9070,4 @@ Commit at 2017-05-23T00:10:43 - Update README with setup instructions
 Commit at 2017-05-22T23:39:36 - WIP: experimenting with new layout
 Commit at 2017-05-23T02:54:55 - Refactor component architecture
 Commit at 2017-05-23T20:47:29 - Refactor component architecture
+Commit at 2017-05-24T01:07:32 - Fix broken link in documentation
