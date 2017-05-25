@@ -885,3 +885,4 @@ Commit at 2017-05-20T22:58:25 - Clean up unused variables
 Commit at 2017-05-22T22:33:56 - Update README with setup instructions
 Commit at 2017-05-23T01:22:01 - Implement error handling middleware
 Commit at 2017-05-24T00:23:04 - Clean up unused variables
+Commit at 2017-05-25T01:40:40 - Fix broken link in documentation
