@@ -895,3 +895,4 @@ Commit at 2017-05-27T00:29:56 - Merge branch 'feature/update'
 Commit at 2017-05-26T21:48:39 - WIP: experimenting with new layout
 Commit at 2017-05-29T03:20:47 - Refactor component architecture
 Commit at 2017-05-29T19:15:24 - Hotfix for null reference bug
+Commit at 2017-05-30T21:51:52 - Refactor component architecture
