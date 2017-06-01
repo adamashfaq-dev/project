@@ -9080,3 +9080,4 @@ Commit at 2017-05-26T23:46:01 - WIP: experimenting with new layout
 Commit at 2017-05-30T03:06:39 - Initial commit for new module
 Commit at 2017-05-29T19:30:24 - Merge branch 'feature/update'
 Commit at 2017-05-31T21:01:01 - Implement error handling middleware
+Commit at 2017-05-31T23:13:33 - Clean up unused variables
