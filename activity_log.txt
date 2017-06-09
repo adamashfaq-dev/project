@@ -9088,3 +9088,4 @@ Commit at 2017-06-07T19:04:32 - Update CI/CD pipeline config
 Commit at 2017-06-08T08:12:13 - Update README with setup instructions
 Commit at 2017-06-07T21:10:37 - Merge branch 'feature/update'
 Commit at 2017-06-08T21:05:08 - Revert previous change
+Commit at 2017-06-09T03:28:50 - Implement error handling middleware
