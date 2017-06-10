@@ -909,3 +909,4 @@ Commit at 2017-06-06T23:53:32 - Patch security vulnerability
 Commit at 2017-06-07T20:49:50 - Improve UI spacing and layout
 Commit at 2017-06-08T02:09:43 - Hotfix for null reference bug
 Commit at 2017-06-08T07:20:53 - Hotfix for null reference bug
+Commit at 2017-06-09T19:41:33 - Fix broken link in documentation
