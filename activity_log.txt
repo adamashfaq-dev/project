@@ -9107,3 +9107,4 @@ Commit at 2017-06-13T20:46:40 - Update README with setup instructions
 Commit at 2017-06-14T23:43:12 - Refactor component architecture
 Commit at 2017-06-14T19:00:47 - Patch security vulnerability
 Commit at 2017-06-15T03:23:16 - Merge branch 'feature/update'
+Commit at 2017-06-15T23:41:52 - Update README with setup instructions
