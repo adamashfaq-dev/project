@@ -9116,3 +9116,4 @@ Commit at 2017-06-16T01:36:33 - Improve UI spacing and layout
 Commit at 2017-06-16T23:20:11 - Minor typo fixes
 Commit at 2017-06-16T22:43:45 - Revert previous change
 Commit at 2017-06-16T19:14:14 - Update CI/CD pipeline config
+Commit at 2017-06-16T22:09:57 - Update README with setup instructions
