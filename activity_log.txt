@@ -931,3 +931,4 @@ Commit at 2017-06-19T22:10:56 - Implement error handling middleware
 Commit at 2017-06-19T20:41:05 - Revert previous change
 Commit at 2017-06-21T00:47:39 - Patch security vulnerability
 Commit at 2017-06-20T23:06:55 - Implement error handling middleware
+Commit at 2017-06-21T02:36:26 - Fix broken link in documentation
