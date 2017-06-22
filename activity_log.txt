@@ -9128,3 +9128,4 @@ Commit at 2017-06-19T19:09:05 - Improve UI spacing and layout
 Commit at 2017-06-21T03:38:20 - Fix broken link in documentation
 Commit at 2017-06-20T20:15:50 - Fix broken link in documentation
 Commit at 2017-06-20T19:21:49 - Fix broken link in documentation
+Commit at 2017-06-21T20:18:43 - Merge branch 'feature/update'
