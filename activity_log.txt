@@ -939,3 +939,4 @@ Commit at 2017-06-24T03:43:42 - WIP: experimenting with new layout
 Commit at 2017-06-27T08:04:19 - Minor typo fixes
 Commit at 2017-06-26T21:48:05 - Implement error handling middleware
 Commit at 2017-06-26T19:10:38 - Hotfix for null reference bug
+Commit at 2017-06-27T19:45:12 - Fix edge case in data parsing
