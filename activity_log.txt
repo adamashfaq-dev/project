@@ -949,3 +949,4 @@ Commit at 2017-07-05T20:42:43 - Fix broken link in documentation
 Commit at 2017-07-06T02:51:34 - Fix broken link in documentation
 Commit at 2017-07-06T23:48:18 - Minor typo fixes
 Commit at 2017-07-07T21:16:19 - Patch security vulnerability
+Commit at 2017-07-11T01:56:51 - Fix broken link in documentation
