@@ -951,3 +951,4 @@ Commit at 2017-07-06T23:48:18 - Minor typo fixes
 Commit at 2017-07-07T21:16:19 - Patch security vulnerability
 Commit at 2017-07-11T01:56:51 - Fix broken link in documentation
 Commit at 2017-07-10T23:17:18 - WIP: experimenting with new layout
+Commit at 2017-07-11T23:03:46 - Optimize query performance
