@@ -9156,3 +9156,4 @@ Commit at 2017-07-10T23:28:33 - Refactor component architecture
 Commit at 2017-07-10T23:03:27 - Clean up unused variables
 Commit at 2017-07-11T07:28:48 - Improve UI spacing and layout
 Commit at 2017-07-11T23:24:39 - Update README with setup instructions
+Commit at 2017-07-12T02:05:07 - Update README with setup instructions
