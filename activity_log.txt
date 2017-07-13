@@ -9159,3 +9159,4 @@ Commit at 2017-07-11T23:24:39 - Update README with setup instructions
 Commit at 2017-07-12T02:05:07 - Update README with setup instructions
 Commit at 2017-07-12T00:12:15 - WIP: experimenting with new layout
 Commit at 2017-07-12T00:53:01 - Hotfix for null reference bug
+Commit at 2017-07-12T23:26:51 - Refactor component architecture
