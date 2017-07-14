@@ -9162,3 +9162,4 @@ Commit at 2017-07-12T00:53:01 - Hotfix for null reference bug
 Commit at 2017-07-12T23:26:51 - Refactor component architecture
 Commit at 2017-07-12T22:57:58 - Fix edge case in data parsing
 Commit at 2017-07-12T20:32:34 - Add unit tests for core module
+Commit at 2017-07-14T01:22:43 - Fix broken link in documentation
