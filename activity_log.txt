@@ -9177,3 +9177,4 @@ Commit at 2017-07-17T03:12:09 - Merge branch 'feature/update'
 Commit at 2017-07-17T01:27:09 - Refactor component architecture
 Commit at 2017-07-18T00:54:26 - Minor typo fixes
 Commit at 2017-07-17T19:24:11 - Revert previous change
+Commit at 2017-07-18T03:02:08 - Add unit tests for core module
