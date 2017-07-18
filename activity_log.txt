@@ -9179,3 +9179,4 @@ Commit at 2017-07-18T00:54:26 - Minor typo fixes
 Commit at 2017-07-17T19:24:11 - Revert previous change
 Commit at 2017-07-18T03:02:08 - Add unit tests for core module
 Commit at 2017-07-18T06:56:48 - Revert previous change
+Commit at 2017-07-17T22:08:18 - Refactor component architecture
