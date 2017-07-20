@@ -977,3 +977,4 @@ Commit at 2017-07-18T02:53:11 - Add unit tests for core module
 Commit at 2017-07-18T03:01:11 - Hotfix for null reference bug
 Commit at 2017-07-18T06:39:44 - Minor typo fixes
 Commit at 2017-07-18T02:01:33 - Improve UI spacing and layout
+Commit at 2017-07-20T06:19:50 - Hotfix for null reference bug
