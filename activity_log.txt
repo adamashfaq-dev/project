@@ -9183,3 +9183,4 @@ Commit at 2017-07-17T22:08:18 - Refactor component architecture
 Commit at 2017-07-19T03:17:50 - Hotfix for null reference bug
 Commit at 2017-07-19T02:15:57 - Revert previous change
 Commit at 2017-07-18T22:35:05 - Improve UI spacing and layout
+Commit at 2017-07-21T20:58:11 - WIP: experimenting with new layout
