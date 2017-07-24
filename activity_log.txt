@@ -9185,3 +9185,4 @@ Commit at 2017-07-19T02:15:57 - Revert previous change
 Commit at 2017-07-18T22:35:05 - Improve UI spacing and layout
 Commit at 2017-07-21T20:58:11 - WIP: experimenting with new layout
 Commit at 2017-07-22T00:07:52 - WIP: experimenting with new layout
+Commit at 2017-07-23T19:27:17 - Update README with setup instructions
