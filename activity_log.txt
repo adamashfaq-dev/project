@@ -9187,3 +9187,4 @@ Commit at 2017-07-21T20:58:11 - WIP: experimenting with new layout
 Commit at 2017-07-22T00:07:52 - WIP: experimenting with new layout
 Commit at 2017-07-23T19:27:17 - Update README with setup instructions
 Commit at 2017-07-25T00:09:47 - Add unit tests for core module
+Commit at 2017-07-26T08:14:32 - Update CI/CD pipeline config
