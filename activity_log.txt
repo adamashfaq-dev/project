@@ -992,3 +992,4 @@ Commit at 2017-07-21T23:00:20 - Hotfix for null reference bug
 Commit at 2017-07-22T03:03:30 - Improve UI spacing and layout
 Commit at 2017-07-24T20:39:57 - Hotfix for null reference bug
 Commit at 2017-07-26T02:22:27 - Optimize query performance
+Commit at 2017-07-26T22:40:43 - Fix broken link in documentation
