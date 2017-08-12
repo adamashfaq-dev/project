@@ -1007,3 +1007,4 @@ Commit at 2017-08-08T20:40:29 - Optimize query performance
 Commit at 2017-08-09T23:01:15 - Update CI/CD pipeline config
 Commit at 2017-08-09T20:22:15 - WIP: experimenting with new layout
 Commit at 2017-08-09T19:12:25 - Clean up unused variables
+Commit at 2017-08-11T22:45:26 - Fix broken link in documentation
