@@ -9235,3 +9235,4 @@ Commit at 2017-08-15T19:33:51 - Update README with setup instructions
 Commit at 2017-08-16T03:33:04 - Add unit tests for core module
 Commit at 2017-08-16T20:21:10 - Merge branch 'feature/update'
 Commit at 2017-08-17T03:12:34 - WIP: experimenting with new layout
+Commit at 2017-08-17T06:13:59 - Add unit tests for core module
