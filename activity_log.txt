@@ -9236,3 +9236,4 @@ Commit at 2017-08-16T03:33:04 - Add unit tests for core module
 Commit at 2017-08-16T20:21:10 - Merge branch 'feature/update'
 Commit at 2017-08-17T03:12:34 - WIP: experimenting with new layout
 Commit at 2017-08-17T06:13:59 - Add unit tests for core module
+Commit at 2017-08-17T20:22:37 - Optimize query performance
