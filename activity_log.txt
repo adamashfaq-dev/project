@@ -1022,3 +1022,4 @@ Commit at 2017-08-16T19:59:01 - Implement error handling middleware
 Commit at 2017-08-17T00:16:20 - Minor typo fixes
 Commit at 2017-08-16T21:38:58 - Optimize query performance
 Commit at 2017-08-17T20:46:20 - Fix edge case in data parsing
+Commit at 2017-08-17T20:23:45 - Fix broken link in documentation
