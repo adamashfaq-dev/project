@@ -9249,3 +9249,4 @@ Commit at 2017-08-21T19:24:58 - Initial commit for new module
 Commit at 2017-08-21T21:01:57 - WIP: experimenting with new layout
 Commit at 2017-08-23T07:41:05 - Revert previous change
 Commit at 2017-08-23T01:25:34 - Update CI/CD pipeline config
+Commit at 2017-08-22T22:50:17 - Update README with setup instructions
