@@ -9256,3 +9256,4 @@ Commit at 2017-08-23T20:40:15 - Implement error handling middleware
 Commit at 2017-08-25T23:44:26 - Update project dependencies
 Commit at 2017-08-26T03:17:46 - Initial commit for new module
 Commit at 2017-08-28T23:10:06 - Update README with setup instructions
+Commit at 2017-08-29T22:00:12 - Clean up unused variables
