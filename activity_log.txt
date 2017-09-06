@@ -9264,3 +9264,4 @@ Commit at 2017-09-05T02:01:55 - Add unit tests for core module
 Commit at 2017-09-05T00:00:20 - Merge branch 'feature/update'
 Commit at 2017-09-04T23:16:57 - Add unit tests for core module
 Commit at 2017-09-06T01:37:09 - WIP: experimenting with new layout
+Commit at 2017-09-06T03:11:17 - Implement error handling middleware
