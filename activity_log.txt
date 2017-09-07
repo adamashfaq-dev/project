@@ -9266,3 +9266,4 @@ Commit at 2017-09-04T23:16:57 - Add unit tests for core module
 Commit at 2017-09-06T01:37:09 - WIP: experimenting with new layout
 Commit at 2017-09-06T03:11:17 - Implement error handling middleware
 Commit at 2017-09-07T06:45:46 - Fix edge case in data parsing
+Commit at 2017-09-06T21:59:55 - Implement error handling middleware
