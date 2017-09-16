@@ -1070,3 +1070,4 @@ Commit at 2017-09-15T01:07:40 - WIP: experimenting with new layout
 Commit at 2017-09-15T02:19:17 - Refactor component architecture
 Commit at 2017-09-16T03:47:02 - Optimize query performance
 Commit at 2017-09-15T23:36:34 - Minor typo fixes
+Commit at 2017-09-16T02:07:44 - Hotfix for null reference bug
