@@ -9290,3 +9290,4 @@ Commit at 2017-09-16T09:27:55 - Fix edge case in data parsing
 Commit at 2017-09-15T19:06:40 - Optimize query performance
 Commit at 2017-09-15T21:24:59 - Minor typo fixes
 Commit at 2017-09-16T00:18:15 - Update project dependencies
+Commit at 2017-09-19T20:00:26 - Fix broken link in documentation
