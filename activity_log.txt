@@ -9295,3 +9295,4 @@ Commit at 2017-09-20T01:02:57 - Hotfix for null reference bug
 Commit at 2017-09-21T01:53:06 - Update CI/CD pipeline config
 Commit at 2017-09-20T19:37:00 - Implement error handling middleware
 Commit at 2017-09-21T03:56:24 - Merge branch 'feature/update'
+Commit at 2017-09-22T09:41:24 - Fix broken link in documentation
