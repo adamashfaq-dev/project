@@ -1087,3 +1087,4 @@ Commit at 2017-09-22T00:36:10 - Hotfix for null reference bug
 Commit at 2017-09-21T21:09:53 - Fix edge case in data parsing
 Commit at 2017-09-22T03:16:17 - Minor typo fixes
 Commit at 2017-09-21T21:41:30 - Merge branch 'feature/update'
+Commit at 2017-09-23T03:13:05 - Hotfix for null reference bug
