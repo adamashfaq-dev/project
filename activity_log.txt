@@ -1089,3 +1089,4 @@ Commit at 2017-09-22T03:16:17 - Minor typo fixes
 Commit at 2017-09-21T21:41:30 - Merge branch 'feature/update'
 Commit at 2017-09-23T03:13:05 - Hotfix for null reference bug
 Commit at 2017-09-22T23:15:11 - Refactor component architecture
+Commit at 2017-09-23T02:37:26 - Revert previous change
