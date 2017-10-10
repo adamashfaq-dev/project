@@ -9319,3 +9319,4 @@ Commit at 2017-10-10T00:18:14 - Add unit tests for core module
 Commit at 2017-10-10T08:26:40 - Clean up unused variables
 Commit at 2017-10-09T20:15:19 - Initial commit for new module
 Commit at 2017-10-10T01:34:27 - Initial commit for new module
+Commit at 2017-10-10T02:03:39 - Hotfix for null reference bug
