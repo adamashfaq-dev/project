@@ -9315,3 +9315,4 @@ Commit at 2017-10-05T21:27:05 - Implement error handling middleware
 Commit at 2017-10-06T19:57:06 - Implement error handling middleware
 Commit at 2017-10-07T02:24:03 - Patch security vulnerability
 Commit at 2017-10-09T19:48:01 - Implement error handling middleware
+Commit at 2017-10-10T00:18:14 - Add unit tests for core module
