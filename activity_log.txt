@@ -1114,3 +1114,4 @@ Commit at 2017-10-10T20:48:25 - Hotfix for null reference bug
 Commit at 2017-10-10T22:37:18 - Update project dependencies
 Commit at 2017-10-12T02:11:10 - Clean up unused variables
 Commit at 2017-10-11T20:01:40 - Hotfix for null reference bug
+Commit at 2017-10-11T23:29:12 - WIP: experimenting with new layout
