@@ -9327,3 +9327,4 @@ Commit at 2017-10-12T09:06:18 - Refactor component architecture
 Commit at 2017-10-12T01:13:04 - Hotfix for null reference bug
 Commit at 2017-10-11T20:06:01 - Minor typo fixes
 Commit at 2017-10-12T03:49:11 - Improve UI spacing and layout
+Commit at 2017-10-12T21:44:24 - Merge branch 'feature/update'
