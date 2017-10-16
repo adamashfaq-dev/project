@@ -1122,3 +1122,4 @@ Commit at 2017-10-14T02:54:08 - Revert previous change
 Commit at 2017-10-16T01:04:09 - Implement error handling middleware
 Commit at 2017-10-15T23:24:46 - Optimize query performance
 Commit at 2017-10-16T00:40:13 - Improve UI spacing and layout
+Commit at 2017-10-16T08:11:53 - Hotfix for null reference bug
