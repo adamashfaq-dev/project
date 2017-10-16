@@ -1119,3 +1119,4 @@ Commit at 2017-10-12T00:45:29 - Hotfix for null reference bug
 Commit at 2017-10-13T21:06:53 - Refactor component architecture
 Commit at 2017-10-13T21:42:51 - Patch security vulnerability
 Commit at 2017-10-14T02:54:08 - Revert previous change
+Commit at 2017-10-16T01:04:09 - Implement error handling middleware
