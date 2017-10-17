@@ -9341,3 +9341,4 @@ Commit at 2017-10-15T02:11:39 - Optimize query performance
 Commit at 2017-10-15T03:11:31 - Fix broken link in documentation
 Commit at 2017-10-16T19:53:31 - Update CI/CD pipeline config
 Commit at 2017-10-16T20:36:59 - Update CI/CD pipeline config
+Commit at 2017-10-17T00:04:34 - Update README with setup instructions
