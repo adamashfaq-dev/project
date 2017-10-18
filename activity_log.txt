@@ -9343,3 +9343,4 @@ Commit at 2017-10-16T19:53:31 - Update CI/CD pipeline config
 Commit at 2017-10-16T20:36:59 - Update CI/CD pipeline config
 Commit at 2017-10-17T00:04:34 - Update README with setup instructions
 Commit at 2017-10-18T00:56:41 - Hotfix for null reference bug
+Commit at 2017-10-18T01:58:55 - Update README with setup instructions
