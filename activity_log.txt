@@ -1125,3 +1125,4 @@ Commit at 2017-10-16T00:40:13 - Improve UI spacing and layout
 Commit at 2017-10-16T08:11:53 - Hotfix for null reference bug
 Commit at 2017-10-17T23:55:54 - Merge branch 'feature/update'
 Commit at 2017-10-17T20:30:00 - Hotfix for null reference bug
+Commit at 2017-10-18T01:54:03 - Fix edge case in data parsing
