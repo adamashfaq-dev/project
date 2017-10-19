@@ -9346,3 +9346,4 @@ Commit at 2017-10-18T00:56:41 - Hotfix for null reference bug
 Commit at 2017-10-18T01:58:55 - Update README with setup instructions
 Commit at 2017-10-17T21:14:55 - Revert previous change
 Commit at 2017-10-17T23:13:07 - Add unit tests for core module
+Commit at 2017-10-19T00:21:12 - Update README with setup instructions
