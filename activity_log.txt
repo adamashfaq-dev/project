@@ -1130,3 +1130,4 @@ Commit at 2017-10-17T19:57:01 - Update README with setup instructions
 Commit at 2017-10-19T01:05:50 - Update CI/CD pipeline config
 Commit at 2017-10-18T21:20:43 - Implement error handling middleware
 Commit at 2017-10-19T02:06:32 - WIP: experimenting with new layout
+Commit at 2017-10-19T08:16:01 - Hotfix for null reference bug
