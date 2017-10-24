@@ -9353,3 +9353,4 @@ Commit at 2017-10-21T03:31:53 - Patch security vulnerability
 Commit at 2017-10-21T02:01:36 - Fix broken link in documentation
 Commit at 2017-10-20T22:41:21 - Revert previous change
 Commit at 2017-10-21T08:26:47 - Patch security vulnerability
+Commit at 2017-10-23T21:26:43 - Hotfix for null reference bug
