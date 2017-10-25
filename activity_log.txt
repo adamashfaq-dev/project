@@ -9355,3 +9355,4 @@ Commit at 2017-10-20T22:41:21 - Revert previous change
 Commit at 2017-10-21T08:26:47 - Patch security vulnerability
 Commit at 2017-10-23T21:26:43 - Hotfix for null reference bug
 Commit at 2017-10-25T02:03:42 - Merge branch 'feature/update'
+Commit at 2017-10-25T00:33:09 - Update README with setup instructions
