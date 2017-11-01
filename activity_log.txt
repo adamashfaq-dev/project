@@ -9361,3 +9361,4 @@ Commit at 2017-10-25T20:10:50 - Patch security vulnerability
 Commit at 2017-10-26T19:09:21 - Update CI/CD pipeline config
 Commit at 2017-10-28T20:15:43 - Revert previous change
 Commit at 2017-10-30T22:47:10 - Add unit tests for core module
+Commit at 2017-10-31T21:21:12 - Update README with setup instructions
