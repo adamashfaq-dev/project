@@ -9364,3 +9364,4 @@ Commit at 2017-10-30T22:47:10 - Add unit tests for core module
 Commit at 2017-10-31T21:21:12 - Update README with setup instructions
 Commit at 2017-10-31T19:15:33 - Update README with setup instructions
 Commit at 2017-11-01T22:31:10 - Revert previous change
+Commit at 2017-11-01T23:29:02 - Patch security vulnerability
