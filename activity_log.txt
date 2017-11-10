@@ -1157,3 +1157,4 @@ Commit at 2017-11-08T23:07:30 - Optimize query performance
 Commit at 2017-11-09T03:57:30 - Fix broken link in documentation
 Commit at 2017-11-09T00:54:42 - Merge branch 'feature/update'
 Commit at 2017-11-10T03:24:22 - Minor typo fixes
+Commit at 2017-11-10T00:46:15 - Implement error handling middleware
