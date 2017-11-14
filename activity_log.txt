@@ -1168,3 +1168,4 @@ Commit at 2017-11-09T20:33:47 - Update CI/CD pipeline config
 Commit at 2017-11-09T21:29:01 - Update CI/CD pipeline config
 Commit at 2017-11-13T22:05:22 - Merge branch 'feature/update'
 Commit at 2017-11-14T02:26:00 - Update README with setup instructions
+Commit at 2017-11-13T22:41:55 - Clean up unused variables
