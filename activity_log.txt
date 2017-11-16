@@ -1180,3 +1180,4 @@ Commit at 2017-11-15T21:39:14 - Refactor component architecture
 Commit at 2017-11-15T20:47:11 - Initial commit for new module
 Commit at 2017-11-15T22:39:28 - Revert previous change
 Commit at 2017-11-16T06:43:32 - Merge branch 'feature/update'
+Commit at 2017-11-16T09:41:49 - Fix broken link in documentation
