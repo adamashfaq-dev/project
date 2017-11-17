@@ -9406,3 +9406,4 @@ Commit at 2017-11-15T20:39:50 - Revert previous change
 Commit at 2017-11-15T20:58:24 - Revert previous change
 Commit at 2017-11-16T19:11:24 - Update CI/CD pipeline config
 Commit at 2017-11-16T22:28:39 - Update project dependencies
+Commit at 2017-11-17T01:43:38 - WIP: experimenting with new layout
