@@ -1188,3 +1188,4 @@ Commit at 2017-11-16T19:05:30 - Add unit tests for core module
 Commit at 2017-11-17T22:34:14 - Update README with setup instructions
 Commit at 2017-11-17T21:21:38 - Minor typo fixes
 Commit at 2017-11-17T20:56:01 - Revert previous change
+Commit at 2017-11-18T02:32:34 - Fix broken link in documentation
