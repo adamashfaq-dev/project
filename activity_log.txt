@@ -9432,3 +9432,4 @@ Commit at 2017-11-25T03:48:09 - Refactor component architecture
 Commit at 2017-11-24T23:23:31 - Implement error handling middleware
 Commit at 2017-11-25T03:35:32 - Fix broken link in documentation
 Commit at 2017-11-27T19:30:32 - Fix broken link in documentation
+Commit at 2017-11-28T20:45:20 - Revert previous change
