@@ -9439,3 +9439,4 @@ Commit at 2017-11-30T20:32:58 - Hotfix for null reference bug
 Commit at 2017-12-05T00:51:17 - Optimize query performance
 Commit at 2017-12-05T00:01:59 - Update README with setup instructions
 Commit at 2017-12-05T02:54:15 - Clean up unused variables
+Commit at 2017-12-06T02:22:10 - WIP: experimenting with new layout
