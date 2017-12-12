@@ -1228,3 +1228,4 @@ Commit at 2017-12-09T19:26:48 - Merge branch 'feature/update'
 Commit at 2017-12-10T22:13:47 - Refactor component architecture
 Commit at 2017-12-11T00:30:12 - Hotfix for null reference bug
 Commit at 2017-12-12T03:02:38 - Refactor component architecture
+Commit at 2017-12-12T01:36:32 - Implement error handling middleware
