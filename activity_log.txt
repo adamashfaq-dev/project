@@ -9447,3 +9447,4 @@ Commit at 2017-12-08T20:29:26 - Clean up unused variables
 Commit at 2017-12-08T23:29:13 - Optimize query performance
 Commit at 2017-12-12T07:35:27 - Hotfix for null reference bug
 Commit at 2017-12-11T19:36:45 - Fix edge case in data parsing
+Commit at 2017-12-12T00:53:12 - Optimize query performance
