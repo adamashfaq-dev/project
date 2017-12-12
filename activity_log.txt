@@ -9445,3 +9445,4 @@ Commit at 2017-12-07T22:53:16 - Optimize query performance
 Commit at 2017-12-07T21:50:08 - Refactor component architecture
 Commit at 2017-12-08T20:29:26 - Clean up unused variables
 Commit at 2017-12-08T23:29:13 - Optimize query performance
+Commit at 2017-12-12T07:35:27 - Hotfix for null reference bug
