@@ -1229,3 +1229,4 @@ Commit at 2017-12-10T22:13:47 - Refactor component architecture
 Commit at 2017-12-11T00:30:12 - Hotfix for null reference bug
 Commit at 2017-12-12T03:02:38 - Refactor component architecture
 Commit at 2017-12-12T01:36:32 - Implement error handling middleware
+Commit at 2017-12-13T01:24:36 - Minor typo fixes
