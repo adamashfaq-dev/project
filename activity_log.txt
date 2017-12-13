@@ -1232,3 +1232,4 @@ Commit at 2017-12-12T01:36:32 - Implement error handling middleware
 Commit at 2017-12-13T01:24:36 - Minor typo fixes
 Commit at 2017-12-13T03:47:55 - Revert previous change
 Commit at 2017-12-13T01:27:16 - WIP: experimenting with new layout
+Commit at 2017-12-12T22:48:50 - Patch security vulnerability
