@@ -9454,3 +9454,4 @@ Commit at 2017-12-12T19:44:57 - Minor typo fixes
 Commit at 2017-12-13T02:14:26 - Update project dependencies
 Commit at 2017-12-14T01:14:45 - Fix broken link in documentation
 Commit at 2017-12-13T21:25:44 - Hotfix for null reference bug
+Commit at 2017-12-13T19:59:25 - Fix edge case in data parsing
