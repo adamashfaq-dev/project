@@ -9457,3 +9457,4 @@ Commit at 2017-12-13T21:25:44 - Hotfix for null reference bug
 Commit at 2017-12-13T19:59:25 - Fix edge case in data parsing
 Commit at 2017-12-13T23:27:06 - Revert previous change
 Commit at 2017-12-13T21:32:47 - Update project dependencies
+Commit at 2017-12-14T22:50:26 - Merge branch 'feature/update'
