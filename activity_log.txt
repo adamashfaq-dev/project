@@ -1241,3 +1241,4 @@ Commit at 2017-12-15T02:23:06 - Refactor component architecture
 Commit at 2017-12-14T19:28:25 - Initial commit for new module
 Commit at 2017-12-15T00:04:18 - Hotfix for null reference bug
 Commit at 2017-12-15T23:58:16 - Initial commit for new module
+Commit at 2017-12-16T08:22:44 - Update README with setup instructions
