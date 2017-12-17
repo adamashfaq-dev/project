@@ -9467,3 +9467,4 @@ Commit at 2017-12-15T20:28:05 - Update README with setup instructions
 Commit at 2017-12-16T01:01:36 - Improve UI spacing and layout
 Commit at 2017-12-16T02:37:44 - Revert previous change
 Commit at 2017-12-15T22:17:48 - Revert previous change
+Commit at 2017-12-16T23:23:21 - Fix broken link in documentation
