@@ -1250,3 +1250,4 @@ Commit at 2017-12-19T00:21:54 - Clean up unused variables
 Commit at 2017-12-19T02:07:35 - Update README with setup instructions
 Commit at 2017-12-19T07:29:22 - Update CI/CD pipeline config
 Commit at 2017-12-18T23:57:26 - Patch security vulnerability
+Commit at 2017-12-20T23:47:50 - Add unit tests for core module
