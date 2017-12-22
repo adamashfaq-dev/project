@@ -9481,3 +9481,4 @@ Commit at 2017-12-21T03:31:02 - Hotfix for null reference bug
 Commit at 2017-12-21T02:21:20 - Refactor component architecture
 Commit at 2017-12-20T20:58:58 - Clean up unused variables
 Commit at 2017-12-20T23:34:56 - Minor typo fixes
+Commit at 2017-12-21T21:23:41 - Hotfix for null reference bug
