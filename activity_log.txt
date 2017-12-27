@@ -1257,3 +1257,4 @@ Commit at 2017-12-23T03:07:13 - WIP: experimenting with new layout
 Commit at 2017-12-22T23:41:48 - Improve UI spacing and layout
 Commit at 2017-12-27T02:21:41 - Minor typo fixes
 Commit at 2017-12-27T00:53:49 - Improve UI spacing and layout
+Commit at 2017-12-26T21:30:53 - Improve UI spacing and layout
