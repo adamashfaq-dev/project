@@ -9491,3 +9491,4 @@ Commit at 2017-12-26T23:25:12 - Update README with setup instructions
 Commit at 2017-12-27T01:47:44 - Clean up unused variables
 Commit at 2017-12-27T06:16:55 - Implement error handling middleware
 Commit at 2017-12-28T00:06:02 - WIP: experimenting with new layout
+Commit at 2017-12-28T23:16:12 - Clean up unused variables
