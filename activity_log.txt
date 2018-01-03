@@ -9495,3 +9495,4 @@ Commit at 2017-12-28T23:16:12 - Clean up unused variables
 Commit at 2017-12-29T03:09:45 - Update README with setup instructions
 Commit at 2017-12-30T00:33:04 - Clean up unused variables
 Commit at 2017-12-29T22:01:19 - Hotfix for null reference bug
+Commit at 2018-01-02T21:50:39 - Patch security vulnerability
