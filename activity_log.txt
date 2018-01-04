@@ -9497,3 +9497,4 @@ Commit at 2017-12-30T00:33:04 - Clean up unused variables
 Commit at 2017-12-29T22:01:19 - Hotfix for null reference bug
 Commit at 2018-01-02T21:50:39 - Patch security vulnerability
 Commit at 2018-01-03T00:07:07 - WIP: experimenting with new layout
+Commit at 2018-01-03T19:54:29 - Clean up unused variables
