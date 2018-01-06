@@ -9509,3 +9509,4 @@ Commit at 2018-01-05T19:42:29 - Improve UI spacing and layout
 Commit at 2018-01-05T23:39:52 - Revert previous change
 Commit at 2018-01-05T22:43:26 - Patch security vulnerability
 Commit at 2018-01-05T22:53:02 - Refactor component architecture
+Commit at 2018-01-06T01:48:23 - Update README with setup instructions
