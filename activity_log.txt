@@ -3230,3 +3230,4 @@ Commit at 2018-01-12T19:46:19 - Initial commit for new module
 Commit at 2018-01-13T02:14:14 - Initial commit for new module
 Commit at 2018-01-14T03:25:38 - Minor typo fixes
 Commit at 2018-01-13T22:23:39 - Patch security vulnerability
+Commit at 2018-01-13T23:34:10 - Fix broken link in documentation
