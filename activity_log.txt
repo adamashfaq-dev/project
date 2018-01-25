@@ -1292,3 +1292,4 @@ Commit at 2018-01-24T00:49:00 - Hotfix for null reference bug
 Commit at 2018-01-23T21:11:59 - Patch security vulnerability
 Commit at 2018-01-25T00:42:52 - Fix broken link in documentation
 Commit at 2018-01-25T03:52:40 - Update project dependencies
+Commit at 2018-01-25T00:26:04 - Fix broken link in documentation
