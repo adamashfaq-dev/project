@@ -9554,3 +9554,4 @@ Commit at 2018-01-23T20:22:05 - Merge branch 'feature/update'
 Commit at 2018-01-25T08:54:50 - Update CI/CD pipeline config
 Commit at 2018-01-24T21:45:41 - Merge branch 'feature/update'
 Commit at 2018-01-26T02:26:39 - Fix edge case in data parsing
+Commit at 2018-01-26T01:43:53 - Add unit tests for core module
