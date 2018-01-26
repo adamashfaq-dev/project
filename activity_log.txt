@@ -9558,3 +9558,4 @@ Commit at 2018-01-26T01:43:53 - Add unit tests for core module
 Commit at 2018-01-25T19:40:23 - Optimize query performance
 Commit at 2018-01-26T02:41:34 - Revert previous change
 Commit at 2018-01-26T01:51:24 - Implement error handling middleware
+Commit at 2018-01-26T00:03:07 - Implement error handling middleware
