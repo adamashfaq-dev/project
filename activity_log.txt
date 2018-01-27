@@ -9562,3 +9562,4 @@ Commit at 2018-01-26T00:03:07 - Implement error handling middleware
 Commit at 2018-01-26T01:53:32 - Minor typo fixes
 Commit at 2018-01-26T01:39:19 - Minor typo fixes
 Commit at 2018-01-25T21:18:18 - Update project dependencies
+Commit at 2018-01-26T23:45:20 - Update README with setup instructions
