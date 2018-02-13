@@ -1321,3 +1321,4 @@ Commit at 2018-02-12T22:11:07 - Update README with setup instructions
 Commit at 2018-02-12T21:14:40 - Update README with setup instructions
 Commit at 2018-02-13T07:58:50 - Clean up unused variables
 Commit at 2018-02-13T07:44:07 - WIP: experimenting with new layout
+Commit at 2018-02-13T03:28:40 - Improve UI spacing and layout
