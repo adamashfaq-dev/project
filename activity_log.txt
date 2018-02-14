@@ -9583,3 +9583,4 @@ Commit at 2018-02-13T09:14:03 - Merge branch 'feature/update'
 Commit at 2018-02-14T03:06:22 - Fix edge case in data parsing
 Commit at 2018-02-14T03:58:47 - Patch security vulnerability
 Commit at 2018-02-14T09:27:35 - Optimize query performance
+Commit at 2018-02-13T21:57:01 - Update README with setup instructions
