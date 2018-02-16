@@ -3289,3 +3289,4 @@ Commit at 2018-02-14T20:51:07 - Refactor component architecture
 Commit at 2018-02-15T02:47:17 - Update project dependencies
 Commit at 2018-02-14T23:35:19 - Fix edge case in data parsing
 Commit at 2018-02-15T21:46:07 - Initial commit for new module
+Commit at 2018-02-15T20:28:16 - Add unit tests for core module
