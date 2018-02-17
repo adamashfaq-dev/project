@@ -1330,3 +1330,4 @@ Commit at 2018-02-17T02:51:44 - Merge branch 'feature/update'
 Commit at 2018-02-16T19:52:23 - Merge branch 'feature/update'
 Commit at 2018-02-16T19:36:15 - Initial commit for new module
 Commit at 2018-02-16T23:42:44 - Fix broken link in documentation
+Commit at 2018-02-17T07:57:10 - Add unit tests for core module
