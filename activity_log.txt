@@ -9597,3 +9597,4 @@ Commit at 2018-02-16T20:18:16 - Update project dependencies
 Commit at 2018-02-20T01:52:05 - Update README with setup instructions
 Commit at 2018-02-19T20:55:45 - Patch security vulnerability
 Commit at 2018-02-19T21:51:16 - Fix edge case in data parsing
+Commit at 2018-02-20T22:28:51 - Fix broken link in documentation
