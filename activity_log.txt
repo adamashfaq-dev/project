@@ -3303,3 +3303,4 @@ Commit at 2018-02-22T01:34:37 - Implement error handling middleware
 Commit at 2018-02-23T01:29:50 - Update project dependencies
 Commit at 2018-02-22T20:25:09 - Fix edge case in data parsing
 Commit at 2018-02-23T01:00:02 - Initial commit for new module
+Commit at 2018-02-22T22:35:59 - Fix broken link in documentation
