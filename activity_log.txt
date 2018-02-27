@@ -1344,3 +1344,4 @@ Commit at 2018-02-23T23:08:31 - Update project dependencies
 Commit at 2018-02-24T03:06:46 - Patch security vulnerability
 Commit at 2018-02-24T19:49:39 - Update README with setup instructions
 Commit at 2018-02-26T20:15:15 - Implement error handling middleware
+Commit at 2018-02-26T23:59:56 - Add unit tests for core module
