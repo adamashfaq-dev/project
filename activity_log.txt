@@ -3316,3 +3316,4 @@ Commit at 2018-03-03T02:33:05 - Revert previous change
 Commit at 2018-03-04T02:56:26 - Improve UI spacing and layout
 Commit at 2018-03-05T20:38:44 - Refactor component architecture
 Commit at 2018-03-05T21:59:33 - Update project dependencies
+Commit at 2018-03-06T23:05:42 - Fix broken link in documentation
