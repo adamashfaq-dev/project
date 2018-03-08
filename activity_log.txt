@@ -1356,3 +1356,4 @@ Commit at 2018-03-06T20:10:02 - Update project dependencies
 Commit at 2018-03-06T19:55:58 - WIP: experimenting with new layout
 Commit at 2018-03-06T21:53:40 - Improve UI spacing and layout
 Commit at 2018-03-07T19:42:02 - Update CI/CD pipeline config
+Commit at 2018-03-07T21:39:02 - Fix broken link in documentation
