@@ -1364,3 +1364,4 @@ Commit at 2018-03-10T01:14:19 - Improve UI spacing and layout
 Commit at 2018-03-12T00:52:31 - Patch security vulnerability
 Commit at 2018-03-11T22:06:09 - Patch security vulnerability
 Commit at 2018-03-13T02:39:10 - Initial commit for new module
+Commit at 2018-03-12T23:57:01 - Fix broken link in documentation
