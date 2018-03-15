@@ -9624,3 +9624,4 @@ Commit at 2018-03-13T01:05:28 - Minor typo fixes
 Commit at 2018-03-13T08:27:11 - Update CI/CD pipeline config
 Commit at 2018-03-13T01:48:51 - WIP: experimenting with new layout
 Commit at 2018-03-14T21:57:21 - Clean up unused variables
+Commit at 2018-03-15T01:27:40 - Implement error handling middleware
