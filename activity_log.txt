@@ -9627,3 +9627,4 @@ Commit at 2018-03-14T21:57:21 - Clean up unused variables
 Commit at 2018-03-15T01:27:40 - Implement error handling middleware
 Commit at 2018-03-15T09:24:18 - Merge branch 'feature/update'
 Commit at 2018-03-15T00:19:55 - Update project dependencies
+Commit at 2018-03-16T02:56:39 - Add unit tests for core module
