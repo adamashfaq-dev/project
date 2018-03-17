@@ -3346,3 +3346,4 @@ Commit at 2018-03-16T00:56:22 - Update project dependencies
 Commit at 2018-03-17T00:36:47 - Refactor component architecture
 Commit at 2018-03-17T01:57:01 - Merge branch 'feature/update'
 Commit at 2018-03-17T03:02:23 - Implement error handling middleware
+Commit at 2018-03-16T20:55:24 - Hotfix for null reference bug
