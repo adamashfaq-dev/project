@@ -3350,3 +3350,4 @@ Commit at 2018-03-16T20:55:24 - Hotfix for null reference bug
 Commit at 2018-03-16T21:23:35 - Clean up unused variables
 Commit at 2018-03-19T19:33:43 - Improve UI spacing and layout
 Commit at 2018-03-20T01:35:56 - Merge branch 'feature/update'
+Commit at 2018-03-20T00:20:55 - Optimize query performance
