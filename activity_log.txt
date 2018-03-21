@@ -3352,3 +3352,4 @@ Commit at 2018-03-19T19:33:43 - Improve UI spacing and layout
 Commit at 2018-03-20T01:35:56 - Merge branch 'feature/update'
 Commit at 2018-03-20T00:20:55 - Optimize query performance
 Commit at 2018-03-19T20:27:23 - Initial commit for new module
+Commit at 2018-03-20T21:46:08 - Hotfix for null reference bug
