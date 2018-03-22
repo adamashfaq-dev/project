@@ -3355,3 +3355,4 @@ Commit at 2018-03-19T20:27:23 - Initial commit for new module
 Commit at 2018-03-20T21:46:08 - Hotfix for null reference bug
 Commit at 2018-03-20T23:50:58 - Minor typo fixes
 Commit at 2018-03-20T22:39:27 - Refactor component architecture
+Commit at 2018-03-21T21:00:17 - Fix broken link in documentation
