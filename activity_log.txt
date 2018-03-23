@@ -9646,3 +9646,4 @@ Commit at 2018-03-23T09:19:10 - Add unit tests for core module
 Commit at 2018-03-23T09:23:45 - Merge branch 'feature/update'
 Commit at 2018-03-22T20:30:33 - Revert previous change
 Commit at 2018-03-23T01:09:50 - Merge branch 'feature/update'
+Commit at 2018-03-23T00:40:41 - Update CI/CD pipeline config
