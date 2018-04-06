@@ -9663,3 +9663,4 @@ Commit at 2018-04-04T23:31:17 - WIP: experimenting with new layout
 Commit at 2018-04-04T23:02:03 - Optimize query performance
 Commit at 2018-04-06T01:08:12 - Fix broken link in documentation
 Commit at 2018-04-05T19:41:25 - Refactor component architecture
+Commit at 2018-04-06T00:14:32 - Hotfix for null reference bug
