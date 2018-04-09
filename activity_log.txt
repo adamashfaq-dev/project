@@ -9670,3 +9670,4 @@ Commit at 2018-04-07T00:38:39 - Update project dependencies
 Commit at 2018-04-09T00:43:52 - Update project dependencies
 Commit at 2018-04-09T08:15:57 - Add unit tests for core module
 Commit at 2018-04-09T03:44:22 - Implement error handling middleware
+Commit at 2018-04-08T21:49:23 - Revert previous change
