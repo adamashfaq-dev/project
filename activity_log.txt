@@ -1439,3 +1439,4 @@ Commit at 2018-04-13T20:15:24 - Update project dependencies
 Commit at 2018-04-16T21:50:45 - Hotfix for null reference bug
 Commit at 2018-04-17T02:02:32 - Update README with setup instructions
 Commit at 2018-04-16T19:47:09 - Hotfix for null reference bug
+Commit at 2018-04-18T00:01:26 - Revert previous change
