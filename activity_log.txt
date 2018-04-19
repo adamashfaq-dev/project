@@ -3399,3 +3399,4 @@ Commit at 2018-04-18T23:58:03 - Implement error handling middleware
 Commit at 2018-04-18T19:50:47 - Minor typo fixes
 Commit at 2018-04-19T02:21:26 - Revert previous change
 Commit at 2018-04-19T02:19:50 - Add unit tests for core module
+Commit at 2018-04-18T20:28:04 - Hotfix for null reference bug
