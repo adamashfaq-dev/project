@@ -3395,3 +3395,4 @@ Commit at 2018-04-13T22:30:34 - Add unit tests for core module
 Commit at 2018-04-18T21:15:47 - Update CI/CD pipeline config
 Commit at 2018-04-18T21:05:20 - Add unit tests for core module
 Commit at 2018-04-19T01:06:52 - Optimize query performance
+Commit at 2018-04-18T23:58:03 - Implement error handling middleware
