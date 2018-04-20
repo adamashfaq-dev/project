@@ -9688,3 +9688,4 @@ Commit at 2018-04-17T23:27:48 - Revert previous change
 Commit at 2018-04-17T20:54:31 - Merge branch 'feature/update'
 Commit at 2018-04-17T20:10:23 - Revert previous change
 Commit at 2018-04-18T00:07:29 - Fix broken link in documentation
+Commit at 2018-04-20T03:25:03 - Update CI/CD pipeline config
