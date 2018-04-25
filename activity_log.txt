@@ -1454,3 +1454,4 @@ Commit at 2018-04-21T22:41:24 - Clean up unused variables
 Commit at 2018-04-21T21:14:35 - Update project dependencies
 Commit at 2018-04-23T21:04:25 - Revert previous change
 Commit at 2018-04-24T02:14:27 - Minor typo fixes
+Commit at 2018-04-25T00:12:36 - Hotfix for null reference bug
