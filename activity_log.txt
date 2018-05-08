@@ -9708,3 +9708,4 @@ Commit at 2018-04-27T21:14:28 - Hotfix for null reference bug
 Commit at 2018-05-01T20:27:43 - Hotfix for null reference bug
 Commit at 2018-05-03T03:31:18 - Refactor component architecture
 Commit at 2018-05-04T22:51:22 - Update project dependencies
+Commit at 2018-05-08T03:01:57 - Add unit tests for core module
