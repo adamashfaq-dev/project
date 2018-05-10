@@ -3426,3 +3426,4 @@ Commit at 2018-05-03T20:29:19 - Update CI/CD pipeline config
 Commit at 2018-05-08T19:40:50 - Merge branch 'feature/update'
 Commit at 2018-05-09T01:51:40 - Update CI/CD pipeline config
 Commit at 2018-05-09T08:03:27 - Initial commit for new module
+Commit at 2018-05-09T20:17:43 - Optimize query performance
