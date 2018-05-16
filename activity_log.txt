@@ -1477,3 +1477,4 @@ Commit at 2018-05-14T22:00:29 - Revert previous change
 Commit at 2018-05-15T02:46:51 - Improve UI spacing and layout
 Commit at 2018-05-14T23:12:53 - Fix edge case in data parsing
 Commit at 2018-05-15T08:44:45 - Update README with setup instructions
+Commit at 2018-05-15T22:54:05 - Minor typo fixes
