@@ -1479,3 +1479,4 @@ Commit at 2018-05-14T23:12:53 - Fix edge case in data parsing
 Commit at 2018-05-15T08:44:45 - Update README with setup instructions
 Commit at 2018-05-15T22:54:05 - Minor typo fixes
 Commit at 2018-05-16T00:37:01 - Add unit tests for core module
+Commit at 2018-05-15T22:40:59 - Update CI/CD pipeline config
