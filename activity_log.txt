@@ -1483,3 +1483,4 @@ Commit at 2018-05-15T22:40:59 - Update CI/CD pipeline config
 Commit at 2018-05-15T20:43:30 - Hotfix for null reference bug
 Commit at 2018-05-18T08:12:13 - Initial commit for new module
 Commit at 2018-05-18T03:22:43 - Update CI/CD pipeline config
+Commit at 2018-05-18T03:39:33 - Clean up unused variables
