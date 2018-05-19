@@ -9741,3 +9741,4 @@ Commit at 2018-05-18T02:27:00 - Refactor component architecture
 Commit at 2018-05-17T21:35:45 - Update README with setup instructions
 Commit at 2018-05-18T03:14:08 - Implement error handling middleware
 Commit at 2018-05-18T21:38:06 - Clean up unused variables
+Commit at 2018-05-18T23:26:07 - Fix broken link in documentation
