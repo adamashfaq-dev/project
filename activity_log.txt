@@ -1489,3 +1489,4 @@ Commit at 2018-05-18T21:35:08 - Hotfix for null reference bug
 Commit at 2018-05-18T20:26:10 - Hotfix for null reference bug
 Commit at 2018-05-18T19:47:01 - Merge branch 'feature/update'
 Commit at 2018-05-22T02:23:39 - Clean up unused variables
+Commit at 2018-05-21T20:45:14 - Implement error handling middleware
