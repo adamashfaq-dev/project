@@ -3455,3 +3455,4 @@ Commit at 2018-05-19T07:02:05 - Update CI/CD pipeline config
 Commit at 2018-05-18T21:18:05 - Merge branch 'feature/update'
 Commit at 2018-05-19T03:41:49 - Merge branch 'feature/update'
 Commit at 2018-05-19T03:03:26 - Minor typo fixes
+Commit at 2018-05-21T19:47:12 - Revert previous change
