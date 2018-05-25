@@ -1495,3 +1495,4 @@ Commit at 2018-05-22T22:31:57 - Hotfix for null reference bug
 Commit at 2018-05-22T22:49:01 - Update README with setup instructions
 Commit at 2018-05-24T00:50:58 - Hotfix for null reference bug
 Commit at 2018-05-24T21:59:36 - Implement error handling middleware
+Commit at 2018-05-24T22:42:26 - Minor typo fixes
