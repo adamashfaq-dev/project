@@ -9755,3 +9755,4 @@ Commit at 2018-05-24T01:24:34 - Initial commit for new module
 Commit at 2018-05-25T00:45:52 - Update README with setup instructions
 Commit at 2018-05-25T21:07:16 - Fix broken link in documentation
 Commit at 2018-05-26T00:17:05 - Hotfix for null reference bug
+Commit at 2018-05-25T22:11:08 - Optimize query performance
