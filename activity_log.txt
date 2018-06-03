@@ -1503,3 +1503,4 @@ Commit at 2018-05-30T19:43:19 - WIP: experimenting with new layout
 Commit at 2018-06-01T06:42:07 - Fix broken link in documentation
 Commit at 2018-06-02T03:54:13 - Patch security vulnerability
 Commit at 2018-06-01T20:54:09 - Merge branch 'feature/update'
+Commit at 2018-06-03T03:46:51 - Update README with setup instructions
