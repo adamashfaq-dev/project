@@ -3483,3 +3483,4 @@ Commit at 2018-06-04T23:37:38 - Improve UI spacing and layout
 Commit at 2018-06-04T19:20:26 - Update CI/CD pipeline config
 Commit at 2018-06-06T03:21:40 - Add unit tests for core module
 Commit at 2018-06-07T07:02:38 - WIP: experimenting with new layout
+Commit at 2018-06-07T20:38:53 - Hotfix for null reference bug
