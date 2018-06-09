@@ -1513,3 +1513,4 @@ Commit at 2018-06-06T19:17:53 - Update CI/CD pipeline config
 Commit at 2018-06-08T01:10:30 - Implement error handling middleware
 Commit at 2018-06-09T06:03:29 - Revert previous change
 Commit at 2018-06-08T23:25:53 - Update README with setup instructions
+Commit at 2018-06-09T00:21:12 - Fix broken link in documentation
