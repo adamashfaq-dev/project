@@ -3494,3 +3494,4 @@ Commit at 2018-06-12T02:32:36 - Merge branch 'feature/update'
 Commit at 2018-06-13T00:50:58 - Add unit tests for core module
 Commit at 2018-06-12T22:47:05 - Hotfix for null reference bug
 Commit at 2018-06-13T03:37:07 - Clean up unused variables
+Commit at 2018-06-13T01:27:34 - Update CI/CD pipeline config
