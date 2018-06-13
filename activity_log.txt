@@ -9774,3 +9774,4 @@ Commit at 2018-06-09T22:57:19 - Refactor component architecture
 Commit at 2018-06-11T21:01:47 - Update project dependencies
 Commit at 2018-06-11T21:20:40 - Fix broken link in documentation
 Commit at 2018-06-13T02:21:14 - Hotfix for null reference bug
+Commit at 2018-06-13T00:24:24 - Fix broken link in documentation
