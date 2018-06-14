@@ -1533,3 +1533,4 @@ Commit at 2018-06-14T00:22:39 - Merge branch 'feature/update'
 Commit at 2018-06-13T23:48:37 - Clean up unused variables
 Commit at 2018-06-14T02:01:38 - Merge branch 'feature/update'
 Commit at 2018-06-14T00:13:40 - Merge branch 'feature/update'
+Commit at 2018-06-13T22:17:40 - Fix broken link in documentation
