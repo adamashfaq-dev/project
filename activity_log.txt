@@ -1529,3 +1529,4 @@ Commit at 2018-06-14T09:56:10 - Minor typo fixes
 Commit at 2018-06-13T19:00:40 - Minor typo fixes
 Commit at 2018-06-14T02:31:51 - Implement error handling middleware
 Commit at 2018-06-13T23:30:38 - Add unit tests for core module
+Commit at 2018-06-14T00:22:39 - Merge branch 'feature/update'
