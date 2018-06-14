@@ -1527,3 +1527,4 @@ Commit at 2018-06-14T02:52:20 - Refactor component architecture
 Commit at 2018-06-13T19:23:06 - Refactor component architecture
 Commit at 2018-06-14T09:56:10 - Minor typo fixes
 Commit at 2018-06-13T19:00:40 - Minor typo fixes
+Commit at 2018-06-14T02:31:51 - Implement error handling middleware
