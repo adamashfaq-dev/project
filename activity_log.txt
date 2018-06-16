@@ -1538,3 +1538,4 @@ Commit at 2018-06-14T19:21:27 - Improve UI spacing and layout
 Commit at 2018-06-14T19:05:55 - Optimize query performance
 Commit at 2018-06-15T01:08:07 - Patch security vulnerability
 Commit at 2018-06-14T20:31:46 - Clean up unused variables
+Commit at 2018-06-15T21:11:01 - Update README with setup instructions
