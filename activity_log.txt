@@ -3525,3 +3525,4 @@ Commit at 2018-06-21T19:10:49 - Patch security vulnerability
 Commit at 2018-06-22T01:55:12 - Improve UI spacing and layout
 Commit at 2018-06-22T03:40:04 - Patch security vulnerability
 Commit at 2018-06-22T01:31:13 - Fix broken link in documentation
+Commit at 2018-06-22T00:36:28 - Fix broken link in documentation
