@@ -9817,3 +9817,4 @@ Commit at 2018-06-20T20:26:52 - Merge branch 'feature/update'
 Commit at 2018-06-22T03:33:23 - WIP: experimenting with new layout
 Commit at 2018-06-21T23:15:51 - Add unit tests for core module
 Commit at 2018-06-22T21:47:24 - Revert previous change
+Commit at 2018-06-22T22:19:47 - Fix edge case in data parsing
