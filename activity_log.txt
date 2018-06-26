@@ -1564,3 +1564,4 @@ Commit at 2018-06-26T01:39:37 - Merge branch 'feature/update'
 Commit at 2018-06-26T02:57:22 - Implement error handling middleware
 Commit at 2018-06-26T00:13:46 - WIP: experimenting with new layout
 Commit at 2018-06-25T21:18:52 - Clean up unused variables
+Commit at 2018-06-25T20:07:49 - Update CI/CD pipeline config
