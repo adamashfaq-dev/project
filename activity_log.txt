@@ -1572,3 +1572,4 @@ Commit at 2018-06-26T23:32:24 - Add unit tests for core module
 Commit at 2018-06-26T21:13:51 - Optimize query performance
 Commit at 2018-06-26T21:37:27 - Add unit tests for core module
 Commit at 2018-06-28T02:31:54 - Update README with setup instructions
+Commit at 2018-06-28T01:40:12 - Implement error handling middleware
