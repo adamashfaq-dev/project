@@ -1586,3 +1586,4 @@ Commit at 2018-07-06T22:59:20 - Improve UI spacing and layout
 Commit at 2018-07-09T20:35:28 - Merge branch 'feature/update'
 Commit at 2018-07-09T23:31:49 - Clean up unused variables
 Commit at 2018-07-10T21:21:46 - Minor typo fixes
+Commit at 2018-07-11T09:43:42 - Hotfix for null reference bug
