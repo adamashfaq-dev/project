@@ -1589,3 +1589,4 @@ Commit at 2018-07-10T21:21:46 - Minor typo fixes
 Commit at 2018-07-11T09:43:42 - Hotfix for null reference bug
 Commit at 2018-07-10T21:02:50 - Initial commit for new module
 Commit at 2018-07-12T02:20:12 - Fix broken link in documentation
+Commit at 2018-07-12T03:06:23 - Fix broken link in documentation
