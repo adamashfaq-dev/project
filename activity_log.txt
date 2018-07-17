@@ -9853,3 +9853,4 @@ Commit at 2018-07-13T23:30:49 - Implement error handling middleware
 Commit at 2018-07-13T21:25:03 - Update project dependencies
 Commit at 2018-07-14T01:15:06 - Patch security vulnerability
 Commit at 2018-07-17T00:52:21 - Update CI/CD pipeline config
+Commit at 2018-07-17T01:59:27 - Update README with setup instructions
