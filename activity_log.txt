@@ -1608,3 +1608,4 @@ Commit at 2018-07-18T01:48:15 - Minor typo fixes
 Commit at 2018-07-19T01:26:47 - Minor typo fixes
 Commit at 2018-07-19T00:11:16 - Clean up unused variables
 Commit at 2018-07-18T23:18:15 - Update README with setup instructions
+Commit at 2018-07-19T09:08:40 - Fix broken link in documentation
