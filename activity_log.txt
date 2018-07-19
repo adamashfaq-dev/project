@@ -9863,3 +9863,4 @@ Commit at 2018-07-18T07:28:45 - Patch security vulnerability
 Commit at 2018-07-18T19:52:27 - Initial commit for new module
 Commit at 2018-07-19T00:29:43 - Merge branch 'feature/update'
 Commit at 2018-07-18T20:47:33 - Revert previous change
+Commit at 2018-07-18T19:27:19 - Fix broken link in documentation
