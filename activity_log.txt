@@ -9866,3 +9866,4 @@ Commit at 2018-07-18T20:47:33 - Revert previous change
 Commit at 2018-07-18T19:27:19 - Fix broken link in documentation
 Commit at 2018-07-19T23:03:22 - Update README with setup instructions
 Commit at 2018-07-19T23:10:25 - Fix broken link in documentation
+Commit at 2018-07-19T20:27:00 - Revert previous change
