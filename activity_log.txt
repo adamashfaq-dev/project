@@ -1612,3 +1612,4 @@ Commit at 2018-07-19T09:08:40 - Fix broken link in documentation
 Commit at 2018-07-18T22:21:28 - Fix broken link in documentation
 Commit at 2018-07-21T02:05:42 - Add unit tests for core module
 Commit at 2018-07-21T01:03:19 - Merge branch 'feature/update'
+Commit at 2018-07-23T02:04:14 - Implement error handling middleware
