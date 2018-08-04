@@ -3568,3 +3568,4 @@ Commit at 2018-07-31T02:54:39 - Revert previous change
 Commit at 2018-08-01T01:37:32 - Hotfix for null reference bug
 Commit at 2018-08-02T00:21:48 - Fix broken link in documentation
 Commit at 2018-08-02T21:51:04 - Update README with setup instructions
+Commit at 2018-08-03T19:05:32 - Fix broken link in documentation
