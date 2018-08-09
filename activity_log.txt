@@ -3573,3 +3573,4 @@ Commit at 2018-08-03T22:48:05 - Optimize query performance
 Commit at 2018-08-07T02:03:03 - Refactor component architecture
 Commit at 2018-08-07T19:27:11 - Refactor component architecture
 Commit at 2018-08-09T09:01:19 - Fix broken link in documentation
+Commit at 2018-08-08T20:46:22 - Update README with setup instructions
