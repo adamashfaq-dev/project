@@ -3582,3 +3582,4 @@ Commit at 2018-08-10T21:59:34 - Update CI/CD pipeline config
 Commit at 2018-08-10T22:55:26 - Optimize query performance
 Commit at 2018-08-11T03:04:10 - Update CI/CD pipeline config
 Commit at 2018-08-11T03:22:21 - Hotfix for null reference bug
+Commit at 2018-08-12T00:38:25 - Implement error handling middleware
