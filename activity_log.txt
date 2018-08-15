@@ -9911,3 +9911,4 @@ Commit at 2018-08-14T01:25:21 - Add unit tests for core module
 Commit at 2018-08-14T02:09:33 - Hotfix for null reference bug
 Commit at 2018-08-15T02:49:23 - Hotfix for null reference bug
 Commit at 2018-08-14T19:01:06 - Update CI/CD pipeline config
+Commit at 2018-08-14T22:56:57 - Optimize query performance
