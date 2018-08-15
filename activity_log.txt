@@ -3588,3 +3588,4 @@ Commit at 2018-08-13T20:00:08 - Refactor component architecture
 Commit at 2018-08-14T00:42:37 - Fix broken link in documentation
 Commit at 2018-08-13T21:22:05 - Fix broken link in documentation
 Commit at 2018-08-13T23:18:56 - Optimize query performance
+Commit at 2018-08-14T21:13:01 - Hotfix for null reference bug
