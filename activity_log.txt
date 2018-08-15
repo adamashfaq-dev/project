@@ -3590,3 +3590,4 @@ Commit at 2018-08-13T21:22:05 - Fix broken link in documentation
 Commit at 2018-08-13T23:18:56 - Optimize query performance
 Commit at 2018-08-14T21:13:01 - Hotfix for null reference bug
 Commit at 2018-08-14T23:55:14 - Patch security vulnerability
+Commit at 2018-08-14T22:10:54 - Add unit tests for core module
