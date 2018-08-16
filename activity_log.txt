@@ -3594,3 +3594,4 @@ Commit at 2018-08-14T22:10:54 - Add unit tests for core module
 Commit at 2018-08-16T03:39:04 - Merge branch 'feature/update'
 Commit at 2018-08-16T00:29:38 - Minor typo fixes
 Commit at 2018-08-15T23:30:25 - Improve UI spacing and layout
+Commit at 2018-08-15T21:52:55 - Update CI/CD pipeline config
