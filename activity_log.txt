@@ -1649,3 +1649,4 @@ Commit at 2018-08-15T02:18:32 - Minor typo fixes
 Commit at 2018-08-15T02:35:06 - Optimize query performance
 Commit at 2018-08-16T02:45:40 - Optimize query performance
 Commit at 2018-08-16T02:29:02 - Optimize query performance
+Commit at 2018-08-16T03:02:01 - Update README with setup instructions
