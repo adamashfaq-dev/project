@@ -1653,3 +1653,4 @@ Commit at 2018-08-16T03:02:01 - Update README with setup instructions
 Commit at 2018-08-15T21:10:40 - WIP: experimenting with new layout
 Commit at 2018-08-16T00:21:56 - Merge branch 'feature/update'
 Commit at 2018-08-15T21:23:36 - Improve UI spacing and layout
+Commit at 2018-08-17T07:34:14 - Update CI/CD pipeline config
