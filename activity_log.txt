@@ -9921,3 +9921,4 @@ Commit at 2018-08-18T01:47:45 - Fix broken link in documentation
 Commit at 2018-08-18T03:40:34 - Clean up unused variables
 Commit at 2018-08-19T22:44:47 - Hotfix for null reference bug
 Commit at 2018-08-20T00:00:11 - Improve UI spacing and layout
+Commit at 2018-08-20T03:21:04 - Minor typo fixes
