@@ -3605,3 +3605,4 @@ Commit at 2018-08-16T21:32:43 - Patch security vulnerability
 Commit at 2018-08-18T03:21:35 - WIP: experimenting with new layout
 Commit at 2018-08-18T02:09:32 - Fix edge case in data parsing
 Commit at 2018-08-18T00:52:14 - WIP: experimenting with new layout
+Commit at 2018-08-20T19:56:53 - Clean up unused variables
