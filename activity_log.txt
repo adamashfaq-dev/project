@@ -9923,3 +9923,4 @@ Commit at 2018-08-19T22:44:47 - Hotfix for null reference bug
 Commit at 2018-08-20T00:00:11 - Improve UI spacing and layout
 Commit at 2018-08-20T03:21:04 - Minor typo fixes
 Commit at 2018-08-22T20:07:16 - Implement error handling middleware
+Commit at 2018-08-23T03:49:29 - Update README with setup instructions
