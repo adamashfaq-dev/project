@@ -9929,3 +9929,4 @@ Commit at 2018-08-22T20:11:39 - Fix broken link in documentation
 Commit at 2018-08-24T21:38:09 - Refactor component architecture
 Commit at 2018-08-26T02:13:25 - Merge branch 'feature/update'
 Commit at 2018-08-25T22:36:37 - Merge branch 'feature/update'
+Commit at 2018-08-26T20:54:56 - Add unit tests for core module
