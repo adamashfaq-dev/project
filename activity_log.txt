@@ -3614,3 +3614,4 @@ Commit at 2018-08-23T19:58:11 - Revert previous change
 Commit at 2018-08-25T09:09:29 - Update project dependencies
 Commit at 2018-08-24T20:53:57 - Fix edge case in data parsing
 Commit at 2018-08-28T08:55:52 - Update project dependencies
+Commit at 2018-08-27T23:35:26 - Fix broken link in documentation
