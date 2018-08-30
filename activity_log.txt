@@ -3616,3 +3616,4 @@ Commit at 2018-08-24T20:53:57 - Fix edge case in data parsing
 Commit at 2018-08-28T08:55:52 - Update project dependencies
 Commit at 2018-08-27T23:35:26 - Fix broken link in documentation
 Commit at 2018-08-29T01:48:52 - Merge branch 'feature/update'
+Commit at 2018-08-29T22:43:52 - Fix broken link in documentation
