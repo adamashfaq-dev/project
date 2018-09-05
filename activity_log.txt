@@ -1679,3 +1679,4 @@ Commit at 2018-08-29T22:30:10 - Merge branch 'feature/update'
 Commit at 2018-08-30T21:10:39 - WIP: experimenting with new layout
 Commit at 2018-08-31T22:45:56 - Improve UI spacing and layout
 Commit at 2018-08-31T19:49:26 - Minor typo fixes
+Commit at 2018-09-05T00:44:10 - Fix broken link in documentation
