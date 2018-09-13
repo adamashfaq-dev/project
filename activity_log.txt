@@ -3638,3 +3638,4 @@ Commit at 2018-09-13T02:58:28 - Hotfix for null reference bug
 Commit at 2018-09-13T01:53:50 - Merge branch 'feature/update'
 Commit at 2018-09-12T19:00:29 - Refactor component architecture
 Commit at 2018-09-13T01:17:35 - Hotfix for null reference bug
+Commit at 2018-09-13T07:35:16 - Implement error handling middleware
