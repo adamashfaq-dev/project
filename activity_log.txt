@@ -1694,3 +1694,4 @@ Commit at 2018-09-11T08:31:48 - Update project dependencies
 Commit at 2018-09-12T01:56:11 - Minor typo fixes
 Commit at 2018-09-11T20:10:47 - Update README with setup instructions
 Commit at 2018-09-12T22:04:12 - Minor typo fixes
+Commit at 2018-09-12T19:44:10 - Implement error handling middleware
