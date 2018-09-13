@@ -3635,3 +3635,4 @@ Commit at 2018-09-10T22:56:08 - Hotfix for null reference bug
 Commit at 2018-09-11T21:41:26 - Fix broken link in documentation
 Commit at 2018-09-11T23:56:31 - WIP: experimenting with new layout
 Commit at 2018-09-13T02:58:28 - Hotfix for null reference bug
+Commit at 2018-09-13T01:53:50 - Merge branch 'feature/update'
