@@ -1696,3 +1696,4 @@ Commit at 2018-09-11T20:10:47 - Update README with setup instructions
 Commit at 2018-09-12T22:04:12 - Minor typo fixes
 Commit at 2018-09-12T19:44:10 - Implement error handling middleware
 Commit at 2018-09-12T19:40:53 - Implement error handling middleware
+Commit at 2018-09-12T19:46:54 - Revert previous change
