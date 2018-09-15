@@ -9958,3 +9958,4 @@ Commit at 2018-09-14T08:28:50 - Hotfix for null reference bug
 Commit at 2018-09-14T22:25:17 - Refactor component architecture
 Commit at 2018-09-15T01:52:31 - WIP: experimenting with new layout
 Commit at 2018-09-14T22:42:06 - WIP: experimenting with new layout
+Commit at 2018-09-15T01:45:39 - Optimize query performance
