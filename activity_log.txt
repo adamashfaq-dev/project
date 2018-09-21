@@ -3665,3 +3665,4 @@ Commit at 2018-09-19T23:38:07 - Hotfix for null reference bug
 Commit at 2018-09-20T01:30:22 - Revert previous change
 Commit at 2018-09-20T01:11:55 - Update CI/CD pipeline config
 Commit at 2018-09-21T02:03:23 - Update project dependencies
+Commit at 2018-09-21T01:38:15 - Implement error handling middleware
