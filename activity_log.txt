@@ -3674,3 +3674,4 @@ Commit at 2018-09-23T00:19:01 - Improve UI spacing and layout
 Commit at 2018-09-25T03:14:45 - Merge branch 'feature/update'
 Commit at 2018-09-24T23:40:16 - Hotfix for null reference bug
 Commit at 2018-09-24T22:52:33 - Merge branch 'feature/update'
+Commit at 2018-09-25T20:16:58 - Add unit tests for core module
