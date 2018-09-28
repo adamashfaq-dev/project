@@ -3677,3 +3677,4 @@ Commit at 2018-09-24T22:52:33 - Merge branch 'feature/update'
 Commit at 2018-09-25T20:16:58 - Add unit tests for core module
 Commit at 2018-09-26T06:46:32 - Update CI/CD pipeline config
 Commit at 2018-09-26T22:24:51 - Clean up unused variables
+Commit at 2018-09-27T22:22:35 - Clean up unused variables
