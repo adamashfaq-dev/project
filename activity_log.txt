@@ -1735,3 +1735,4 @@ Commit at 2018-09-27T20:53:06 - Patch security vulnerability
 Commit at 2018-09-29T00:17:12 - Patch security vulnerability
 Commit at 2018-10-02T03:17:25 - Minor typo fixes
 Commit at 2018-10-03T00:40:13 - Add unit tests for core module
+Commit at 2018-10-03T19:09:50 - Fix broken link in documentation
