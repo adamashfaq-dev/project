@@ -1738,3 +1738,4 @@ Commit at 2018-10-03T00:40:13 - Add unit tests for core module
 Commit at 2018-10-03T19:09:50 - Fix broken link in documentation
 Commit at 2018-10-03T20:38:05 - Hotfix for null reference bug
 Commit at 2018-10-05T01:38:56 - WIP: experimenting with new layout
+Commit at 2018-10-04T20:46:43 - Revert previous change
