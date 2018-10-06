@@ -9982,3 +9982,4 @@ Commit at 2018-10-03T00:27:26 - Update CI/CD pipeline config
 Commit at 2018-10-04T01:45:38 - Clean up unused variables
 Commit at 2018-10-03T23:29:29 - Fix broken link in documentation
 Commit at 2018-10-06T00:57:59 - WIP: experimenting with new layout
+Commit at 2018-10-05T21:27:14 - Revert previous change
