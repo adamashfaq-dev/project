@@ -1742,3 +1742,4 @@ Commit at 2018-10-04T20:46:43 - Revert previous change
 Commit at 2018-10-05T03:34:21 - Minor typo fixes
 Commit at 2018-10-06T01:47:25 - Update CI/CD pipeline config
 Commit at 2018-10-05T21:40:01 - Update CI/CD pipeline config
+Commit at 2018-10-08T20:47:02 - Hotfix for null reference bug
