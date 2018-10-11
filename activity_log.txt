@@ -3693,3 +3693,4 @@ Commit at 2018-10-08T21:28:04 - Hotfix for null reference bug
 Commit at 2018-10-09T21:16:46 - Refactor component architecture
 Commit at 2018-10-09T23:48:36 - Clean up unused variables
 Commit at 2018-10-09T21:59:30 - Merge branch 'feature/update'
+Commit at 2018-10-11T01:07:53 - Hotfix for null reference bug
