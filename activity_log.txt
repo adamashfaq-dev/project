@@ -3696,3 +3696,4 @@ Commit at 2018-10-09T21:59:30 - Merge branch 'feature/update'
 Commit at 2018-10-11T01:07:53 - Hotfix for null reference bug
 Commit at 2018-10-11T01:16:48 - WIP: experimenting with new layout
 Commit at 2018-10-11T00:47:58 - WIP: experimenting with new layout
+Commit at 2018-10-10T20:38:31 - Revert previous change
