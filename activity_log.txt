@@ -3703,3 +3703,4 @@ Commit at 2018-10-13T03:29:22 - Refactor component architecture
 Commit at 2018-10-12T21:37:34 - Update CI/CD pipeline config
 Commit at 2018-10-12T22:27:26 - Clean up unused variables
 Commit at 2018-10-13T03:20:26 - Clean up unused variables
+Commit at 2018-10-12T22:41:00 - Update README with setup instructions
