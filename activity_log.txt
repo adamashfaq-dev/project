@@ -1761,3 +1761,4 @@ Commit at 2018-10-12T23:34:06 - Update CI/CD pipeline config
 Commit at 2018-10-15T23:24:53 - Add unit tests for core module
 Commit at 2018-10-15T19:47:35 - Revert previous change
 Commit at 2018-10-16T02:09:39 - Implement error handling middleware
+Commit at 2018-10-15T19:08:56 - Add unit tests for core module
