@@ -9995,3 +9995,4 @@ Commit at 2018-10-12T22:47:54 - Update project dependencies
 Commit at 2018-10-14T06:24:14 - Initial commit for new module
 Commit at 2018-10-13T22:25:37 - Update CI/CD pipeline config
 Commit at 2018-10-13T22:24:40 - Add unit tests for core module
+Commit at 2018-10-16T03:26:03 - Implement error handling middleware
