@@ -10006,3 +10006,4 @@ Commit at 2018-10-17T00:33:42 - Update CI/CD pipeline config
 Commit at 2018-10-17T00:19:22 - Hotfix for null reference bug
 Commit at 2018-10-17T20:28:54 - Optimize query performance
 Commit at 2018-10-17T19:09:42 - Hotfix for null reference bug
+Commit at 2018-10-17T19:56:34 - Hotfix for null reference bug
