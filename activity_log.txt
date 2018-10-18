@@ -3712,3 +3712,4 @@ Commit at 2018-10-17T03:53:55 - Minor typo fixes
 Commit at 2018-10-18T03:55:38 - Fix broken link in documentation
 Commit at 2018-10-17T23:57:54 - Update project dependencies
 Commit at 2018-10-18T02:33:42 - Add unit tests for core module
+Commit at 2018-10-17T23:55:25 - Update README with setup instructions
