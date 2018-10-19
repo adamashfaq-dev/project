@@ -1774,3 +1774,4 @@ Commit at 2018-10-18T00:43:53 - Patch security vulnerability
 Commit at 2018-10-17T23:29:37 - Merge branch 'feature/update'
 Commit at 2018-10-17T21:38:28 - Patch security vulnerability
 Commit at 2018-10-18T22:32:15 - WIP: experimenting with new layout
+Commit at 2018-10-18T21:16:55 - Hotfix for null reference bug
