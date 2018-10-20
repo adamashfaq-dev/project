@@ -3720,3 +3720,4 @@ Commit at 2018-10-18T22:09:22 - Optimize query performance
 Commit at 2018-10-19T08:38:21 - Optimize query performance
 Commit at 2018-10-20T00:48:29 - Initial commit for new module
 Commit at 2018-10-20T01:28:54 - Improve UI spacing and layout
+Commit at 2018-10-20T06:44:58 - Fix broken link in documentation
