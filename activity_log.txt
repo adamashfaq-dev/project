@@ -10012,3 +10012,4 @@ Commit at 2018-10-19T22:48:21 - Update project dependencies
 Commit at 2018-10-20T02:04:51 - Hotfix for null reference bug
 Commit at 2018-10-20T01:42:56 - Refactor component architecture
 Commit at 2018-10-23T03:26:40 - Update README with setup instructions
+Commit at 2018-10-22T20:22:42 - Implement error handling middleware
