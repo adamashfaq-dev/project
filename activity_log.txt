@@ -1785,3 +1785,4 @@ Commit at 2018-10-21T00:37:05 - WIP: experimenting with new layout
 Commit at 2018-10-23T02:55:54 - Initial commit for new module
 Commit at 2018-10-22T23:52:43 - Update project dependencies
 Commit at 2018-10-23T03:30:41 - Clean up unused variables
+Commit at 2018-10-23T20:46:00 - Add unit tests for core module
