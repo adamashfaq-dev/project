@@ -3738,3 +3738,4 @@ Commit at 2018-10-26T19:11:42 - Implement error handling middleware
 Commit at 2018-10-26T22:32:29 - Implement error handling middleware
 Commit at 2018-10-27T02:33:24 - Merge branch 'feature/update'
 Commit at 2018-10-30T03:27:55 - Minor typo fixes
+Commit at 2018-10-30T03:29:32 - Fix broken link in documentation
