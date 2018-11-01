@@ -10018,3 +10018,4 @@ Commit at 2018-10-26T03:38:24 - Revert previous change
 Commit at 2018-10-29T01:05:07 - Refactor component architecture
 Commit at 2018-10-30T03:02:09 - Implement error handling middleware
 Commit at 2018-10-31T02:53:44 - Initial commit for new module
+Commit at 2018-11-01T07:58:51 - Update README with setup instructions
