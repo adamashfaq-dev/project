@@ -1811,3 +1811,4 @@ Commit at 2018-11-06T22:56:17 - Merge branch 'feature/update'
 Commit at 2018-11-08T03:43:01 - Add unit tests for core module
 Commit at 2018-11-08T08:52:45 - Optimize query performance
 Commit at 2018-11-07T19:20:08 - Revert previous change
+Commit at 2018-11-10T00:02:38 - Update README with setup instructions
