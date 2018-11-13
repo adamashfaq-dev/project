@@ -1819,3 +1819,4 @@ Commit at 2018-11-10T01:49:57 - Add unit tests for core module
 Commit at 2018-11-09T19:37:03 - Optimize query performance
 Commit at 2018-11-12T19:58:56 - Update project dependencies
 Commit at 2018-11-13T09:15:47 - Update CI/CD pipeline config
+Commit at 2018-11-13T01:58:47 - Fix broken link in documentation
