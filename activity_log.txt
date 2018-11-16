@@ -1831,3 +1831,4 @@ Commit at 2018-11-14T22:10:19 - Patch security vulnerability
 Commit at 2018-11-14T23:47:32 - Implement error handling middleware
 Commit at 2018-11-16T01:37:35 - Implement error handling middleware
 Commit at 2018-11-16T01:19:32 - Hotfix for null reference bug
+Commit at 2018-11-15T21:10:14 - Add unit tests for core module
