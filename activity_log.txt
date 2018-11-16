@@ -3775,3 +3775,4 @@ Commit at 2018-11-16T02:16:09 - Implement error handling middleware
 Commit at 2018-11-16T09:29:52 - Update project dependencies
 Commit at 2018-11-15T22:09:52 - Refactor component architecture
 Commit at 2018-11-16T09:58:53 - WIP: experimenting with new layout
+Commit at 2018-11-15T20:09:42 - Add unit tests for core module
