@@ -3771,3 +3771,4 @@ Commit at 2018-11-15T03:35:14 - Update README with setup instructions
 Commit at 2018-11-15T02:54:51 - Minor typo fixes
 Commit at 2018-11-14T20:52:46 - Update README with setup instructions
 Commit at 2018-11-14T23:42:09 - Merge branch 'feature/update'
+Commit at 2018-11-16T02:16:09 - Implement error handling middleware
