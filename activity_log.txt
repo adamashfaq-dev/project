@@ -10043,3 +10043,4 @@ Commit at 2018-11-15T01:05:02 - Fix broken link in documentation
 Commit at 2018-11-15T01:23:04 - Improve UI spacing and layout
 Commit at 2018-11-15T01:45:53 - WIP: experimenting with new layout
 Commit at 2018-11-15T00:57:18 - WIP: experimenting with new layout
+Commit at 2018-11-16T00:09:52 - Hotfix for null reference bug
