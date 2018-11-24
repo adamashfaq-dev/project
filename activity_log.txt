@@ -3786,3 +3786,4 @@ Commit at 2018-11-21T20:09:28 - Patch security vulnerability
 Commit at 2018-11-22T02:02:49 - Hotfix for null reference bug
 Commit at 2018-11-24T01:52:54 - Hotfix for null reference bug
 Commit at 2018-11-23T19:35:05 - Update README with setup instructions
+Commit at 2018-11-23T20:46:07 - Minor typo fixes
