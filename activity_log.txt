@@ -10074,3 +10074,4 @@ Commit at 2018-11-27T00:21:08 - Revert previous change
 Commit at 2018-11-27T02:13:26 - Improve UI spacing and layout
 Commit at 2018-11-26T19:37:20 - Clean up unused variables
 Commit at 2018-11-27T20:22:55 - Implement error handling middleware
+Commit at 2018-11-29T09:03:07 - Update README with setup instructions
