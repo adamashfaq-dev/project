@@ -3789,3 +3789,4 @@ Commit at 2018-11-23T19:35:05 - Update README with setup instructions
 Commit at 2018-11-23T20:46:07 - Minor typo fixes
 Commit at 2018-11-27T23:50:22 - Refactor component architecture
 Commit at 2018-11-28T21:09:14 - Update project dependencies
+Commit at 2018-11-29T22:06:50 - Fix broken link in documentation
