@@ -10093,3 +10093,4 @@ Commit at 2018-12-10T20:19:10 - Minor typo fixes
 Commit at 2018-12-10T23:46:03 - WIP: experimenting with new layout
 Commit at 2018-12-11T08:11:30 - Refactor component architecture
 Commit at 2018-12-10T20:07:37 - Refactor component architecture
+Commit at 2018-12-11T22:07:58 - Hotfix for null reference bug
