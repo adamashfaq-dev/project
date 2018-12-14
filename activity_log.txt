@@ -3807,3 +3807,4 @@ Commit at 2018-12-12T22:21:13 - Hotfix for null reference bug
 Commit at 2018-12-12T21:38:54 - Update project dependencies
 Commit at 2018-12-13T07:22:35 - Update README with setup instructions
 Commit at 2018-12-13T20:35:51 - Hotfix for null reference bug
+Commit at 2018-12-14T01:28:58 - Add unit tests for core module
