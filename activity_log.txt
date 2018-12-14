@@ -10103,3 +10103,4 @@ Commit at 2018-12-13T00:34:26 - Minor typo fixes
 Commit at 2018-12-12T20:17:08 - Fix edge case in data parsing
 Commit at 2018-12-14T02:47:06 - Add unit tests for core module
 Commit at 2018-12-14T01:07:41 - Update README with setup instructions
+Commit at 2018-12-13T19:54:39 - Revert previous change
