@@ -10105,3 +10105,4 @@ Commit at 2018-12-14T02:47:06 - Add unit tests for core module
 Commit at 2018-12-14T01:07:41 - Update README with setup instructions
 Commit at 2018-12-13T19:54:39 - Revert previous change
 Commit at 2018-12-15T01:54:56 - WIP: experimenting with new layout
+Commit at 2018-12-15T00:53:10 - Fix broken link in documentation
