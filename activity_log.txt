@@ -3812,3 +3812,4 @@ Commit at 2018-12-13T23:43:56 - Hotfix for null reference bug
 Commit at 2018-12-13T21:11:11 - Improve UI spacing and layout
 Commit at 2018-12-14T23:16:19 - Fix broken link in documentation
 Commit at 2018-12-14T20:22:58 - Merge branch 'feature/update'
+Commit at 2018-12-15T01:05:23 - Hotfix for null reference bug
