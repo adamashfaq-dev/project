@@ -3810,3 +3810,4 @@ Commit at 2018-12-13T20:35:51 - Hotfix for null reference bug
 Commit at 2018-12-14T01:28:58 - Add unit tests for core module
 Commit at 2018-12-13T23:43:56 - Hotfix for null reference bug
 Commit at 2018-12-13T21:11:11 - Improve UI spacing and layout
+Commit at 2018-12-14T23:16:19 - Fix broken link in documentation
