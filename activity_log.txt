@@ -3818,3 +3818,4 @@ Commit at 2018-12-14T21:16:46 - Update project dependencies
 Commit at 2018-12-18T00:23:37 - Add unit tests for core module
 Commit at 2018-12-17T21:08:00 - Minor typo fixes
 Commit at 2018-12-17T23:26:15 - Initial commit for new module
+Commit at 2018-12-17T20:48:37 - Update README with setup instructions
