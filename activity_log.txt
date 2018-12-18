@@ -3816,3 +3816,4 @@ Commit at 2018-12-15T01:05:23 - Hotfix for null reference bug
 Commit at 2018-12-15T08:09:30 - Hotfix for null reference bug
 Commit at 2018-12-14T21:16:46 - Update project dependencies
 Commit at 2018-12-18T00:23:37 - Add unit tests for core module
+Commit at 2018-12-17T21:08:00 - Minor typo fixes
