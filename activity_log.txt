@@ -3822,3 +3822,4 @@ Commit at 2018-12-17T20:48:37 - Update README with setup instructions
 Commit at 2018-12-18T00:05:58 - Revert previous change
 Commit at 2018-12-18T20:52:48 - WIP: experimenting with new layout
 Commit at 2018-12-19T02:34:49 - Implement error handling middleware
+Commit at 2018-12-19T00:50:37 - Hotfix for null reference bug
