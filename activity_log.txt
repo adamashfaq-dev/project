@@ -1884,3 +1884,4 @@ Commit at 2018-12-18T01:49:42 - Initial commit for new module
 Commit at 2018-12-18T02:03:54 - Hotfix for null reference bug
 Commit at 2018-12-17T19:26:14 - Hotfix for null reference bug
 Commit at 2018-12-18T19:39:30 - Update README with setup instructions
+Commit at 2018-12-18T20:42:31 - Minor typo fixes
