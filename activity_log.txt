@@ -10141,3 +10141,4 @@ Commit at 2019-01-03T22:12:43 - Update CI/CD pipeline config
 Commit at 2019-01-05T01:54:08 - Update README with setup instructions
 Commit at 2019-01-04T22:54:00 - Revert previous change
 Commit at 2019-01-05T06:20:52 - WIP: experimenting with new layout
+Commit at 2019-01-08T00:35:39 - Add unit tests for core module
