@@ -3838,3 +3838,4 @@ Commit at 2019-01-09T22:04:15 - Update project dependencies
 Commit at 2019-01-11T01:58:51 - Minor typo fixes
 Commit at 2019-01-10T23:56:10 - Hotfix for null reference bug
 Commit at 2019-01-12T01:24:48 - Implement error handling middleware
+Commit at 2019-01-12T00:00:43 - Fix broken link in documentation
