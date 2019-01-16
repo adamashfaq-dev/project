@@ -1927,3 +1927,4 @@ Commit at 2019-01-15T01:01:19 - Hotfix for null reference bug
 Commit at 2019-01-14T19:10:20 - Improve UI spacing and layout
 Commit at 2019-01-16T02:15:27 - Update README with setup instructions
 Commit at 2019-01-16T08:52:02 - Hotfix for null reference bug
+Commit at 2019-01-16T02:33:26 - Implement error handling middleware
