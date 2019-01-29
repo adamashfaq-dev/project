@@ -1960,3 +1960,4 @@ Commit at 2019-01-24T23:58:42 - Update README with setup instructions
 Commit at 2019-01-24T23:04:02 - Fix edge case in data parsing
 Commit at 2019-01-24T23:08:24 - Add unit tests for core module
 Commit at 2019-01-25T19:42:01 - Hotfix for null reference bug
+Commit at 2019-01-28T21:38:39 - Fix edge case in data parsing
