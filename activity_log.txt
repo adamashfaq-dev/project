@@ -1970,3 +1970,4 @@ Commit at 2019-02-01T20:02:41 - Update README with setup instructions
 Commit at 2019-02-04T23:28:36 - Update project dependencies
 Commit at 2019-02-04T19:01:01 - Revert previous change
 Commit at 2019-02-05T02:39:09 - Clean up unused variables
+Commit at 2019-02-06T00:10:54 - Hotfix for null reference bug
