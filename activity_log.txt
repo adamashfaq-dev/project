@@ -3906,3 +3906,4 @@ Commit at 2019-02-16T03:44:21 - Minor typo fixes
 Commit at 2019-02-15T23:30:52 - Improve UI spacing and layout
 Commit at 2019-02-15T21:36:48 - Clean up unused variables
 Commit at 2019-02-16T01:49:16 - Clean up unused variables
+Commit at 2019-02-18T20:00:51 - Revert previous change
