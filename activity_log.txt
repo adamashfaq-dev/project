@@ -1994,3 +1994,4 @@ Commit at 2019-02-18T20:12:52 - Update README with setup instructions
 Commit at 2019-02-19T08:49:14 - Clean up unused variables
 Commit at 2019-02-19T03:59:36 - Update README with setup instructions
 Commit at 2019-02-19T23:33:31 - Fix edge case in data parsing
+Commit at 2019-02-19T21:58:14 - Update README with setup instructions
