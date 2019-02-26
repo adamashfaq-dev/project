@@ -10236,3 +10236,4 @@ Commit at 2019-02-25T19:41:42 - Revert previous change
 Commit at 2019-02-26T00:10:06 - Optimize query performance
 Commit at 2019-02-25T20:39:36 - Hotfix for null reference bug
 Commit at 2019-02-25T21:35:17 - Clean up unused variables
+Commit at 2019-02-26T09:06:01 - Update README with setup instructions
