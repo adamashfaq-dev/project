@@ -10253,3 +10253,4 @@ Commit at 2019-03-01T22:12:42 - Improve UI spacing and layout
 Commit at 2019-03-02T08:13:32 - Revert previous change
 Commit at 2019-03-02T02:09:50 - Merge branch 'feature/update'
 Commit at 2019-03-01T19:16:24 - Hotfix for null reference bug
+Commit at 2019-03-02T07:46:15 - Fix broken link in documentation
