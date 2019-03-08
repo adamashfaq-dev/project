@@ -2017,3 +2017,4 @@ Commit at 2019-03-07T07:35:23 - Update CI/CD pipeline config
 Commit at 2019-03-08T01:53:24 - Update project dependencies
 Commit at 2019-03-08T01:01:00 - Revert previous change
 Commit at 2019-03-08T01:11:53 - Minor typo fixes
+Commit at 2019-03-08T01:39:19 - Update README with setup instructions
