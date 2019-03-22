@@ -3962,3 +3962,4 @@ Commit at 2019-03-21T07:31:49 - Minor typo fixes
 Commit at 2019-03-21T23:12:01 - Add unit tests for core module
 Commit at 2019-03-21T23:08:56 - Fix broken link in documentation
 Commit at 2019-03-22T03:09:09 - Update README with setup instructions
+Commit at 2019-03-22T03:37:44 - Revert previous change
