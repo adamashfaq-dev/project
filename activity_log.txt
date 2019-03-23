@@ -2058,3 +2058,4 @@ Commit at 2019-03-20T21:15:00 - Minor typo fixes
 Commit at 2019-03-21T03:26:16 - Improve UI spacing and layout
 Commit at 2019-03-20T19:15:50 - Improve UI spacing and layout
 Commit at 2019-03-23T01:41:33 - Add unit tests for core module
+Commit at 2019-03-22T21:07:57 - Update README with setup instructions
