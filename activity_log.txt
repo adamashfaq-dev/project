@@ -10298,3 +10298,4 @@ Commit at 2019-03-22T02:31:17 - Clean up unused variables
 Commit at 2019-03-22T09:31:02 - Clean up unused variables
 Commit at 2019-03-22T21:31:45 - Hotfix for null reference bug
 Commit at 2019-03-22T22:47:56 - Minor typo fixes
+Commit at 2019-03-22T21:32:47 - Add unit tests for core module
