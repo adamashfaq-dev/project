@@ -3964,3 +3964,4 @@ Commit at 2019-03-21T23:08:56 - Fix broken link in documentation
 Commit at 2019-03-22T03:09:09 - Update README with setup instructions
 Commit at 2019-03-22T03:37:44 - Revert previous change
 Commit at 2019-03-22T22:18:31 - Fix broken link in documentation
+Commit at 2019-03-22T23:27:23 - Hotfix for null reference bug
