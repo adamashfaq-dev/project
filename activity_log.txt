@@ -3971,3 +3971,4 @@ Commit at 2019-03-26T21:21:44 - Refactor component architecture
 Commit at 2019-03-27T20:09:26 - Clean up unused variables
 Commit at 2019-03-28T07:45:09 - Fix edge case in data parsing
 Commit at 2019-03-28T21:15:31 - Revert previous change
+Commit at 2019-03-29T21:25:25 - Hotfix for null reference bug
