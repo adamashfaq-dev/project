@@ -3989,3 +3989,4 @@ Commit at 2019-04-09T19:42:45 - Clean up unused variables
 Commit at 2019-04-09T21:01:09 - Merge branch 'feature/update'
 Commit at 2019-04-09T20:31:18 - Initial commit for new module
 Commit at 2019-04-09T19:19:37 - Update README with setup instructions
+Commit at 2019-04-09T23:30:58 - Update README with setup instructions
