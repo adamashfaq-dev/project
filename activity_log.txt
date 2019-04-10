@@ -10326,3 +10326,4 @@ Commit at 2019-04-09T08:57:40 - Improve UI spacing and layout
 Commit at 2019-04-10T06:26:25 - Revert previous change
 Commit at 2019-04-10T03:15:18 - Merge branch 'feature/update'
 Commit at 2019-04-10T09:21:00 - Merge branch 'feature/update'
+Commit at 2019-04-09T22:12:20 - Update README with setup instructions
