@@ -3997,3 +3997,4 @@ Commit at 2019-04-11T00:00:45 - Implement error handling middleware
 Commit at 2019-04-10T20:13:08 - Revert previous change
 Commit at 2019-04-11T09:40:03 - Refactor component architecture
 Commit at 2019-04-11T08:39:02 - WIP: experimenting with new layout
+Commit at 2019-04-10T21:11:22 - Fix broken link in documentation
