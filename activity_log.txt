@@ -4013,3 +4013,4 @@ Commit at 2019-04-12T19:03:14 - Refactor component architecture
 Commit at 2019-04-16T06:58:13 - Update CI/CD pipeline config
 Commit at 2019-04-15T22:05:22 - WIP: experimenting with new layout
 Commit at 2019-04-16T03:20:17 - Hotfix for null reference bug
+Commit at 2019-04-16T06:29:20 - Implement error handling middleware
