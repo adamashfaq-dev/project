@@ -10338,3 +10338,4 @@ Commit at 2019-04-13T02:28:35 - Fix edge case in data parsing
 Commit at 2019-04-13T07:08:40 - Update project dependencies
 Commit at 2019-04-13T07:09:07 - Fix edge case in data parsing
 Commit at 2019-04-16T07:34:09 - Update CI/CD pipeline config
+Commit at 2019-04-15T19:41:14 - Fix broken link in documentation
