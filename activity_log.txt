@@ -2107,3 +2107,4 @@ Commit at 2019-04-16T03:28:37 - Merge branch 'feature/update'
 Commit at 2019-04-16T22:27:16 - Update CI/CD pipeline config
 Commit at 2019-04-16T19:42:37 - Add unit tests for core module
 Commit at 2019-04-17T06:35:47 - Implement error handling middleware
+Commit at 2019-04-16T22:42:49 - Update README with setup instructions
