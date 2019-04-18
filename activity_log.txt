@@ -2111,3 +2111,4 @@ Commit at 2019-04-16T22:42:49 - Update README with setup instructions
 Commit at 2019-04-17T00:48:41 - Patch security vulnerability
 Commit at 2019-04-18T03:45:18 - Fix broken link in documentation
 Commit at 2019-04-17T19:30:13 - WIP: experimenting with new layout
+Commit at 2019-04-17T23:27:41 - Minor typo fixes
