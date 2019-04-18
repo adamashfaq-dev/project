@@ -4017,3 +4017,4 @@ Commit at 2019-04-16T06:29:20 - Implement error handling middleware
 Commit at 2019-04-17T19:58:00 - WIP: experimenting with new layout
 Commit at 2019-04-17T22:15:30 - Revert previous change
 Commit at 2019-04-18T08:04:43 - Patch security vulnerability
+Commit at 2019-04-17T22:37:56 - Hotfix for null reference bug
