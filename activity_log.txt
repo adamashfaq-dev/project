@@ -2118,3 +2118,4 @@ Commit at 2019-04-18T23:40:53 - Hotfix for null reference bug
 Commit at 2019-04-18T21:42:49 - Optimize query performance
 Commit at 2019-04-18T22:55:09 - Minor typo fixes
 Commit at 2019-04-20T00:23:44 - WIP: experimenting with new layout
+Commit at 2019-04-19T21:26:36 - Fix broken link in documentation
