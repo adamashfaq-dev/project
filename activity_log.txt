@@ -10361,3 +10361,4 @@ Commit at 2019-04-20T02:12:54 - Implement error handling middleware
 Commit at 2019-04-20T00:40:53 - Minor typo fixes
 Commit at 2019-04-20T01:38:50 - WIP: experimenting with new layout
 Commit at 2019-04-19T21:09:31 - Merge branch 'feature/update'
+Commit at 2019-04-22T21:04:52 - Update README with setup instructions
