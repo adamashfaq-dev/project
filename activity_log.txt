@@ -10364,3 +10364,4 @@ Commit at 2019-04-19T21:09:31 - Merge branch 'feature/update'
 Commit at 2019-04-22T21:04:52 - Update README with setup instructions
 Commit at 2019-04-23T03:01:56 - Add unit tests for core module
 Commit at 2019-04-24T01:11:42 - Fix edge case in data parsing
+Commit at 2019-04-24T01:58:42 - WIP: experimenting with new layout
