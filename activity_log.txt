@@ -4051,3 +4051,4 @@ Commit at 2019-04-30T23:54:10 - Optimize query performance
 Commit at 2019-05-01T23:46:04 - Fix edge case in data parsing
 Commit at 2019-05-01T19:04:24 - Revert previous change
 Commit at 2019-05-03T00:55:09 - Initial commit for new module
+Commit at 2019-05-04T07:26:14 - Update README with setup instructions
