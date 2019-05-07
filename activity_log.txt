@@ -2139,3 +2139,4 @@ Commit at 2019-05-04T19:25:59 - Patch security vulnerability
 Commit at 2019-05-04T22:55:09 - Improve UI spacing and layout
 Commit at 2019-05-07T01:23:24 - Add unit tests for core module
 Commit at 2019-05-06T19:42:05 - Fix broken link in documentation
+Commit at 2019-05-06T20:31:16 - Hotfix for null reference bug
