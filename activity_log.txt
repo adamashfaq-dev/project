@@ -10383,3 +10383,4 @@ Commit at 2019-05-10T23:43:43 - WIP: experimenting with new layout
 Commit at 2019-05-14T00:46:38 - WIP: experimenting with new layout
 Commit at 2019-05-13T20:28:16 - Merge branch 'feature/update'
 Commit at 2019-05-13T19:12:26 - Fix broken link in documentation
+Commit at 2019-05-13T21:15:55 - Revert previous change
