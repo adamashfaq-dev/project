@@ -2153,3 +2153,4 @@ Commit at 2019-05-10T22:20:52 - Merge branch 'feature/update'
 Commit at 2019-05-14T00:24:43 - Fix broken link in documentation
 Commit at 2019-05-13T21:19:36 - Update README with setup instructions
 Commit at 2019-05-13T20:38:34 - Minor typo fixes
+Commit at 2019-05-13T20:18:42 - Update CI/CD pipeline config
