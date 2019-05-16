@@ -2159,3 +2159,4 @@ Commit at 2019-05-15T01:37:44 - Update README with setup instructions
 Commit at 2019-05-15T00:11:28 - Fix edge case in data parsing
 Commit at 2019-05-14T20:15:25 - Update project dependencies
 Commit at 2019-05-15T19:20:39 - Minor typo fixes
+Commit at 2019-05-15T19:08:07 - Hotfix for null reference bug
