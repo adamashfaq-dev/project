@@ -4085,3 +4085,4 @@ Commit at 2019-05-18T01:31:10 - Initial commit for new module
 Commit at 2019-05-18T03:17:35 - WIP: experimenting with new layout
 Commit at 2019-05-18T00:47:41 - Update CI/CD pipeline config
 Commit at 2019-05-18T01:08:55 - Revert previous change
+Commit at 2019-05-18T08:02:37 - Fix broken link in documentation
