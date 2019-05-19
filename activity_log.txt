@@ -2163,3 +2163,4 @@ Commit at 2019-05-15T19:08:07 - Hotfix for null reference bug
 Commit at 2019-05-16T08:38:07 - Hotfix for null reference bug
 Commit at 2019-05-15T19:25:17 - Optimize query performance
 Commit at 2019-05-19T09:22:32 - Initial commit for new module
+Commit at 2019-05-19T08:51:24 - Implement error handling middleware
