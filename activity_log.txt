@@ -10411,3 +10411,4 @@ Commit at 2019-05-29T20:12:40 - WIP: experimenting with new layout
 Commit at 2019-05-30T20:57:37 - Update CI/CD pipeline config
 Commit at 2019-05-31T23:01:39 - Refactor component architecture
 Commit at 2019-06-03T23:18:15 - Fix edge case in data parsing
+Commit at 2019-06-04T01:14:22 - Update README with setup instructions
