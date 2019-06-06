@@ -4110,3 +4110,4 @@ Commit at 2019-06-03T03:56:28 - Update CI/CD pipeline config
 Commit at 2019-06-03T23:09:57 - Minor typo fixes
 Commit at 2019-06-04T02:28:09 - Clean up unused variables
 Commit at 2019-06-05T22:08:04 - Hotfix for null reference bug
+Commit at 2019-06-06T03:59:58 - Add unit tests for core module
