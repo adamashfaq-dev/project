@@ -10424,3 +10424,4 @@ Commit at 2019-06-11T02:41:26 - Update project dependencies
 Commit at 2019-06-12T01:04:41 - Update CI/CD pipeline config
 Commit at 2019-06-12T01:21:36 - Fix edge case in data parsing
 Commit at 2019-06-11T22:37:06 - Initial commit for new module
+Commit at 2019-06-12T02:00:51 - Update README with setup instructions
