@@ -2193,3 +2193,4 @@ Commit at 2019-06-12T00:46:08 - WIP: experimenting with new layout
 Commit at 2019-06-11T21:25:05 - Update project dependencies
 Commit at 2019-06-13T02:47:20 - Add unit tests for core module
 Commit at 2019-06-12T20:04:41 - Initial commit for new module
+Commit at 2019-06-13T02:45:12 - Hotfix for null reference bug
