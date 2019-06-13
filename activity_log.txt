@@ -4121,3 +4121,4 @@ Commit at 2019-06-11T23:01:48 - Refactor component architecture
 Commit at 2019-06-11T23:52:16 - Update project dependencies
 Commit at 2019-06-13T03:10:29 - Fix broken link in documentation
 Commit at 2019-06-13T01:08:04 - Improve UI spacing and layout
+Commit at 2019-06-12T19:18:44 - Update README with setup instructions
