@@ -10437,3 +10437,4 @@ Commit at 2019-06-14T20:00:19 - Update project dependencies
 Commit at 2019-06-18T09:07:37 - Update README with setup instructions
 Commit at 2019-06-17T20:04:52 - Add unit tests for core module
 Commit at 2019-06-17T23:12:54 - Fix broken link in documentation
+Commit at 2019-06-17T20:37:18 - Clean up unused variables
