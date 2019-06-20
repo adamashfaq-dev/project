@@ -10446,3 +10446,4 @@ Commit at 2019-06-18T23:04:32 - Initial commit for new module
 Commit at 2019-06-20T02:09:01 - Merge branch 'feature/update'
 Commit at 2019-06-19T21:10:01 - Patch security vulnerability
 Commit at 2019-06-19T20:40:01 - Improve UI spacing and layout
+Commit at 2019-06-20T06:18:04 - Fix broken link in documentation
