@@ -2231,3 +2231,4 @@ Commit at 2019-07-05T22:07:12 - Add unit tests for core module
 Commit at 2019-07-05T23:42:36 - Revert previous change
 Commit at 2019-07-08T19:58:21 - Update README with setup instructions
 Commit at 2019-07-09T03:07:27 - Initial commit for new module
+Commit at 2019-07-09T20:19:27 - Hotfix for null reference bug
