@@ -10484,3 +10484,4 @@ Commit at 2019-07-10T21:59:11 - Minor typo fixes
 Commit at 2019-07-11T21:46:06 - Revert previous change
 Commit at 2019-07-11T21:10:34 - Hotfix for null reference bug
 Commit at 2019-07-15T00:16:10 - Hotfix for null reference bug
+Commit at 2019-07-15T06:21:54 - Add unit tests for core module
