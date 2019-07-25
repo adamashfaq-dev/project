@@ -10510,3 +10510,4 @@ Commit at 2019-07-19T20:09:28 - Add unit tests for core module
 Commit at 2019-07-19T21:59:39 - Merge branch 'feature/update'
 Commit at 2019-07-22T22:31:06 - Revert previous change
 Commit at 2019-07-22T22:10:00 - Initial commit for new module
+Commit at 2019-07-25T07:30:57 - Fix broken link in documentation
