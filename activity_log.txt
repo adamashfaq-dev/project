@@ -10514,3 +10514,4 @@ Commit at 2019-07-25T07:30:57 - Fix broken link in documentation
 Commit at 2019-07-24T23:44:39 - Fix edge case in data parsing
 Commit at 2019-07-25T19:45:45 - Minor typo fixes
 Commit at 2019-07-26T19:20:18 - Hotfix for null reference bug
+Commit at 2019-07-27T03:59:43 - Implement error handling middleware
