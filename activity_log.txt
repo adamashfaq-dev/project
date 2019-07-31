@@ -2272,3 +2272,4 @@ Commit at 2019-07-26T22:25:33 - Fix edge case in data parsing
 Commit at 2019-07-27T00:30:23 - Update CI/CD pipeline config
 Commit at 2019-07-29T23:02:54 - Revert previous change
 Commit at 2019-07-30T20:07:15 - Revert previous change
+Commit at 2019-07-31T07:57:20 - Fix broken link in documentation
