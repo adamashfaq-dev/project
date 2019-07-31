@@ -2278,3 +2278,4 @@ Commit at 2019-07-31T00:00:45 - Optimize query performance
 Commit at 2019-07-30T22:34:37 - Improve UI spacing and layout
 Commit at 2019-07-31T01:48:41 - Patch security vulnerability
 Commit at 2019-07-31T03:06:41 - Improve UI spacing and layout
+Commit at 2019-07-30T19:29:34 - Fix broken link in documentation
