@@ -2284,3 +2284,4 @@ Commit at 2019-07-31T09:03:03 - Add unit tests for core module
 Commit at 2019-07-30T19:19:20 - Hotfix for null reference bug
 Commit at 2019-07-31T03:58:18 - Revert previous change
 Commit at 2019-07-31T21:40:33 - Clean up unused variables
+Commit at 2019-08-02T00:30:14 - WIP: experimenting with new layout
