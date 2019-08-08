@@ -2291,3 +2291,4 @@ Commit at 2019-08-06T20:53:50 - Hotfix for null reference bug
 Commit at 2019-08-06T23:21:06 - Refactor component architecture
 Commit at 2019-08-07T22:54:47 - Implement error handling middleware
 Commit at 2019-08-07T20:41:03 - Implement error handling middleware
+Commit at 2019-08-07T22:21:38 - Revert previous change
