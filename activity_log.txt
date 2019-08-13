@@ -10527,3 +10527,4 @@ Commit at 2019-08-10T03:17:34 - Patch security vulnerability
 Commit at 2019-08-10T07:31:22 - Minor typo fixes
 Commit at 2019-08-10T02:54:09 - Update CI/CD pipeline config
 Commit at 2019-08-12T22:42:58 - Patch security vulnerability
+Commit at 2019-08-13T03:34:38 - Update README with setup instructions
