@@ -4235,3 +4235,4 @@ Commit at 2019-08-14T00:48:14 - Hotfix for null reference bug
 Commit at 2019-08-15T21:52:36 - Hotfix for null reference bug
 Commit at 2019-08-15T23:01:53 - Hotfix for null reference bug
 Commit at 2019-08-15T19:32:04 - Patch security vulnerability
+Commit at 2019-08-16T01:22:08 - Fix broken link in documentation
