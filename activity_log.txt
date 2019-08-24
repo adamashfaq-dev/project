@@ -10556,3 +10556,4 @@ Commit at 2019-08-23T09:16:20 - Add unit tests for core module
 Commit at 2019-08-22T20:40:17 - Add unit tests for core module
 Commit at 2019-08-23T21:16:36 - Merge branch 'feature/update'
 Commit at 2019-08-24T01:22:09 - Fix edge case in data parsing
+Commit at 2019-08-24T08:41:38 - Implement error handling middleware
