@@ -2329,3 +2329,4 @@ Commit at 2019-08-30T06:15:20 - Implement error handling middleware
 Commit at 2019-08-29T21:37:24 - Update README with setup instructions
 Commit at 2019-08-30T19:02:24 - Update project dependencies
 Commit at 2019-09-03T22:37:44 - WIP: experimenting with new layout
+Commit at 2019-09-04T01:15:31 - Add unit tests for core module
