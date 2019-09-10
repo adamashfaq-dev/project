@@ -2342,3 +2342,4 @@ Commit at 2019-09-06T02:59:05 - Update project dependencies
 Commit at 2019-09-05T23:22:38 - Optimize query performance
 Commit at 2019-09-06T20:48:30 - Optimize query performance
 Commit at 2019-09-10T09:42:25 - Fix edge case in data parsing
+Commit at 2019-09-10T01:41:49 - Update README with setup instructions
