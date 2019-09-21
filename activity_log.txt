@@ -4282,3 +4282,4 @@ Commit at 2019-09-20T03:39:52 - Clean up unused variables
 Commit at 2019-09-19T22:12:31 - Revert previous change
 Commit at 2019-09-19T19:33:48 - Optimize query performance
 Commit at 2019-09-19T19:33:41 - Initial commit for new module
+Commit at 2019-09-20T23:10:55 - Fix broken link in documentation
