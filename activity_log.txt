@@ -2379,3 +2379,4 @@ Commit at 2019-09-20T01:15:56 - Hotfix for null reference bug
 Commit at 2019-09-20T07:37:59 - WIP: experimenting with new layout
 Commit at 2019-09-21T02:55:55 - Merge branch 'feature/update'
 Commit at 2019-09-20T21:27:52 - Fix broken link in documentation
+Commit at 2019-09-21T00:05:19 - Revert previous change
