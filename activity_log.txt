@@ -10594,3 +10594,4 @@ Commit at 2019-09-21T00:09:38 - Update CI/CD pipeline config
 Commit at 2019-09-20T22:22:42 - Fix broken link in documentation
 Commit at 2019-09-20T23:54:43 - Fix edge case in data parsing
 Commit at 2019-09-21T00:53:23 - Update CI/CD pipeline config
+Commit at 2019-09-23T20:13:13 - Fix broken link in documentation
