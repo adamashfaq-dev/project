@@ -2383,3 +2383,4 @@ Commit at 2019-09-21T00:05:19 - Revert previous change
 Commit at 2019-09-21T19:18:28 - Update CI/CD pipeline config
 Commit at 2019-09-21T20:45:57 - Hotfix for null reference bug
 Commit at 2019-09-25T01:36:17 - Clean up unused variables
+Commit at 2019-09-25T06:46:05 - Add unit tests for core module
