@@ -10621,3 +10621,4 @@ Commit at 2019-10-03T19:32:27 - Optimize query performance
 Commit at 2019-10-03T19:20:09 - Clean up unused variables
 Commit at 2019-10-04T00:50:07 - WIP: experimenting with new layout
 Commit at 2019-10-04T09:50:09 - Hotfix for null reference bug
+Commit at 2019-10-04T03:17:20 - Revert previous change
