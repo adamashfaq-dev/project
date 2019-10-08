@@ -4296,3 +4296,4 @@ Commit at 2019-09-28T00:43:05 - Implement error handling middleware
 Commit at 2019-10-01T22:55:03 - Clean up unused variables
 Commit at 2019-10-04T07:47:54 - Revert previous change
 Commit at 2019-10-04T19:26:01 - Clean up unused variables
+Commit at 2019-10-08T00:52:57 - Update README with setup instructions
