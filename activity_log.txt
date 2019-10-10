@@ -4305,3 +4305,4 @@ Commit at 2019-10-08T22:15:11 - Update CI/CD pipeline config
 Commit at 2019-10-10T03:57:28 - Minor typo fixes
 Commit at 2019-10-09T19:24:35 - Clean up unused variables
 Commit at 2019-10-09T23:42:33 - Clean up unused variables
+Commit at 2019-10-09T23:59:52 - Fix broken link in documentation
