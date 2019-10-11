@@ -2399,3 +2399,4 @@ Commit at 2019-10-08T19:34:59 - Clean up unused variables
 Commit at 2019-10-09T23:50:16 - Update CI/CD pipeline config
 Commit at 2019-10-09T20:14:45 - Minor typo fixes
 Commit at 2019-10-09T21:19:07 - Clean up unused variables
+Commit at 2019-10-11T00:51:57 - Update README with setup instructions
