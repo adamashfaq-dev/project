@@ -2402,3 +2402,4 @@ Commit at 2019-10-09T21:19:07 - Clean up unused variables
 Commit at 2019-10-11T00:51:57 - Update README with setup instructions
 Commit at 2019-10-10T19:09:15 - Fix edge case in data parsing
 Commit at 2019-10-12T00:49:45 - Update CI/CD pipeline config
+Commit at 2019-10-11T21:46:31 - Hotfix for null reference bug
