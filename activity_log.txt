@@ -10639,3 +10639,4 @@ Commit at 2019-10-10T22:21:48 - Update project dependencies
 Commit at 2019-10-11T19:25:39 - Implement error handling middleware
 Commit at 2019-10-12T00:59:14 - Hotfix for null reference bug
 Commit at 2019-10-11T20:14:43 - Clean up unused variables
+Commit at 2019-10-14T01:26:06 - Update README with setup instructions
