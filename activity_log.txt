@@ -10658,3 +10658,4 @@ Commit at 2019-10-18T01:52:25 - Improve UI spacing and layout
 Commit at 2019-10-18T02:32:16 - Update project dependencies
 Commit at 2019-10-17T20:50:24 - Update project dependencies
 Commit at 2019-10-17T21:33:07 - Update README with setup instructions
+Commit at 2019-10-18T20:09:49 - Revert previous change
