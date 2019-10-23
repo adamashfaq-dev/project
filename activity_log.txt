@@ -4324,3 +4324,4 @@ Commit at 2019-10-18T00:48:56 - Merge branch 'feature/update'
 Commit at 2019-10-19T02:09:36 - Add unit tests for core module
 Commit at 2019-10-18T23:57:47 - Update project dependencies
 Commit at 2019-10-19T00:16:51 - WIP: experimenting with new layout
+Commit at 2019-10-23T00:30:31 - Fix broken link in documentation
