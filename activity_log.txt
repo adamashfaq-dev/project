@@ -2430,3 +2430,4 @@ Commit at 2019-10-23T03:19:00 - WIP: experimenting with new layout
 Commit at 2019-10-23T21:58:45 - Initial commit for new module
 Commit at 2019-10-23T23:40:10 - Fix broken link in documentation
 Commit at 2019-10-25T03:19:02 - Hotfix for null reference bug
+Commit at 2019-10-25T01:21:05 - Update README with setup instructions
