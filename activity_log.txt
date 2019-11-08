@@ -4344,3 +4344,4 @@ Commit at 2019-11-05T19:28:36 - Revert previous change
 Commit at 2019-11-06T21:54:05 - Improve UI spacing and layout
 Commit at 2019-11-06T21:34:10 - Initial commit for new module
 Commit at 2019-11-07T19:57:16 - Fix edge case in data parsing
+Commit at 2019-11-07T23:53:01 - Hotfix for null reference bug
