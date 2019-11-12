@@ -10695,3 +10695,4 @@ Commit at 2019-11-11T19:29:54 - Hotfix for null reference bug
 Commit at 2019-11-12T02:04:52 - Update CI/CD pipeline config
 Commit at 2019-11-12T00:22:55 - Minor typo fixes
 Commit at 2019-11-12T02:30:58 - Minor typo fixes
+Commit at 2019-11-12T02:52:40 - Add unit tests for core module
