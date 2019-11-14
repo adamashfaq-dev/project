@@ -4357,3 +4357,4 @@ Commit at 2019-11-12T22:42:01 - Minor typo fixes
 Commit at 2019-11-14T02:06:27 - Patch security vulnerability
 Commit at 2019-11-13T22:48:27 - Clean up unused variables
 Commit at 2019-11-14T03:30:11 - Hotfix for null reference bug
+Commit at 2019-11-13T20:46:56 - Fix broken link in documentation
