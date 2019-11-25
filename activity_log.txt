@@ -10728,3 +10728,4 @@ Commit at 2019-11-23T09:04:59 - Minor typo fixes
 Commit at 2019-11-22T22:54:12 - Fix edge case in data parsing
 Commit at 2019-11-22T21:34:46 - Revert previous change
 Commit at 2019-11-22T23:16:43 - Patch security vulnerability
+Commit at 2019-11-24T21:11:46 - Fix broken link in documentation
