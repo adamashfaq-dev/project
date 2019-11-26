@@ -10732,3 +10732,4 @@ Commit at 2019-11-24T21:11:46 - Fix broken link in documentation
 Commit at 2019-11-25T07:46:09 - Update project dependencies
 Commit at 2019-11-24T22:29:38 - Update README with setup instructions
 Commit at 2019-11-25T22:18:49 - WIP: experimenting with new layout
+Commit at 2019-11-25T21:02:01 - Clean up unused variables
