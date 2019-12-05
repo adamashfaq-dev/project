@@ -4399,3 +4399,4 @@ Commit at 2019-11-30T02:44:47 - Clean up unused variables
 Commit at 2019-12-02T20:02:26 - Improve UI spacing and layout
 Commit at 2019-12-02T22:04:14 - Minor typo fixes
 Commit at 2019-12-03T21:02:07 - Update project dependencies
+Commit at 2019-12-05T06:32:51 - Fix broken link in documentation
