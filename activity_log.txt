@@ -10769,3 +10769,4 @@ Commit at 2019-12-13T00:39:58 - Update project dependencies
 Commit at 2019-12-12T21:37:22 - Add unit tests for core module
 Commit at 2019-12-12T23:24:23 - Refactor component architecture
 Commit at 2019-12-12T22:28:33 - Minor typo fixes
+Commit at 2019-12-13T02:22:56 - Hotfix for null reference bug
