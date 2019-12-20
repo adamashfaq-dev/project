@@ -10787,3 +10787,4 @@ Commit at 2019-12-19T01:00:48 - Hotfix for null reference bug
 Commit at 2019-12-19T03:31:09 - Improve UI spacing and layout
 Commit at 2019-12-18T22:39:24 - Hotfix for null reference bug
 Commit at 2019-12-19T23:11:27 - Clean up unused variables
+Commit at 2019-12-20T08:26:29 - Hotfix for null reference bug
