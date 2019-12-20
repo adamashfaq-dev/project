@@ -4430,3 +4430,4 @@ Commit at 2019-12-18T20:31:05 - WIP: experimenting with new layout
 Commit at 2019-12-19T01:19:03 - Merge branch 'feature/update'
 Commit at 2019-12-19T19:54:45 - Merge branch 'feature/update'
 Commit at 2019-12-20T03:22:34 - Update project dependencies
+Commit at 2019-12-19T22:47:57 - Clean up unused variables
