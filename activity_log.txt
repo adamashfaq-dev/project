@@ -4437,3 +4437,4 @@ Commit at 2019-12-21T01:51:15 - WIP: experimenting with new layout
 Commit at 2019-12-21T06:16:19 - Merge branch 'feature/update'
 Commit at 2019-12-23T19:02:05 - Merge branch 'feature/update'
 Commit at 2019-12-23T20:31:07 - Update README with setup instructions
+Commit at 2019-12-26T21:25:12 - Implement error handling middleware
