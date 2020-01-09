@@ -2543,3 +2543,4 @@ Commit at 2020-01-08T03:18:30 - Add unit tests for core module
 Commit at 2020-01-09T09:37:14 - Implement error handling middleware
 Commit at 2020-01-09T09:58:38 - Update README with setup instructions
 Commit at 2020-01-08T22:43:58 - Implement error handling middleware
+Commit at 2020-01-08T19:52:36 - Hotfix for null reference bug
