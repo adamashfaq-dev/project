@@ -2540,3 +2540,4 @@ Commit at 2020-01-04T06:17:26 - Update project dependencies
 Commit at 2020-01-07T22:11:38 - Update CI/CD pipeline config
 Commit at 2020-01-08T00:12:31 - Hotfix for null reference bug
 Commit at 2020-01-08T03:18:30 - Add unit tests for core module
+Commit at 2020-01-09T09:37:14 - Implement error handling middleware
