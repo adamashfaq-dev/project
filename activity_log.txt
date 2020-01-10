@@ -2544,3 +2544,4 @@ Commit at 2020-01-09T09:37:14 - Implement error handling middleware
 Commit at 2020-01-09T09:58:38 - Update README with setup instructions
 Commit at 2020-01-08T22:43:58 - Implement error handling middleware
 Commit at 2020-01-08T19:52:36 - Hotfix for null reference bug
+Commit at 2020-01-10T03:15:37 - Clean up unused variables
