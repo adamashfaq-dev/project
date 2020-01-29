@@ -2586,3 +2586,4 @@ Commit at 2020-01-24T21:40:36 - Update README with setup instructions
 Commit at 2020-01-25T03:25:08 - Minor typo fixes
 Commit at 2020-01-28T23:48:55 - Minor typo fixes
 Commit at 2020-01-28T19:07:47 - Hotfix for null reference bug
+Commit at 2020-01-28T19:48:03 - Revert previous change
