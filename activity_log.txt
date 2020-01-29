@@ -2592,3 +2592,4 @@ Commit at 2020-01-28T19:09:34 - Hotfix for null reference bug
 Commit at 2020-01-28T20:41:42 - Initial commit for new module
 Commit at 2020-01-28T22:10:21 - Merge branch 'feature/update'
 Commit at 2020-01-28T20:16:00 - Merge branch 'feature/update'
+Commit at 2020-01-28T20:27:51 - Implement error handling middleware
