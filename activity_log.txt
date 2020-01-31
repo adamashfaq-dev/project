@@ -2595,3 +2595,4 @@ Commit at 2020-01-28T20:16:00 - Merge branch 'feature/update'
 Commit at 2020-01-28T20:27:51 - Implement error handling middleware
 Commit at 2020-01-29T02:54:27 - Revert previous change
 Commit at 2020-01-30T03:51:07 - Implement error handling middleware
+Commit at 2020-01-31T08:31:29 - Hotfix for null reference bug
