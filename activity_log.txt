@@ -2606,3 +2606,4 @@ Commit at 2020-02-06T19:02:11 - Update README with setup instructions
 Commit at 2020-02-07T22:58:03 - Improve UI spacing and layout
 Commit at 2020-02-08T07:18:19 - Update project dependencies
 Commit at 2020-02-08T07:50:16 - Hotfix for null reference bug
+Commit at 2020-02-11T01:38:17 - Revert previous change
