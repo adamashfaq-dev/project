@@ -2609,3 +2609,4 @@ Commit at 2020-02-08T07:50:16 - Hotfix for null reference bug
 Commit at 2020-02-11T01:38:17 - Revert previous change
 Commit at 2020-02-10T19:23:10 - Implement error handling middleware
 Commit at 2020-02-10T19:03:03 - Clean up unused variables
+Commit at 2020-02-11T06:27:12 - Update README with setup instructions
