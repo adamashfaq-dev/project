@@ -10862,3 +10862,4 @@ Commit at 2020-02-05T21:33:08 - Fix edge case in data parsing
 Commit at 2020-02-06T19:34:39 - Minor typo fixes
 Commit at 2020-02-06T22:18:03 - Revert previous change
 Commit at 2020-02-06T22:26:55 - Add unit tests for core module
+Commit at 2020-02-10T23:28:36 - Clean up unused variables
