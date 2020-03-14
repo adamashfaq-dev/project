@@ -2677,3 +2677,4 @@ Commit at 2020-03-12T23:55:21 - Hotfix for null reference bug
 Commit at 2020-03-14T01:26:49 - Fix broken link in documentation
 Commit at 2020-03-14T01:10:23 - WIP: experimenting with new layout
 Commit at 2020-03-13T21:23:08 - Clean up unused variables
+Commit at 2020-03-13T22:47:48 - Revert previous change
