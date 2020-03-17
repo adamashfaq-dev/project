@@ -10935,3 +10935,4 @@ Commit at 2020-03-13T01:16:03 - Implement error handling middleware
 Commit at 2020-03-17T03:01:28 - WIP: experimenting with new layout
 Commit at 2020-03-17T03:22:31 - Hotfix for null reference bug
 Commit at 2020-03-17T08:03:47 - Improve UI spacing and layout
+Commit at 2020-03-17T03:48:32 - Update README with setup instructions
