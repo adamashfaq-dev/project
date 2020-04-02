@@ -10956,3 +10956,4 @@ Commit at 2020-03-26T20:54:50 - Patch security vulnerability
 Commit at 2020-03-26T21:28:02 - Patch security vulnerability
 Commit at 2020-03-27T22:10:32 - Fix broken link in documentation
 Commit at 2020-03-31T08:35:13 - WIP: experimenting with new layout
+Commit at 2020-04-01T19:08:09 - Improve UI spacing and layout
