@@ -10960,3 +10960,4 @@ Commit at 2020-04-01T19:08:09 - Improve UI spacing and layout
 Commit at 2020-04-01T19:59:35 - Improve UI spacing and layout
 Commit at 2020-04-03T01:57:15 - Hotfix for null reference bug
 Commit at 2020-04-04T07:01:47 - Clean up unused variables
+Commit at 2020-04-05T22:03:29 - Hotfix for null reference bug
