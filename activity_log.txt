@@ -2712,3 +2712,4 @@ Commit at 2020-04-06T22:40:10 - Refactor component architecture
 Commit at 2020-04-06T22:51:58 - Clean up unused variables
 Commit at 2020-04-08T03:52:20 - Merge branch 'feature/update'
 Commit at 2020-04-08T06:57:19 - Improve UI spacing and layout
+Commit at 2020-04-07T21:29:23 - Hotfix for null reference bug
