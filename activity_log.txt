@@ -2723,3 +2723,4 @@ Commit at 2020-04-14T01:44:32 - Minor typo fixes
 Commit at 2020-04-13T21:01:14 - Clean up unused variables
 Commit at 2020-04-14T01:06:39 - Minor typo fixes
 Commit at 2020-04-15T00:21:26 - Improve UI spacing and layout
+Commit at 2020-04-14T22:55:51 - Update README with setup instructions
