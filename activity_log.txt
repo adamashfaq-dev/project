@@ -10989,3 +10989,4 @@ Commit at 2020-04-15T23:33:50 - Initial commit for new module
 Commit at 2020-04-15T23:28:17 - Patch security vulnerability
 Commit at 2020-04-16T02:50:39 - Patch security vulnerability
 Commit at 2020-04-16T19:58:36 - Patch security vulnerability
+Commit at 2020-04-17T02:18:07 - Update README with setup instructions
