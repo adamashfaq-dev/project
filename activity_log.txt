@@ -2729,3 +2729,4 @@ Commit at 2020-04-16T00:47:52 - Update CI/CD pipeline config
 Commit at 2020-04-16T07:07:21 - Update project dependencies
 Commit at 2020-04-15T19:10:13 - Merge branch 'feature/update'
 Commit at 2020-04-15T19:45:51 - Update CI/CD pipeline config
+Commit at 2020-04-16T22:41:44 - Clean up unused variables
