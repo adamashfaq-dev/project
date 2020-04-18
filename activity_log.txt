@@ -10993,3 +10993,4 @@ Commit at 2020-04-17T02:18:07 - Update README with setup instructions
 Commit at 2020-04-16T20:48:37 - Improve UI spacing and layout
 Commit at 2020-04-18T08:40:53 - Implement error handling middleware
 Commit at 2020-04-17T22:40:05 - Hotfix for null reference bug
+Commit at 2020-04-18T00:39:25 - Implement error handling middleware
