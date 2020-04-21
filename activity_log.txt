@@ -2736,3 +2736,4 @@ Commit at 2020-04-18T03:17:24 - Optimize query performance
 Commit at 2020-04-18T03:05:00 - Minor typo fixes
 Commit at 2020-04-17T20:03:25 - WIP: experimenting with new layout
 Commit at 2020-04-21T09:18:23 - Update README with setup instructions
+Commit at 2020-04-21T09:27:45 - Revert previous change
