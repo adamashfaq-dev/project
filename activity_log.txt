@@ -2739,3 +2739,4 @@ Commit at 2020-04-21T09:18:23 - Update README with setup instructions
 Commit at 2020-04-21T09:27:45 - Revert previous change
 Commit at 2020-04-21T21:26:32 - WIP: experimenting with new layout
 Commit at 2020-04-22T01:58:19 - Initial commit for new module
+Commit at 2020-04-21T23:17:46 - Hotfix for null reference bug
