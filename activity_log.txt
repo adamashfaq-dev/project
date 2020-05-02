@@ -11018,3 +11018,4 @@ Commit at 2020-04-29T09:04:10 - Improve UI spacing and layout
 Commit at 2020-04-28T21:33:05 - Fix edge case in data parsing
 Commit at 2020-04-29T22:34:17 - Clean up unused variables
 Commit at 2020-04-30T23:30:20 - Merge branch 'feature/update'
+Commit at 2020-05-02T07:34:45 - Add unit tests for core module
