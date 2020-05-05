@@ -2756,3 +2756,4 @@ Commit at 2020-05-01T00:34:40 - Fix broken link in documentation
 Commit at 2020-05-01T02:38:35 - Implement error handling middleware
 Commit at 2020-05-01T19:53:30 - Initial commit for new module
 Commit at 2020-05-01T19:09:39 - WIP: experimenting with new layout
+Commit at 2020-05-05T06:09:11 - Hotfix for null reference bug
