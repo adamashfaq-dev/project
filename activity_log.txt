@@ -2760,3 +2760,4 @@ Commit at 2020-05-05T06:09:11 - Hotfix for null reference bug
 Commit at 2020-05-05T07:28:39 - Add unit tests for core module
 Commit at 2020-05-05T22:35:03 - Hotfix for null reference bug
 Commit at 2020-05-05T19:19:01 - Initial commit for new module
+Commit at 2020-05-06T09:25:14 - Implement error handling middleware
