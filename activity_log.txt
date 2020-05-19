@@ -2783,3 +2783,4 @@ Commit at 2020-05-16T01:13:14 - Implement error handling middleware
 Commit at 2020-05-16T03:11:17 - Optimize query performance
 Commit at 2020-05-16T00:11:29 - Improve UI spacing and layout
 Commit at 2020-05-16T01:47:49 - Hotfix for null reference bug
+Commit at 2020-05-18T19:52:42 - Update README with setup instructions
