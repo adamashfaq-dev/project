@@ -11070,3 +11070,4 @@ Commit at 2020-05-19T21:33:31 - Update project dependencies
 Commit at 2020-05-19T20:18:52 - Update README with setup instructions
 Commit at 2020-05-19T20:48:10 - Minor typo fixes
 Commit at 2020-05-21T01:40:02 - Revert previous change
+Commit at 2020-05-20T21:13:58 - Add unit tests for core module
