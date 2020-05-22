@@ -11073,3 +11073,4 @@ Commit at 2020-05-21T01:40:02 - Revert previous change
 Commit at 2020-05-20T21:13:58 - Add unit tests for core module
 Commit at 2020-05-22T00:03:50 - Refactor component architecture
 Commit at 2020-05-21T20:00:47 - Improve UI spacing and layout
+Commit at 2020-05-22T02:08:00 - Fix broken link in documentation
