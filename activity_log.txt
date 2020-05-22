@@ -2790,3 +2790,4 @@ Commit at 2020-05-18T19:33:40 - Add unit tests for core module
 Commit at 2020-05-19T19:00:44 - Minor typo fixes
 Commit at 2020-05-19T20:10:17 - Minor typo fixes
 Commit at 2020-05-20T03:50:31 - Initial commit for new module
+Commit at 2020-05-21T22:05:18 - Update CI/CD pipeline config
