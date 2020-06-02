@@ -11090,3 +11090,4 @@ Commit at 2020-05-28T21:22:06 - Hotfix for null reference bug
 Commit at 2020-05-28T21:45:40 - Hotfix for null reference bug
 Commit at 2020-05-30T02:14:16 - Update README with setup instructions
 Commit at 2020-05-31T00:29:48 - Minor typo fixes
+Commit at 2020-06-01T19:32:50 - Fix edge case in data parsing
