@@ -2810,3 +2810,4 @@ Commit at 2020-06-01T20:17:13 - Refactor component architecture
 Commit at 2020-06-02T21:13:08 - Improve UI spacing and layout
 Commit at 2020-06-02T20:17:25 - WIP: experimenting with new layout
 Commit at 2020-06-02T23:53:56 - Merge branch 'feature/update'
+Commit at 2020-06-03T01:09:43 - Implement error handling middleware
