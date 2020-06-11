@@ -2826,3 +2826,4 @@ Commit at 2020-06-09T03:53:09 - Hotfix for null reference bug
 Commit at 2020-06-10T22:47:34 - Clean up unused variables
 Commit at 2020-06-10T19:05:18 - Initial commit for new module
 Commit at 2020-06-10T23:54:58 - Fix broken link in documentation
+Commit at 2020-06-10T21:25:10 - Implement error handling middleware
