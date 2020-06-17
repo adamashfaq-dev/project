@@ -11122,3 +11122,4 @@ Commit at 2020-06-15T21:45:40 - Minor typo fixes
 Commit at 2020-06-15T23:18:07 - Optimize query performance
 Commit at 2020-06-17T07:31:16 - Improve UI spacing and layout
 Commit at 2020-06-17T02:20:24 - Implement error handling middleware
+Commit at 2020-06-17T01:02:43 - Update README with setup instructions
