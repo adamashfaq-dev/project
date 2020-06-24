@@ -11126,3 +11126,4 @@ Commit at 2020-06-17T01:02:43 - Update README with setup instructions
 Commit at 2020-06-18T00:42:37 - Minor typo fixes
 Commit at 2020-06-17T19:29:40 - Clean up unused variables
 Commit at 2020-06-17T21:26:46 - Add unit tests for core module
+Commit at 2020-06-23T22:02:25 - Update README with setup instructions
