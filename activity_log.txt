@@ -2860,3 +2860,4 @@ Commit at 2020-06-22T22:32:36 - Minor typo fixes
 Commit at 2020-06-23T03:37:42 - Hotfix for null reference bug
 Commit at 2020-06-24T03:37:52 - Hotfix for null reference bug
 Commit at 2020-06-25T00:41:01 - Optimize query performance
+Commit at 2020-06-24T22:27:53 - Clean up unused variables
