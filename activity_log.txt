@@ -11131,3 +11131,4 @@ Commit at 2020-06-24T23:12:43 - Hotfix for null reference bug
 Commit at 2020-06-25T00:12:55 - Minor typo fixes
 Commit at 2020-06-24T19:03:52 - Update CI/CD pipeline config
 Commit at 2020-06-25T23:51:06 - Update CI/CD pipeline config
+Commit at 2020-06-26T21:55:07 - Update README with setup instructions
