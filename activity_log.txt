@@ -2868,3 +2868,4 @@ Commit at 2020-06-29T23:50:02 - Merge branch 'feature/update'
 Commit at 2020-06-30T07:39:19 - Update CI/CD pipeline config
 Commit at 2020-07-01T21:41:45 - Improve UI spacing and layout
 Commit at 2020-07-02T20:33:33 - Update project dependencies
+Commit at 2020-07-05T19:44:11 - Update README with setup instructions
