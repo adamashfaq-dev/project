@@ -11146,3 +11146,4 @@ Commit at 2020-07-03T23:39:25 - Patch security vulnerability
 Commit at 2020-07-06T22:07:13 - Add unit tests for core module
 Commit at 2020-07-06T19:43:55 - Add unit tests for core module
 Commit at 2020-07-07T01:50:35 - Update README with setup instructions
+Commit at 2020-07-07T20:24:18 - Fix broken link in documentation
