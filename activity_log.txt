@@ -2882,3 +2882,4 @@ Commit at 2020-07-10T22:15:04 - WIP: experimenting with new layout
 Commit at 2020-07-11T00:40:38 - Initial commit for new module
 Commit at 2020-07-14T01:43:37 - Clean up unused variables
 Commit at 2020-07-14T00:27:19 - Update project dependencies
+Commit at 2020-07-14T00:33:37 - Implement error handling middleware
