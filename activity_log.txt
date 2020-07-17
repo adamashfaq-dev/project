@@ -2896,3 +2896,4 @@ Commit at 2020-07-15T20:59:01 - Revert previous change
 Commit at 2020-07-16T03:05:16 - Clean up unused variables
 Commit at 2020-07-17T01:45:12 - Update CI/CD pipeline config
 Commit at 2020-07-16T21:35:09 - Improve UI spacing and layout
+Commit at 2020-07-17T07:31:32 - Fix broken link in documentation
