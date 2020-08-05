@@ -2920,3 +2920,4 @@ Commit at 2020-07-29T19:33:32 - Initial commit for new module
 Commit at 2020-07-30T22:05:35 - Refactor component architecture
 Commit at 2020-08-01T06:06:05 - Minor typo fixes
 Commit at 2020-07-31T20:30:29 - WIP: experimenting with new layout
+Commit at 2020-08-04T19:48:00 - Fix broken link in documentation
