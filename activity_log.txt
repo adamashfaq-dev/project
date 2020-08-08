@@ -2927,3 +2927,4 @@ Commit at 2020-08-07T09:18:23 - Update project dependencies
 Commit at 2020-08-07T01:53:45 - Improve UI spacing and layout
 Commit at 2020-08-07T20:42:48 - Clean up unused variables
 Commit at 2020-08-07T19:41:13 - Improve UI spacing and layout
+Commit at 2020-08-08T08:43:13 - Hotfix for null reference bug
