@@ -2951,3 +2951,4 @@ Commit at 2020-08-15T01:39:39 - Implement error handling middleware
 Commit at 2020-08-14T22:39:43 - Improve UI spacing and layout
 Commit at 2020-08-18T19:33:29 - Implement error handling middleware
 Commit at 2020-08-18T21:18:36 - Fix broken link in documentation
+Commit at 2020-08-18T22:05:52 - Update README with setup instructions
