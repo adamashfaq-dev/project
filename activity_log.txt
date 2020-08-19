@@ -11218,3 +11218,4 @@ Commit at 2020-08-15T21:31:22 - Revert previous change
 Commit at 2020-08-17T21:50:42 - Refactor component architecture
 Commit at 2020-08-18T02:18:40 - Fix broken link in documentation
 Commit at 2020-08-17T21:04:32 - Merge branch 'feature/update'
+Commit at 2020-08-19T02:53:10 - Update README with setup instructions
