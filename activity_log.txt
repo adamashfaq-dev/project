@@ -2955,3 +2955,4 @@ Commit at 2020-08-18T22:05:52 - Update README with setup instructions
 Commit at 2020-08-18T20:19:23 - Update README with setup instructions
 Commit at 2020-08-19T07:05:22 - Optimize query performance
 Commit at 2020-08-19T20:02:24 - Optimize query performance
+Commit at 2020-08-20T01:17:45 - Hotfix for null reference bug
