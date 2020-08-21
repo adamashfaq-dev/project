@@ -11223,3 +11223,4 @@ Commit at 2020-08-19T01:35:25 - Fix broken link in documentation
 Commit at 2020-08-18T23:58:26 - Improve UI spacing and layout
 Commit at 2020-08-18T20:46:49 - Revert previous change
 Commit at 2020-08-18T19:20:38 - WIP: experimenting with new layout
+Commit at 2020-08-20T23:26:13 - Merge branch 'feature/update'
