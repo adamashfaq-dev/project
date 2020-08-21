@@ -11225,3 +11225,4 @@ Commit at 2020-08-18T20:46:49 - Revert previous change
 Commit at 2020-08-18T19:20:38 - WIP: experimenting with new layout
 Commit at 2020-08-20T23:26:13 - Merge branch 'feature/update'
 Commit at 2020-08-20T22:20:47 - Clean up unused variables
+Commit at 2020-08-20T20:15:12 - Revert previous change
