@@ -11231,3 +11231,4 @@ Commit at 2020-08-25T00:05:49 - Update project dependencies
 Commit at 2020-08-25T06:46:58 - Fix broken link in documentation
 Commit at 2020-08-25T23:33:04 - Fix broken link in documentation
 Commit at 2020-08-25T22:53:49 - Fix broken link in documentation
+Commit at 2020-08-27T02:39:19 - Add unit tests for core module
