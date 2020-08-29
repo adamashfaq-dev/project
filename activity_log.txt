@@ -2971,3 +2971,4 @@ Commit at 2020-08-25T21:11:49 - Optimize query performance
 Commit at 2020-08-27T01:26:17 - Initial commit for new module
 Commit at 2020-08-26T22:09:49 - Revert previous change
 Commit at 2020-08-27T03:35:35 - WIP: experimenting with new layout
+Commit at 2020-08-28T21:12:49 - Add unit tests for core module
