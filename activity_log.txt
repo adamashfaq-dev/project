@@ -2977,3 +2977,4 @@ Commit at 2020-09-01T20:45:37 - Update README with setup instructions
 Commit at 2020-09-02T06:45:55 - Patch security vulnerability
 Commit at 2020-09-03T03:54:41 - Fix broken link in documentation
 Commit at 2020-09-03T00:30:13 - WIP: experimenting with new layout
+Commit at 2020-09-04T07:53:37 - Revert previous change
