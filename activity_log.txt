@@ -2983,3 +2983,4 @@ Commit at 2020-09-04T21:42:09 - Optimize query performance
 Commit at 2020-09-04T22:18:38 - Hotfix for null reference bug
 Commit at 2020-09-04T20:29:05 - Patch security vulnerability
 Commit at 2020-09-07T01:29:29 - Initial commit for new module
+Commit at 2020-09-07T03:06:47 - Update README with setup instructions
