@@ -3003,3 +3003,4 @@ Commit at 2020-09-11T00:00:56 - Refactor component architecture
 Commit at 2020-09-11T03:43:23 - Minor typo fixes
 Commit at 2020-09-10T19:47:05 - Revert previous change
 Commit at 2020-09-12T00:15:09 - Minor typo fixes
+Commit at 2020-09-11T20:18:36 - Fix broken link in documentation
