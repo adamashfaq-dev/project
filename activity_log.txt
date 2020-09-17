@@ -11258,3 +11258,4 @@ Commit at 2020-09-16T02:44:41 - WIP: experimenting with new layout
 Commit at 2020-09-15T19:50:49 - Improve UI spacing and layout
 Commit at 2020-09-17T02:01:29 - Hotfix for null reference bug
 Commit at 2020-09-16T21:50:30 - Implement error handling middleware
+Commit at 2020-09-16T21:17:39 - Add unit tests for core module
