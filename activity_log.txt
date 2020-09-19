@@ -3024,3 +3024,4 @@ Commit at 2020-09-17T19:20:54 - Refactor component architecture
 Commit at 2020-09-17T22:48:05 - Minor typo fixes
 Commit at 2020-09-19T02:49:29 - Hotfix for null reference bug
 Commit at 2020-09-18T23:11:24 - Minor typo fixes
+Commit at 2020-09-19T07:10:53 - Update README with setup instructions
