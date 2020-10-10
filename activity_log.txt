@@ -3058,3 +3058,4 @@ Commit at 2020-10-09T07:12:45 - WIP: experimenting with new layout
 Commit at 2020-10-08T21:41:09 - Merge branch 'feature/update'
 Commit at 2020-10-10T00:25:39 - Optimize query performance
 Commit at 2020-10-09T20:39:19 - Initial commit for new module
+Commit at 2020-10-10T00:53:38 - Update README with setup instructions
