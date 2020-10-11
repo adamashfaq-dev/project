@@ -11300,3 +11300,4 @@ Commit at 2020-10-09T00:16:04 - Update project dependencies
 Commit at 2020-10-09T01:56:20 - Revert previous change
 Commit at 2020-10-10T02:35:31 - Improve UI spacing and layout
 Commit at 2020-10-09T23:04:55 - Implement error handling middleware
+Commit at 2020-10-10T21:28:40 - Hotfix for null reference bug
