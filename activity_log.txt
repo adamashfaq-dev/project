@@ -11303,3 +11303,4 @@ Commit at 2020-10-09T23:04:55 - Implement error handling middleware
 Commit at 2020-10-10T21:28:40 - Hotfix for null reference bug
 Commit at 2020-10-10T22:44:20 - Clean up unused variables
 Commit at 2020-10-10T20:06:32 - Update project dependencies
+Commit at 2020-10-13T01:43:36 - Add unit tests for core module
