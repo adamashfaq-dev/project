@@ -3082,3 +3082,4 @@ Commit at 2020-10-17T09:11:58 - Merge branch 'feature/update'
 Commit at 2020-10-17T02:50:12 - Patch security vulnerability
 Commit at 2020-10-18T19:19:22 - Merge branch 'feature/update'
 Commit at 2020-10-18T20:56:50 - Implement error handling middleware
+Commit at 2020-10-18T19:56:03 - Add unit tests for core module
