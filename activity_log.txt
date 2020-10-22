@@ -11320,3 +11320,4 @@ Commit at 2020-10-19T23:28:38 - Revert previous change
 Commit at 2020-10-21T19:55:57 - Update README with setup instructions
 Commit at 2020-10-21T22:10:55 - Hotfix for null reference bug
 Commit at 2020-10-22T02:54:09 - Fix broken link in documentation
+Commit at 2020-10-21T20:11:26 - Refactor component architecture
