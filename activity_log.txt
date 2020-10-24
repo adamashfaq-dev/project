@@ -3092,3 +3092,4 @@ Commit at 2020-10-21T22:53:01 - Merge branch 'feature/update'
 Commit at 2020-10-22T20:57:17 - Revert previous change
 Commit at 2020-10-22T21:58:11 - Revert previous change
 Commit at 2020-10-23T01:54:25 - Clean up unused variables
+Commit at 2020-10-23T23:20:13 - Add unit tests for core module
