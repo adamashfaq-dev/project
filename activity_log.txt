@@ -3097,3 +3097,4 @@ Commit at 2020-10-24T00:20:15 - Refactor component architecture
 Commit at 2020-10-23T20:29:16 - Update project dependencies
 Commit at 2020-10-25T21:36:49 - Patch security vulnerability
 Commit at 2020-10-25T22:23:20 - Add unit tests for core module
+Commit at 2020-10-26T00:53:37 - Fix broken link in documentation
