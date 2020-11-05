@@ -3109,3 +3109,4 @@ Commit at 2020-11-03T19:04:47 - Improve UI spacing and layout
 Commit at 2020-11-03T20:11:55 - Clean up unused variables
 Commit at 2020-11-04T22:49:12 - Merge branch 'feature/update'
 Commit at 2020-11-04T21:40:21 - Revert previous change
+Commit at 2020-11-05T03:40:04 - Add unit tests for core module
