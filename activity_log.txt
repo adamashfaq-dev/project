@@ -3121,3 +3121,4 @@ Commit at 2020-11-10T22:12:22 - WIP: experimenting with new layout
 Commit at 2020-11-13T02:51:32 - Clean up unused variables
 Commit at 2020-11-13T02:06:44 - Hotfix for null reference bug
 Commit at 2020-11-13T01:17:57 - Implement error handling middleware
+Commit at 2020-11-13T20:02:42 - Optimize query performance
