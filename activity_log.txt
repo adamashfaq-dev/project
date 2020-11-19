@@ -11380,3 +11380,4 @@ Commit at 2020-11-18T02:39:45 - Merge branch 'feature/update'
 Commit at 2020-11-19T07:13:28 - Merge branch 'feature/update'
 Commit at 2020-11-18T19:09:38 - Fix edge case in data parsing
 Commit at 2020-11-19T03:59:15 - Minor typo fixes
+Commit at 2020-11-18T20:32:33 - Implement error handling middleware
