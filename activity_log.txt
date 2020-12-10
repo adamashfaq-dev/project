@@ -11399,3 +11399,4 @@ Commit at 2020-12-04T03:29:26 - Revert previous change
 Commit at 2020-12-03T19:42:56 - Hotfix for null reference bug
 Commit at 2020-12-08T01:59:19 - Update README with setup instructions
 Commit at 2020-12-09T19:33:02 - Revert previous change
+Commit at 2020-12-09T23:13:14 - Minor typo fixes
