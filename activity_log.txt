@@ -3174,3 +3174,4 @@ Commit at 2020-12-11T20:11:46 - Fix edge case in data parsing
 Commit at 2020-12-11T19:20:03 - Revert previous change
 Commit at 2020-12-14T22:23:19 - Clean up unused variables
 Commit at 2020-12-14T20:31:39 - Refactor component architecture
+Commit at 2020-12-14T19:12:01 - Add unit tests for core module
