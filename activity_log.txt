@@ -11409,3 +11409,4 @@ Commit at 2020-12-15T03:26:21 - Hotfix for null reference bug
 Commit at 2020-12-15T09:11:50 - Improve UI spacing and layout
 Commit at 2020-12-17T02:45:51 - Hotfix for null reference bug
 Commit at 2020-12-16T23:10:20 - Hotfix for null reference bug
+Commit at 2020-12-16T23:02:15 - WIP: experimenting with new layout
