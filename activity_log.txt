@@ -11412,3 +11412,4 @@ Commit at 2020-12-16T23:10:20 - Hotfix for null reference bug
 Commit at 2020-12-16T23:02:15 - WIP: experimenting with new layout
 Commit at 2020-12-16T20:36:45 - Merge branch 'feature/update'
 Commit at 2020-12-17T23:46:51 - Hotfix for null reference bug
+Commit at 2020-12-17T20:43:55 - Update README with setup instructions
