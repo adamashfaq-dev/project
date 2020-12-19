@@ -11415,3 +11415,4 @@ Commit at 2020-12-17T23:46:51 - Hotfix for null reference bug
 Commit at 2020-12-17T20:43:55 - Update README with setup instructions
 Commit at 2020-12-17T22:39:56 - Merge branch 'feature/update'
 Commit at 2020-12-17T23:00:26 - Refactor component architecture
+Commit at 2020-12-18T20:51:44 - Minor typo fixes
