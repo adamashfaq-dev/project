@@ -11442,3 +11442,4 @@ Commit at 2021-01-11T19:58:55 - Add unit tests for core module
 Commit at 2021-01-11T20:01:13 - Initial commit for new module
 Commit at 2021-01-14T20:59:38 - Hotfix for null reference bug
 Commit at 2021-01-14T20:38:37 - Add unit tests for core module
+Commit at 2021-01-15T01:04:29 - Update CI/CD pipeline config
