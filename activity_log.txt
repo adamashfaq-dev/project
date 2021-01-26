@@ -11469,3 +11469,4 @@ Commit at 2021-01-22T23:02:15 - Initial commit for new module
 Commit at 2021-01-24T00:31:27 - WIP: experimenting with new layout
 Commit at 2021-01-24T09:28:41 - Fix broken link in documentation
 Commit at 2021-01-23T19:26:08 - Improve UI spacing and layout
+Commit at 2021-01-25T21:43:30 - Update README with setup instructions
