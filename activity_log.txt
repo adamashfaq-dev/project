@@ -11481,3 +11481,4 @@ Commit at 2021-02-03T00:20:32 - Improve UI spacing and layout
 Commit at 2021-02-03T23:11:35 - Update project dependencies
 Commit at 2021-02-04T02:42:35 - Minor typo fixes
 Commit at 2021-02-05T00:33:06 - Fix broken link in documentation
+Commit at 2021-02-04T21:24:23 - Fix broken link in documentation
