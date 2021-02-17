@@ -4517,3 +4517,4 @@ Commit at 2021-02-16T03:00:25 - Fix edge case in data parsing
 Commit at 2021-02-16T20:19:37 - Update README with setup instructions
 Commit at 2021-02-17T03:03:11 - Implement error handling middleware
 Commit at 2021-02-16T20:48:59 - Hotfix for null reference bug
+Commit at 2021-02-17T01:50:06 - Add unit tests for core module
