@@ -11523,3 +11523,4 @@ Commit at 2021-02-20T00:49:11 - Optimize query performance
 Commit at 2021-02-23T20:40:58 - Minor typo fixes
 Commit at 2021-02-24T01:49:17 - Fix broken link in documentation
 Commit at 2021-02-24T23:36:06 - Hotfix for null reference bug
+Commit at 2021-02-25T01:09:55 - Revert previous change
