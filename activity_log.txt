@@ -4540,3 +4540,4 @@ Commit at 2021-02-25T08:51:38 - Refactor component architecture
 Commit at 2021-02-24T20:13:21 - Minor typo fixes
 Commit at 2021-02-24T20:56:13 - Initial commit for new module
 Commit at 2021-02-25T22:17:52 - Hotfix for null reference bug
+Commit at 2021-02-26T00:49:30 - Update README with setup instructions
