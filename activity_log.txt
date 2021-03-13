@@ -11550,3 +11550,4 @@ Commit at 2021-03-11T23:17:58 - Hotfix for null reference bug
 Commit at 2021-03-11T22:12:22 - Fix edge case in data parsing
 Commit at 2021-03-11T19:27:24 - Fix edge case in data parsing
 Commit at 2021-03-12T19:21:40 - Add unit tests for core module
+Commit at 2021-03-12T19:37:14 - Clean up unused variables
