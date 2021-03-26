@@ -11580,3 +11580,4 @@ Commit at 2021-03-24T03:22:31 - Improve UI spacing and layout
 Commit at 2021-03-24T01:28:34 - Add unit tests for core module
 Commit at 2021-03-24T21:19:01 - Minor typo fixes
 Commit at 2021-03-25T07:19:46 - WIP: experimenting with new layout
+Commit at 2021-03-25T19:21:16 - Hotfix for null reference bug
