@@ -4595,3 +4595,4 @@ Commit at 2021-03-27T09:03:05 - Initial commit for new module
 Commit at 2021-03-26T20:25:58 - Update README with setup instructions
 Commit at 2021-03-30T03:45:37 - Improve UI spacing and layout
 Commit at 2021-03-30T22:26:41 - WIP: experimenting with new layout
+Commit at 2021-04-01T03:40:22 - Hotfix for null reference bug
