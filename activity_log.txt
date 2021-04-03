@@ -4599,3 +4599,4 @@ Commit at 2021-04-01T03:40:22 - Hotfix for null reference bug
 Commit at 2021-03-31T19:30:45 - Refactor component architecture
 Commit at 2021-04-03T02:46:48 - Update project dependencies
 Commit at 2021-04-03T00:36:15 - Update README with setup instructions
+Commit at 2021-04-02T22:36:26 - Revert previous change
