@@ -11605,3 +11605,4 @@ Commit at 2021-04-10T23:39:31 - Revert previous change
 Commit at 2021-04-12T01:29:59 - Fix broken link in documentation
 Commit at 2021-04-12T00:30:51 - Fix edge case in data parsing
 Commit at 2021-04-12T02:39:49 - Refactor component architecture
+Commit at 2021-04-12T21:50:03 - Update README with setup instructions
