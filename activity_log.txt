@@ -4625,3 +4625,4 @@ Commit at 2021-04-13T01:48:54 - Update README with setup instructions
 Commit at 2021-04-13T22:16:39 - Minor typo fixes
 Commit at 2021-04-13T22:54:20 - Hotfix for null reference bug
 Commit at 2021-04-13T21:17:43 - Patch security vulnerability
+Commit at 2021-04-13T21:57:55 - Fix broken link in documentation
