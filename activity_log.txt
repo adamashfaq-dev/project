@@ -4641,3 +4641,4 @@ Commit at 2021-04-16T20:48:21 - Merge branch 'feature/update'
 Commit at 2021-04-17T00:37:50 - Initial commit for new module
 Commit at 2021-04-17T02:42:13 - WIP: experimenting with new layout
 Commit at 2021-04-16T22:17:26 - Hotfix for null reference bug
+Commit at 2021-04-16T21:55:21 - Add unit tests for core module
