@@ -4685,3 +4685,4 @@ Commit at 2021-05-13T20:13:10 - Minor typo fixes
 Commit at 2021-05-13T22:40:04 - Hotfix for null reference bug
 Commit at 2021-05-15T09:04:19 - WIP: experimenting with new layout
 Commit at 2021-05-15T01:41:39 - Add unit tests for core module
+Commit at 2021-05-14T22:39:46 - Implement error handling middleware
