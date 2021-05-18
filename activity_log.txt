@@ -4692,3 +4692,4 @@ Commit at 2021-05-15T19:05:32 - Refactor component architecture
 Commit at 2021-05-16T00:09:55 - Update project dependencies
 Commit at 2021-05-16T03:44:10 - Hotfix for null reference bug
 Commit at 2021-05-15T21:56:53 - Improve UI spacing and layout
+Commit at 2021-05-18T03:29:32 - Clean up unused variables
