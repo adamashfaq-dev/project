@@ -4815,3 +4815,4 @@ Commit at 2021-07-20T19:39:34 - Revert previous change
 Commit at 2021-07-20T19:54:51 - Minor typo fixes
 Commit at 2021-07-21T03:01:08 - Clean up unused variables
 Commit at 2021-07-21T07:08:21 - Add unit tests for core module
+Commit at 2021-07-21T20:53:05 - Implement error handling middleware
