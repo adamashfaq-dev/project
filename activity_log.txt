@@ -11786,3 +11786,4 @@ Commit at 2021-07-26T20:01:31 - Revert previous change
 Commit at 2021-07-26T20:01:30 - WIP: experimenting with new layout
 Commit at 2021-07-26T19:25:06 - Update README with setup instructions
 Commit at 2021-07-28T02:56:09 - Minor typo fixes
+Commit at 2021-07-29T02:03:40 - Update README with setup instructions
