@@ -4831,3 +4831,4 @@ Commit at 2021-08-04T03:08:16 - Revert previous change
 Commit at 2021-08-04T23:11:01 - Hotfix for null reference bug
 Commit at 2021-08-05T20:53:59 - Fix broken link in documentation
 Commit at 2021-08-05T22:18:23 - Update README with setup instructions
+Commit at 2021-08-05T22:32:08 - Implement error handling middleware
