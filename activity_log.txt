@@ -11838,3 +11838,4 @@ Commit at 2021-08-24T01:13:49 - Revert previous change
 Commit at 2021-08-24T01:39:41 - Improve UI spacing and layout
 Commit at 2021-08-25T01:01:20 - Add unit tests for core module
 Commit at 2021-08-24T20:20:17 - Update README with setup instructions
+Commit at 2021-08-27T02:35:17 - Fix broken link in documentation
