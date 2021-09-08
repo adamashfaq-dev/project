@@ -11867,3 +11867,4 @@ Commit at 2021-09-06T21:54:08 - Add unit tests for core module
 Commit at 2021-09-07T03:39:10 - Refactor component architecture
 Commit at 2021-09-07T07:59:18 - Merge branch 'feature/update'
 Commit at 2021-09-07T21:30:42 - Update CI/CD pipeline config
+Commit at 2021-09-08T00:10:20 - Update README with setup instructions
