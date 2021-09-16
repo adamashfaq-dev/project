@@ -11885,3 +11885,4 @@ Commit at 2021-09-14T19:16:45 - Add unit tests for core module
 Commit at 2021-09-15T00:18:07 - WIP: experimenting with new layout
 Commit at 2021-09-15T21:24:32 - Minor typo fixes
 Commit at 2021-09-15T21:41:52 - Revert previous change
+Commit at 2021-09-16T03:07:19 - Update README with setup instructions
