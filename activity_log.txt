@@ -11951,3 +11951,4 @@ Commit at 2021-10-20T03:11:54 - Hotfix for null reference bug
 Commit at 2021-10-20T21:13:11 - Minor typo fixes
 Commit at 2021-10-20T20:59:15 - WIP: experimenting with new layout
 Commit at 2021-10-21T01:52:35 - Improve UI spacing and layout
+Commit at 2021-10-23T00:58:27 - Implement error handling middleware
