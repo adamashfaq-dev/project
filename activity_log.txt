@@ -5021,3 +5021,4 @@ Commit at 2021-11-30T19:16:36 - WIP: experimenting with new layout
 Commit at 2021-12-01T23:05:19 - Hotfix for null reference bug
 Commit at 2021-12-03T09:43:33 - Improve UI spacing and layout
 Commit at 2021-12-03T20:06:25 - Merge branch 'feature/update'
+Commit at 2021-12-04T02:47:30 - Clean up unused variables
