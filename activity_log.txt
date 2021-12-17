@@ -12053,3 +12053,4 @@ Commit at 2021-12-15T23:35:34 - Update project dependencies
 Commit at 2021-12-15T22:36:47 - Merge branch 'feature/update'
 Commit at 2021-12-15T22:27:06 - Implement error handling middleware
 Commit at 2021-12-16T21:09:54 - Clean up unused variables
+Commit at 2021-12-17T02:29:35 - Add unit tests for core module
