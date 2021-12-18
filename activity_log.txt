@@ -12059,3 +12059,4 @@ Commit at 2021-12-16T22:30:41 - Clean up unused variables
 Commit at 2021-12-17T03:35:43 - Minor typo fixes
 Commit at 2021-12-17T21:47:41 - Initial commit for new module
 Commit at 2021-12-18T03:51:56 - WIP: experimenting with new layout
+Commit at 2021-12-17T19:01:16 - Update README with setup instructions
