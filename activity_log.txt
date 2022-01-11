@@ -5067,3 +5067,4 @@ Commit at 2022-01-05T03:20:56 - Minor typo fixes
 Commit at 2022-01-05T00:34:51 - Improve UI spacing and layout
 Commit at 2022-01-06T21:52:18 - WIP: experimenting with new layout
 Commit at 2022-01-06T20:40:31 - Clean up unused variables
+Commit at 2022-01-11T03:20:02 - Implement error handling middleware
