@@ -5069,3 +5069,4 @@ Commit at 2022-01-06T21:52:18 - WIP: experimenting with new layout
 Commit at 2022-01-06T20:40:31 - Clean up unused variables
 Commit at 2022-01-11T03:20:02 - Implement error handling middleware
 Commit at 2022-01-11T02:46:08 - Update README with setup instructions
+Commit at 2022-01-12T07:05:07 - Add unit tests for core module
