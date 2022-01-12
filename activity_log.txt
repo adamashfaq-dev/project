@@ -12105,3 +12105,4 @@ Commit at 2022-01-10T23:33:55 - Fix broken link in documentation
 Commit at 2022-01-11T00:23:29 - Update project dependencies
 Commit at 2022-01-11T02:52:42 - Clean up unused variables
 Commit at 2022-01-11T22:03:04 - Revert previous change
+Commit at 2022-01-12T00:56:47 - Add unit tests for core module
