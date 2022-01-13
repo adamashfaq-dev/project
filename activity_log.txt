@@ -12108,3 +12108,4 @@ Commit at 2022-01-11T22:03:04 - Revert previous change
 Commit at 2022-01-12T00:56:47 - Add unit tests for core module
 Commit at 2022-01-13T01:19:09 - Initial commit for new module
 Commit at 2022-01-12T20:58:30 - Fix edge case in data parsing
+Commit at 2022-01-12T20:21:30 - Update README with setup instructions
