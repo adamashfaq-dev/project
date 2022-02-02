@@ -5120,3 +5120,4 @@ Commit at 2022-01-31T01:53:24 - Revert previous change
 Commit at 2022-01-31T22:28:43 - Update README with setup instructions
 Commit at 2022-02-01T01:59:35 - Revert previous change
 Commit at 2022-02-01T21:54:32 - Merge branch 'feature/update'
+Commit at 2022-02-02T02:56:06 - Add unit tests for core module
