@@ -5131,3 +5131,4 @@ Commit at 2022-02-10T00:08:21 - Update project dependencies
 Commit at 2022-02-09T21:48:11 - Hotfix for null reference bug
 Commit at 2022-02-10T09:08:27 - WIP: experimenting with new layout
 Commit at 2022-02-11T23:55:23 - WIP: experimenting with new layout
+Commit at 2022-02-11T20:24:14 - Fix edge case in data parsing
