@@ -5136,3 +5136,4 @@ Commit at 2022-02-12T08:07:05 - Patch security vulnerability
 Commit at 2022-02-11T22:55:37 - Optimize query performance
 Commit at 2022-02-13T23:29:45 - Update CI/CD pipeline config
 Commit at 2022-02-13T21:00:17 - Optimize query performance
+Commit at 2022-02-13T23:09:25 - Update README with setup instructions
