@@ -12197,3 +12197,4 @@ Commit at 2022-03-08T07:06:25 - Add unit tests for core module
 Commit at 2022-03-07T19:36:53 - WIP: experimenting with new layout
 Commit at 2022-03-08T03:44:32 - Update CI/CD pipeline config
 Commit at 2022-03-07T19:15:36 - Merge branch 'feature/update'
+Commit at 2022-03-07T22:39:27 - Update README with setup instructions
