@@ -5209,3 +5209,4 @@ Commit at 2022-03-17T00:44:00 - Fix edge case in data parsing
 Commit at 2022-03-16T21:10:41 - Clean up unused variables
 Commit at 2022-03-16T21:48:48 - Clean up unused variables
 Commit at 2022-03-16T19:02:32 - Improve UI spacing and layout
+Commit at 2022-03-17T22:54:59 - Update README with setup instructions
