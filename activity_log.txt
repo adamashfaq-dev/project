@@ -12307,3 +12307,4 @@ Commit at 2022-04-21T00:07:08 - Fix broken link in documentation
 Commit at 2022-04-21T22:36:57 - Minor typo fixes
 Commit at 2022-04-22T00:38:43 - Update project dependencies
 Commit at 2022-04-21T20:56:39 - Fix broken link in documentation
+Commit at 2022-04-22T00:42:51 - Update README with setup instructions
