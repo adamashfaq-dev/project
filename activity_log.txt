@@ -5300,3 +5300,4 @@ Commit at 2022-04-22T20:59:57 - Fix edge case in data parsing
 Commit at 2022-04-25T20:48:20 - Fix edge case in data parsing
 Commit at 2022-04-26T19:51:15 - Update README with setup instructions
 Commit at 2022-04-27T08:55:59 - Refactor component architecture
+Commit at 2022-04-27T06:50:46 - Hotfix for null reference bug
