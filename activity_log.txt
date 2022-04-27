@@ -5298,3 +5298,4 @@ Commit at 2022-04-21T20:06:41 - Initial commit for new module
 Commit at 2022-04-22T21:56:33 - Refactor component architecture
 Commit at 2022-04-22T20:59:57 - Fix edge case in data parsing
 Commit at 2022-04-25T20:48:20 - Fix edge case in data parsing
+Commit at 2022-04-26T19:51:15 - Update README with setup instructions
