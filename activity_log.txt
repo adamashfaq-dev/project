@@ -5330,3 +5330,4 @@ Commit at 2022-05-12T19:31:10 - Clean up unused variables
 Commit at 2022-05-13T07:14:57 - Minor typo fixes
 Commit at 2022-05-13T06:35:56 - Clean up unused variables
 Commit at 2022-05-12T20:20:58 - Merge branch 'feature/update'
+Commit at 2022-05-17T01:23:17 - Implement error handling middleware
