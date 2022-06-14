@@ -12367,3 +12367,4 @@ Commit at 2022-06-11T00:44:11 - Hotfix for null reference bug
 Commit at 2022-06-13T19:00:19 - Fix edge case in data parsing
 Commit at 2022-06-14T03:39:27 - Patch security vulnerability
 Commit at 2022-06-13T21:08:38 - Fix edge case in data parsing
+Commit at 2022-06-13T21:49:06 - Update README with setup instructions
