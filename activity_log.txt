@@ -5425,3 +5425,4 @@ Commit at 2022-07-10T01:44:50 - Merge branch 'feature/update'
 Commit at 2022-07-12T02:55:23 - Revert previous change
 Commit at 2022-07-12T01:38:33 - Merge branch 'feature/update'
 Commit at 2022-07-11T21:09:50 - Merge branch 'feature/update'
+Commit at 2022-07-12T23:30:42 - Update README with setup instructions
