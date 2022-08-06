@@ -12463,3 +12463,4 @@ Commit at 2022-08-02T21:26:48 - Update project dependencies
 Commit at 2022-08-04T09:53:41 - Clean up unused variables
 Commit at 2022-08-05T09:11:41 - Improve UI spacing and layout
 Commit at 2022-08-05T22:28:08 - Update README with setup instructions
+Commit at 2022-08-06T09:01:56 - Hotfix for null reference bug
