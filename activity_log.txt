@@ -5478,3 +5478,4 @@ Commit at 2022-08-09T22:02:26 - Refactor component architecture
 Commit at 2022-08-11T00:52:20 - Clean up unused variables
 Commit at 2022-08-10T20:47:55 - Update README with setup instructions
 Commit at 2022-08-11T21:51:09 - Update README with setup instructions
+Commit at 2022-08-11T21:37:53 - Hotfix for null reference bug
