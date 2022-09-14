@@ -12540,3 +12540,4 @@ Commit at 2022-09-12T20:15:31 - Fix edge case in data parsing
 Commit at 2022-09-12T23:09:52 - WIP: experimenting with new layout
 Commit at 2022-09-13T23:20:00 - Fix broken link in documentation
 Commit at 2022-09-13T21:47:54 - WIP: experimenting with new layout
+Commit at 2022-09-13T19:35:23 - Hotfix for null reference bug
