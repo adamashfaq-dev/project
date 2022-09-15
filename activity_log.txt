@@ -5533,3 +5533,4 @@ Commit at 2022-09-14T03:36:53 - Update project dependencies
 Commit at 2022-09-14T00:57:16 - Optimize query performance
 Commit at 2022-09-14T00:53:04 - Update project dependencies
 Commit at 2022-09-14T06:18:33 - Merge branch 'feature/update'
+Commit at 2022-09-14T19:20:58 - Update README with setup instructions
