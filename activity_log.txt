@@ -12543,3 +12543,4 @@ Commit at 2022-09-13T21:47:54 - WIP: experimenting with new layout
 Commit at 2022-09-13T19:35:23 - Hotfix for null reference bug
 Commit at 2022-09-13T19:20:38 - Implement error handling middleware
 Commit at 2022-09-14T02:21:16 - Fix broken link in documentation
+Commit at 2022-09-14T22:09:08 - Add unit tests for core module
