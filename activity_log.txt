@@ -12564,3 +12564,4 @@ Commit at 2022-09-22T03:56:21 - Update project dependencies
 Commit at 2022-09-22T03:39:47 - Hotfix for null reference bug
 Commit at 2022-09-22T00:46:43 - Clean up unused variables
 Commit at 2022-09-23T01:32:42 - WIP: experimenting with new layout
+Commit at 2022-09-23T00:13:20 - Update README with setup instructions
