@@ -5592,3 +5592,4 @@ Commit at 2022-10-15T07:18:18 - Merge branch 'feature/update'
 Commit at 2022-10-19T07:56:36 - Revert previous change
 Commit at 2022-10-19T06:58:02 - Optimize query performance
 Commit at 2022-10-19T09:36:23 - Optimize query performance
+Commit at 2022-10-19T00:04:33 - Update README with setup instructions
