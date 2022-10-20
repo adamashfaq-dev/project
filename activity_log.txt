@@ -12600,3 +12600,4 @@ Commit at 2022-10-18T21:09:24 - Improve UI spacing and layout
 Commit at 2022-10-18T20:51:27 - Update project dependencies
 Commit at 2022-10-19T03:57:22 - Initial commit for new module
 Commit at 2022-10-18T21:16:45 - Merge branch 'feature/update'
+Commit at 2022-10-20T02:15:29 - Fix broken link in documentation
