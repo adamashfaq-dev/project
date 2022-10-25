@@ -12611,3 +12611,4 @@ Commit at 2022-10-21T19:41:25 - Improve UI spacing and layout
 Commit at 2022-10-21T19:52:55 - Refactor component architecture
 Commit at 2022-10-22T01:28:59 - Refactor component architecture
 Commit at 2022-10-22T00:27:38 - Update README with setup instructions
+Commit at 2022-10-24T23:14:18 - Fix broken link in documentation
