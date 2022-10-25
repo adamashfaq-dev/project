@@ -12613,3 +12613,4 @@ Commit at 2022-10-22T01:28:59 - Refactor component architecture
 Commit at 2022-10-22T00:27:38 - Update README with setup instructions
 Commit at 2022-10-24T23:14:18 - Fix broken link in documentation
 Commit at 2022-10-24T19:16:01 - Hotfix for null reference bug
+Commit at 2022-10-25T00:16:50 - Implement error handling middleware
