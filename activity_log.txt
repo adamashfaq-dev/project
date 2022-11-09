@@ -5619,3 +5619,4 @@ Commit at 2022-11-08T03:09:18 - Update README with setup instructions
 Commit at 2022-11-08T02:21:07 - Optimize query performance
 Commit at 2022-11-08T02:30:54 - Update project dependencies
 Commit at 2022-11-09T00:50:33 - Minor typo fixes
+Commit at 2022-11-08T20:24:11 - Fix broken link in documentation
