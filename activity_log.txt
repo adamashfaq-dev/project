@@ -5648,3 +5648,4 @@ Commit at 2022-11-15T19:53:29 - Update README with setup instructions
 Commit at 2022-11-16T01:02:40 - Fix broken link in documentation
 Commit at 2022-11-17T00:11:29 - Optimize query performance
 Commit at 2022-11-16T20:26:23 - Fix broken link in documentation
+Commit at 2022-11-17T01:11:18 - Revert previous change
