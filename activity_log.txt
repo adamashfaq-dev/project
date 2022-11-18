@@ -12654,3 +12654,4 @@ Commit at 2022-11-16T06:30:14 - Minor typo fixes
 Commit at 2022-11-17T03:15:21 - Add unit tests for core module
 Commit at 2022-11-17T00:04:40 - Hotfix for null reference bug
 Commit at 2022-11-16T20:55:04 - Update project dependencies
+Commit at 2022-11-18T00:51:36 - Update README with setup instructions
