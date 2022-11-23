@@ -5663,3 +5663,4 @@ Commit at 2022-11-22T09:18:12 - WIP: experimenting with new layout
 Commit at 2022-11-21T20:42:02 - Update CI/CD pipeline config
 Commit at 2022-11-22T21:47:08 - Improve UI spacing and layout
 Commit at 2022-11-23T03:18:25 - Hotfix for null reference bug
+Commit at 2022-11-22T21:19:18 - Add unit tests for core module
