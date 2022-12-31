@@ -12735,3 +12735,4 @@ Commit at 2022-12-27T02:24:52 - Update project dependencies
 Commit at 2022-12-27T20:13:27 - Refactor component architecture
 Commit at 2022-12-29T22:01:36 - Clean up unused variables
 Commit at 2022-12-29T22:43:35 - WIP: experimenting with new layout
+Commit at 2022-12-31T01:00:05 - Fix broken link in documentation
