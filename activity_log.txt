@@ -12741,3 +12741,4 @@ Commit at 2023-01-03T22:53:44 - Initial commit for new module
 Commit at 2023-01-03T23:47:19 - Add unit tests for core module
 Commit at 2023-01-05T01:18:11 - WIP: experimenting with new layout
 Commit at 2023-01-06T08:31:52 - Fix broken link in documentation
+Commit at 2023-01-06T00:01:09 - Update README with setup instructions
