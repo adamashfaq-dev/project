@@ -12756,3 +12756,4 @@ Commit at 2023-01-11T23:29:29 - Optimize query performance
 Commit at 2023-01-11T19:31:50 - Revert previous change
 Commit at 2023-01-13T03:00:54 - Fix broken link in documentation
 Commit at 2023-01-13T08:31:01 - Merge branch 'feature/update'
+Commit at 2023-01-12T23:13:04 - Update README with setup instructions
