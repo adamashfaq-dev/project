@@ -5743,3 +5743,4 @@ Commit at 2023-01-14T06:27:29 - Refactor component architecture
 Commit at 2023-01-16T19:12:21 - Revert previous change
 Commit at 2023-01-17T00:00:09 - Implement error handling middleware
 Commit at 2023-01-16T21:46:32 - Implement error handling middleware
+Commit at 2023-01-17T03:11:12 - Add unit tests for core module
