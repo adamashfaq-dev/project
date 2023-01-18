@@ -12765,3 +12765,4 @@ Commit at 2023-01-17T06:51:50 - Hotfix for null reference bug
 Commit at 2023-01-16T23:46:54 - Update project dependencies
 Commit at 2023-01-16T20:36:42 - Implement error handling middleware
 Commit at 2023-01-18T00:57:57 - Hotfix for null reference bug
+Commit at 2023-01-17T21:06:48 - Improve UI spacing and layout
