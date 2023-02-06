@@ -12800,3 +12800,4 @@ Commit at 2023-02-04T00:40:05 - Hotfix for null reference bug
 Commit at 2023-02-03T23:45:05 - Fix broken link in documentation
 Commit at 2023-02-06T01:49:08 - Fix edge case in data parsing
 Commit at 2023-02-06T00:58:37 - Update project dependencies
+Commit at 2023-02-05T19:06:12 - Improve UI spacing and layout
