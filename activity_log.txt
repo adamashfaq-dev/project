@@ -12825,3 +12825,4 @@ Commit at 2023-02-14T23:20:27 - Initial commit for new module
 Commit at 2023-02-14T22:14:54 - Add unit tests for core module
 Commit at 2023-02-15T19:46:19 - Refactor component architecture
 Commit at 2023-02-16T01:47:28 - Hotfix for null reference bug
+Commit at 2023-02-16T03:05:25 - Update README with setup instructions
