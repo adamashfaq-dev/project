@@ -5807,3 +5807,4 @@ Commit at 2023-02-14T01:48:52 - Clean up unused variables
 Commit at 2023-02-13T20:36:21 - Patch security vulnerability
 Commit at 2023-02-16T02:09:00 - WIP: experimenting with new layout
 Commit at 2023-02-15T19:36:46 - Fix broken link in documentation
+Commit at 2023-02-16T01:51:41 - Update README with setup instructions
