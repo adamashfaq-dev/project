@@ -12835,3 +12835,4 @@ Commit at 2023-02-16T20:41:31 - Hotfix for null reference bug
 Commit at 2023-02-18T03:53:37 - Hotfix for null reference bug
 Commit at 2023-02-17T20:02:21 - Refactor component architecture
 Commit at 2023-02-17T21:35:50 - Hotfix for null reference bug
+Commit at 2023-02-17T22:00:54 - Revert previous change
