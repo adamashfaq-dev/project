@@ -12836,3 +12836,4 @@ Commit at 2023-02-18T03:53:37 - Hotfix for null reference bug
 Commit at 2023-02-17T20:02:21 - Refactor component architecture
 Commit at 2023-02-17T21:35:50 - Hotfix for null reference bug
 Commit at 2023-02-17T22:00:54 - Revert previous change
+Commit at 2023-02-17T21:42:56 - Add unit tests for core module
