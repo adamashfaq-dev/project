@@ -12901,3 +12901,4 @@ Commit at 2023-03-20T23:07:14 - Hotfix for null reference bug
 Commit at 2023-03-23T00:58:50 - Update project dependencies
 Commit at 2023-03-22T21:00:21 - Minor typo fixes
 Commit at 2023-03-24T02:15:01 - Improve UI spacing and layout
+Commit at 2023-03-23T22:44:15 - Fix edge case in data parsing
