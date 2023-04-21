@@ -12956,3 +12956,4 @@ Commit at 2023-04-20T00:48:07 - Fix edge case in data parsing
 Commit at 2023-04-20T03:30:05 - Revert previous change
 Commit at 2023-04-20T00:18:37 - Merge branch 'feature/update'
 Commit at 2023-04-20T23:01:31 - Fix edge case in data parsing
+Commit at 2023-04-21T06:11:44 - Implement error handling middleware
