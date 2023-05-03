@@ -5940,3 +5940,4 @@ Commit at 2023-04-26T22:58:01 - Add unit tests for core module
 Commit at 2023-04-26T20:50:11 - Clean up unused variables
 Commit at 2023-05-02T00:14:36 - Improve UI spacing and layout
 Commit at 2023-05-02T03:21:24 - Hotfix for null reference bug
+Commit at 2023-05-02T19:55:00 - Fix broken link in documentation
