@@ -5992,3 +5992,4 @@ Commit at 2023-05-24T21:07:10 - Improve UI spacing and layout
 Commit at 2023-05-25T01:23:08 - Improve UI spacing and layout
 Commit at 2023-05-25T19:12:32 - Minor typo fixes
 Commit at 2023-05-26T02:54:41 - Refactor component architecture
+Commit at 2023-05-26T01:38:15 - Update README with setup instructions
