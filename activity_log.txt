@@ -5999,3 +5999,4 @@ Commit at 2023-05-31T00:10:12 - Update CI/CD pipeline config
 Commit at 2023-06-03T00:34:47 - Fix edge case in data parsing
 Commit at 2023-06-05T20:55:19 - Hotfix for null reference bug
 Commit at 2023-06-06T07:51:45 - Update CI/CD pipeline config
+Commit at 2023-06-06T23:40:19 - Add unit tests for core module
