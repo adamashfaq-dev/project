@@ -6001,3 +6001,4 @@ Commit at 2023-06-05T20:55:19 - Hotfix for null reference bug
 Commit at 2023-06-06T07:51:45 - Update CI/CD pipeline config
 Commit at 2023-06-06T23:40:19 - Add unit tests for core module
 Commit at 2023-06-06T20:48:42 - WIP: experimenting with new layout
+Commit at 2023-06-08T02:37:13 - Improve UI spacing and layout
