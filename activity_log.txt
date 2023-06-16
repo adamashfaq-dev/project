@@ -13047,3 +13047,4 @@ Commit at 2023-06-12T20:03:55 - Add unit tests for core module
 Commit at 2023-06-14T00:57:55 - Update CI/CD pipeline config
 Commit at 2023-06-13T19:46:38 - Hotfix for null reference bug
 Commit at 2023-06-13T23:41:46 - Update README with setup instructions
+Commit at 2023-06-15T22:18:05 - Update README with setup instructions
