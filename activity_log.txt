@@ -6029,3 +6029,4 @@ Commit at 2023-06-20T01:30:22 - Merge branch 'feature/update'
 Commit at 2023-06-19T22:36:08 - Clean up unused variables
 Commit at 2023-06-19T21:17:46 - Add unit tests for core module
 Commit at 2023-06-20T22:51:05 - Clean up unused variables
+Commit at 2023-06-20T19:55:55 - Update README with setup instructions
