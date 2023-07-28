@@ -6089,3 +6089,4 @@ Commit at 2023-07-24T21:37:15 - Improve UI spacing and layout
 Commit at 2023-07-26T03:11:46 - Update README with setup instructions
 Commit at 2023-07-27T07:26:30 - Revert previous change
 Commit at 2023-07-28T00:54:51 - Merge branch 'feature/update'
+Commit at 2023-07-27T23:58:58 - Fix broken link in documentation
