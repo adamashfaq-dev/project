@@ -13170,3 +13170,4 @@ Commit at 2023-08-26T01:58:49 - Clean up unused variables
 Commit at 2023-08-25T20:24:52 - Merge branch 'feature/update'
 Commit at 2023-08-25T23:25:29 - Merge branch 'feature/update'
 Commit at 2023-08-29T01:51:37 - Update project dependencies
+Commit at 2023-08-29T19:24:33 - Implement error handling middleware
