@@ -6159,3 +6159,4 @@ Commit at 2023-09-05T01:41:10 - Revert previous change
 Commit at 2023-09-04T23:32:15 - Add unit tests for core module
 Commit at 2023-09-04T22:00:17 - Hotfix for null reference bug
 Commit at 2023-09-06T00:52:54 - Implement error handling middleware
+Commit at 2023-09-05T19:04:37 - Update README with setup instructions
