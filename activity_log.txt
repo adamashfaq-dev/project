@@ -13309,3 +13309,4 @@ Commit at 2023-11-18T19:39:39 - WIP: experimenting with new layout
 Commit at 2023-11-18T21:38:20 - Minor typo fixes
 Commit at 2023-11-21T09:05:25 - Update project dependencies
 Commit at 2023-11-21T08:34:41 - Hotfix for null reference bug
+Commit at 2023-11-21T19:17:57 - Clean up unused variables
