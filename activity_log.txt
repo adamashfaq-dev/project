@@ -6303,3 +6303,4 @@ Commit at 2023-11-22T03:57:20 - Optimize query performance
 Commit at 2023-11-23T01:26:47 - Hotfix for null reference bug
 Commit at 2023-11-23T01:12:16 - Patch security vulnerability
 Commit at 2023-11-22T20:43:17 - Minor typo fixes
+Commit at 2023-11-22T19:53:18 - Update README with setup instructions
