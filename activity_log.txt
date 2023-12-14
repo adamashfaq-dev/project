@@ -6338,3 +6338,4 @@ Commit at 2023-12-13T01:02:02 - Implement error handling middleware
 Commit at 2023-12-12T21:00:01 - Add unit tests for core module
 Commit at 2023-12-12T20:45:44 - Hotfix for null reference bug
 Commit at 2023-12-12T22:36:29 - Minor typo fixes
+Commit at 2023-12-14T00:34:00 - Fix broken link in documentation
