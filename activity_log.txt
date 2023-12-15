@@ -13344,3 +13344,4 @@ Commit at 2023-12-13T19:41:53 - Improve UI spacing and layout
 Commit at 2023-12-14T01:42:42 - WIP: experimenting with new layout
 Commit at 2023-12-13T23:12:37 - Add unit tests for core module
 Commit at 2023-12-15T00:15:07 - Add unit tests for core module
+Commit at 2023-12-15T00:06:14 - Clean up unused variables
