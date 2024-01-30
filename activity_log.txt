@@ -6414,3 +6414,4 @@ Commit at 2024-01-25T01:34:20 - Revert previous change
 Commit at 2024-01-25T21:01:12 - Update project dependencies
 Commit at 2024-01-26T03:50:21 - WIP: experimenting with new layout
 Commit at 2024-01-26T22:46:04 - Initial commit for new module
+Commit at 2024-01-30T01:08:21 - Update README with setup instructions
