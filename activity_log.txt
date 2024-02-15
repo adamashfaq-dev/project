@@ -13439,3 +13439,4 @@ Commit at 2024-02-14T07:55:42 - Merge branch 'feature/update'
 Commit at 2024-02-13T20:44:33 - Fix broken link in documentation
 Commit at 2024-02-14T03:25:17 - WIP: experimenting with new layout
 Commit at 2024-02-14T19:36:47 - Update project dependencies
+Commit at 2024-02-14T19:04:45 - Update README with setup instructions
