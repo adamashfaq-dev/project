@@ -6436,3 +6436,4 @@ Commit at 2024-02-13T19:53:27 - WIP: experimenting with new layout
 Commit at 2024-02-13T21:57:11 - Hotfix for null reference bug
 Commit at 2024-02-13T19:50:55 - Update project dependencies
 Commit at 2024-02-14T22:48:27 - Update README with setup instructions
+Commit at 2024-02-15T02:13:44 - Fix edge case in data parsing
