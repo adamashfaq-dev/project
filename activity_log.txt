@@ -6461,3 +6461,4 @@ Commit at 2024-02-21T21:27:48 - Refactor component architecture
 Commit at 2024-02-21T20:54:20 - Hotfix for null reference bug
 Commit at 2024-02-21T19:02:07 - Clean up unused variables
 Commit at 2024-02-23T00:14:34 - Clean up unused variables
+Commit at 2024-02-22T19:04:04 - WIP: experimenting with new layout
