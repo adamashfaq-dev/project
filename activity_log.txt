@@ -6466,3 +6466,4 @@ Commit at 2024-02-22T20:23:57 - Update README with setup instructions
 Commit at 2024-02-22T23:24:40 - Refactor component architecture
 Commit at 2024-02-23T19:38:24 - Revert previous change
 Commit at 2024-02-24T09:41:51 - Merge branch 'feature/update'
+Commit at 2024-02-27T07:45:28 - Fix broken link in documentation
