@@ -13461,3 +13461,4 @@ Commit at 2024-02-23T06:18:52 - Hotfix for null reference bug
 Commit at 2024-02-22T21:11:57 - Minor typo fixes
 Commit at 2024-02-22T21:18:59 - Fix edge case in data parsing
 Commit at 2024-02-23T19:46:08 - Improve UI spacing and layout
+Commit at 2024-02-26T21:57:21 - Fix broken link in documentation
