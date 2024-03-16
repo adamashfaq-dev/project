@@ -13479,3 +13479,4 @@ Commit at 2024-03-14T21:08:06 - Clean up unused variables
 Commit at 2024-03-14T23:17:04 - Merge branch 'feature/update'
 Commit at 2024-03-14T23:46:28 - Update project dependencies
 Commit at 2024-03-14T23:19:06 - Clean up unused variables
+Commit at 2024-03-16T06:05:25 - Implement error handling middleware
