@@ -13591,3 +13591,4 @@ Commit at 2024-05-17T22:05:07 - WIP: experimenting with new layout
 Commit at 2024-05-18T02:58:46 - Refactor component architecture
 Commit at 2024-05-21T00:21:33 - Update CI/CD pipeline config
 Commit at 2024-05-20T22:16:45 - Hotfix for null reference bug
+Commit at 2024-05-21T00:33:30 - Fix broken link in documentation
