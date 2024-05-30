@@ -13605,3 +13605,4 @@ Commit at 2024-05-24T19:34:54 - Add unit tests for core module
 Commit at 2024-05-28T03:36:10 - Update CI/CD pipeline config
 Commit at 2024-05-28T20:37:16 - Fix edge case in data parsing
 Commit at 2024-05-29T01:16:09 - Fix edge case in data parsing
+Commit at 2024-05-30T01:14:34 - Update README with setup instructions
