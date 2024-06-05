@@ -13613,3 +13613,4 @@ Commit at 2024-06-01T02:33:05 - Hotfix for null reference bug
 Commit at 2024-06-01T02:13:34 - Patch security vulnerability
 Commit at 2024-06-03T20:10:29 - Optimize query performance
 Commit at 2024-06-04T07:38:13 - Revert previous change
+Commit at 2024-06-04T22:00:40 - Update README with setup instructions
