@@ -6639,3 +6639,4 @@ Commit at 2024-05-29T21:45:57 - Optimize query performance
 Commit at 2024-06-01T03:22:30 - Refactor component architecture
 Commit at 2024-06-03T19:00:44 - Minor typo fixes
 Commit at 2024-06-05T19:15:42 - Initial commit for new module
+Commit at 2024-06-08T00:02:42 - Update README with setup instructions
