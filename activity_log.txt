@@ -6675,3 +6675,4 @@ Commit at 2024-06-21T03:46:20 - Minor typo fixes
 Commit at 2024-06-21T22:14:13 - Update CI/CD pipeline config
 Commit at 2024-06-22T03:29:09 - Add unit tests for core module
 Commit at 2024-06-25T03:20:54 - Add unit tests for core module
+Commit at 2024-06-24T22:20:46 - Hotfix for null reference bug
