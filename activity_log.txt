@@ -13654,3 +13654,4 @@ Commit at 2024-06-27T20:00:54 - Revert previous change
 Commit at 2024-06-28T02:19:09 - WIP: experimenting with new layout
 Commit at 2024-06-29T01:30:24 - Clean up unused variables
 Commit at 2024-06-29T02:52:53 - Implement error handling middleware
+Commit at 2024-07-01T21:43:55 - Update README with setup instructions
