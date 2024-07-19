@@ -6719,3 +6719,4 @@ Commit at 2024-07-17T20:07:31 - WIP: experimenting with new layout
 Commit at 2024-07-17T20:31:35 - Minor typo fixes
 Commit at 2024-07-18T00:45:08 - Patch security vulnerability
 Commit at 2024-07-19T06:24:12 - Fix broken link in documentation
+Commit at 2024-07-18T22:51:23 - Update README with setup instructions
