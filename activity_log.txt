@@ -13723,3 +13723,4 @@ Commit at 2024-08-06T01:20:34 - Refactor component architecture
 Commit at 2024-08-06T08:15:09 - Merge branch 'feature/update'
 Commit at 2024-08-07T19:02:27 - WIP: experimenting with new layout
 Commit at 2024-08-08T02:41:34 - Update README with setup instructions
+Commit at 2024-08-08T19:59:01 - Update README with setup instructions
