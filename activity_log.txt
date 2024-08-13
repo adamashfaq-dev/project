@@ -6747,3 +6747,4 @@ Commit at 2024-08-09T07:08:56 - Improve UI spacing and layout
 Commit at 2024-08-10T06:08:47 - Improve UI spacing and layout
 Commit at 2024-08-10T01:35:58 - Merge branch 'feature/update'
 Commit at 2024-08-09T21:58:50 - Fix broken link in documentation
+Commit at 2024-08-12T22:24:23 - Hotfix for null reference bug
