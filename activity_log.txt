@@ -6792,3 +6792,4 @@ Commit at 2024-08-29T02:09:53 - WIP: experimenting with new layout
 Commit at 2024-08-30T02:09:34 - Refactor component architecture
 Commit at 2024-08-30T01:22:13 - WIP: experimenting with new layout
 Commit at 2024-08-30T22:27:00 - Improve UI spacing and layout
+Commit at 2024-08-30T22:58:59 - Update README with setup instructions
