@@ -6822,3 +6822,4 @@ Commit at 2024-09-16T20:45:34 - Update README with setup instructions
 Commit at 2024-09-17T07:25:53 - Hotfix for null reference bug
 Commit at 2024-09-16T22:33:49 - Refactor component architecture
 Commit at 2024-09-16T19:15:06 - Fix broken link in documentation
+Commit at 2024-09-17T01:47:09 - Update README with setup instructions
