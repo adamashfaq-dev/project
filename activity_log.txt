@@ -13816,3 +13816,4 @@ Commit at 2024-09-18T20:20:11 - Minor typo fixes
 Commit at 2024-09-19T09:33:50 - Clean up unused variables
 Commit at 2024-09-18T22:53:25 - Improve UI spacing and layout
 Commit at 2024-09-18T21:38:42 - Optimize query performance
+Commit at 2024-09-19T19:05:43 - Update README with setup instructions
