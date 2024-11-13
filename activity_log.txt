@@ -6903,3 +6903,4 @@ Commit at 2024-11-13T00:45:11 - WIP: experimenting with new layout
 Commit at 2024-11-12T23:07:11 - WIP: experimenting with new layout
 Commit at 2024-11-13T09:49:50 - Merge branch 'feature/update'
 Commit at 2024-11-12T23:30:56 - Hotfix for null reference bug
+Commit at 2024-11-13T02:27:53 - Add unit tests for core module
