@@ -6920,3 +6920,4 @@ Commit at 2024-11-16T02:45:33 - Update CI/CD pipeline config
 Commit at 2024-11-15T22:09:22 - Minor typo fixes
 Commit at 2024-11-18T21:47:40 - Hotfix for null reference bug
 Commit at 2024-11-18T22:29:43 - Add unit tests for core module
+Commit at 2024-11-19T02:24:03 - Update README with setup instructions
