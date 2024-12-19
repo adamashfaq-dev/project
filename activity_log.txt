@@ -6963,3 +6963,4 @@ Commit at 2024-12-17T03:09:50 - Merge branch 'feature/update'
 Commit at 2024-12-17T23:13:35 - Add unit tests for core module
 Commit at 2024-12-18T02:18:31 - Revert previous change
 Commit at 2024-12-17T23:44:50 - WIP: experimenting with new layout
+Commit at 2024-12-18T19:22:21 - Hotfix for null reference bug
