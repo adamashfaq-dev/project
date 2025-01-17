@@ -14007,3 +14007,4 @@ Commit at 2025-01-16T22:50:40 - WIP: experimenting with new layout
 Commit at 2025-01-17T08:18:46 - Merge branch 'feature/update'
 Commit at 2025-01-16T23:50:15 - Merge branch 'feature/update'
 Commit at 2025-01-16T21:27:43 - Minor typo fixes
+Commit at 2025-01-17T09:16:06 - Hotfix for null reference bug
