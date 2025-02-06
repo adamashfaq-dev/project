@@ -14029,3 +14029,4 @@ Commit at 2025-01-30T01:42:12 - Fix broken link in documentation
 Commit at 2025-01-31T03:54:47 - Improve UI spacing and layout
 Commit at 2025-01-30T23:26:09 - Patch security vulnerability
 Commit at 2025-02-05T02:39:41 - Update CI/CD pipeline config
+Commit at 2025-02-05T20:09:22 - Update README with setup instructions
