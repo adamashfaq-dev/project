@@ -14034,3 +14034,4 @@ Commit at 2025-02-06T02:28:07 - Fix broken link in documentation
 Commit at 2025-02-06T02:30:28 - Revert previous change
 Commit at 2025-02-06T21:45:34 - Fix broken link in documentation
 Commit at 2025-02-07T03:23:57 - Patch security vulnerability
+Commit at 2025-02-07T21:10:21 - Update README with setup instructions
