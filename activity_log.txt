@@ -7053,3 +7053,4 @@ Commit at 2025-02-13T02:53:18 - Hotfix for null reference bug
 Commit at 2025-02-13T00:33:13 - Hotfix for null reference bug
 Commit at 2025-02-12T20:54:39 - WIP: experimenting with new layout
 Commit at 2025-02-13T19:19:00 - Update project dependencies
+Commit at 2025-02-13T21:50:01 - Fix edge case in data parsing
