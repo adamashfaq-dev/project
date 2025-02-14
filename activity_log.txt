@@ -7056,3 +7056,4 @@ Commit at 2025-02-13T19:19:00 - Update project dependencies
 Commit at 2025-02-13T21:50:01 - Fix edge case in data parsing
 Commit at 2025-02-14T08:40:07 - Merge branch 'feature/update'
 Commit at 2025-02-14T02:47:06 - Optimize query performance
+Commit at 2025-02-14T06:12:30 - Update README with setup instructions
