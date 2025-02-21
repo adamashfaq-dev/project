@@ -7074,3 +7074,4 @@ Commit at 2025-02-20T03:08:10 - Clean up unused variables
 Commit at 2025-02-20T01:44:02 - Minor typo fixes
 Commit at 2025-02-19T19:03:03 - Refactor component architecture
 Commit at 2025-02-20T19:41:30 - Fix broken link in documentation
+Commit at 2025-02-20T20:36:18 - Update README with setup instructions
