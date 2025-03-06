@@ -7089,3 +7089,4 @@ Commit at 2025-03-04T21:41:31 - Clean up unused variables
 Commit at 2025-03-04T23:17:33 - Minor typo fixes
 Commit at 2025-03-05T02:02:02 - Improve UI spacing and layout
 Commit at 2025-03-05T23:23:48 - Add unit tests for core module
+Commit at 2025-03-06T00:33:06 - Fix broken link in documentation
