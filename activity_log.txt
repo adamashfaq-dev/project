@@ -7127,3 +7127,4 @@ Commit at 2025-03-19T01:28:52 - WIP: experimenting with new layout
 Commit at 2025-03-18T20:52:47 - Add unit tests for core module
 Commit at 2025-03-18T20:24:39 - Improve UI spacing and layout
 Commit at 2025-03-18T19:37:19 - Improve UI spacing and layout
+Commit at 2025-03-20T19:39:54 - Fix broken link in documentation
