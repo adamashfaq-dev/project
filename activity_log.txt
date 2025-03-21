@@ -7128,3 +7128,4 @@ Commit at 2025-03-18T20:52:47 - Add unit tests for core module
 Commit at 2025-03-18T20:24:39 - Improve UI spacing and layout
 Commit at 2025-03-18T19:37:19 - Improve UI spacing and layout
 Commit at 2025-03-20T19:39:54 - Fix broken link in documentation
+Commit at 2025-03-21T02:56:18 - Update README with setup instructions
