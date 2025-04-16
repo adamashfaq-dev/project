@@ -7172,3 +7172,4 @@ Commit at 2025-04-14T19:22:02 - Update project dependencies
 Commit at 2025-04-14T19:03:17 - WIP: experimenting with new layout
 Commit at 2025-04-16T07:44:29 - WIP: experimenting with new layout
 Commit at 2025-04-16T03:00:09 - Fix edge case in data parsing
+Commit at 2025-04-15T21:25:20 - Clean up unused variables
