@@ -7201,3 +7201,4 @@ Commit at 2025-04-24T03:23:29 - Optimize query performance
 Commit at 2025-04-24T20:21:29 - WIP: experimenting with new layout
 Commit at 2025-04-25T01:23:19 - Update project dependencies
 Commit at 2025-04-25T01:30:19 - Clean up unused variables
+Commit at 2025-04-25T23:17:50 - Improve UI spacing and layout
