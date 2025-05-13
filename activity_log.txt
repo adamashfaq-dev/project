@@ -7220,3 +7220,4 @@ Commit at 2025-05-10T03:59:08 - Hotfix for null reference bug
 Commit at 2025-05-13T01:03:31 - Improve UI spacing and layout
 Commit at 2025-05-13T02:50:08 - WIP: experimenting with new layout
 Commit at 2025-05-13T06:49:25 - Initial commit for new module
+Commit at 2025-05-12T20:37:50 - Update README with setup instructions
