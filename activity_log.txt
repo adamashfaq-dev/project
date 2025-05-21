@@ -14832,3 +14832,4 @@ Commit at 2025-05-19T19:23:23 - WIP: experimenting with new layout
 Commit at 2025-05-20T23:28:17 - Minor typo fixes
 Commit at 2025-05-20T20:43:00 - Clean up unused variables
 Commit at 2025-05-20T21:29:02 - Update project dependencies
+Commit at 2025-05-21T07:16:02 - Update README with setup instructions
