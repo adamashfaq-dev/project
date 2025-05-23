@@ -7250,3 +7250,4 @@ Commit at 2025-05-22T00:45:26 - Hotfix for null reference bug
 Commit at 2025-05-22T01:51:22 - Minor typo fixes
 Commit at 2025-05-23T09:09:22 - Fix broken link in documentation
 Commit at 2025-05-22T22:59:18 - Merge branch 'feature/update'
+Commit at 2025-05-23T00:47:28 - Add unit tests for core module
