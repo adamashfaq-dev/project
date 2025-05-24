@@ -14837,3 +14837,4 @@ Commit at 2025-05-21T21:25:31 - Add unit tests for core module
 Commit at 2025-05-21T19:43:50 - Initial commit for new module
 Commit at 2025-05-23T20:28:15 - Improve UI spacing and layout
 Commit at 2025-05-23T19:14:23 - Patch security vulnerability
+Commit at 2025-05-24T02:25:51 - Fix broken link in documentation
