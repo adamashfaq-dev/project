@@ -14884,3 +14884,4 @@ Commit at 2025-06-18T22:56:08 - Minor typo fixes
 Commit at 2025-06-19T01:30:47 - WIP: experimenting with new layout
 Commit at 2025-06-18T20:13:08 - Update project dependencies
 Commit at 2025-06-20T21:25:15 - Patch security vulnerability
+Commit at 2025-06-20T21:30:11 - Fix broken link in documentation
