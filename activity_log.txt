@@ -14290,3 +14290,4 @@ Commit at 2025-06-21T08:00:23 - Patch security vulnerability
 Commit at 2025-06-24T02:05:33 - Merge branch 'feature/update'
 Commit at 2025-06-25T00:41:02 - Fix broken link in documentation
 Commit at 2025-06-26T03:10:16 - Fix broken link in documentation
+Commit at 2025-06-25T20:11:55 - Update README with setup instructions
