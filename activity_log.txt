@@ -14298,3 +14298,4 @@ Commit at 2025-06-28T09:56:33 - Optimize query performance
 Commit at 2025-06-28T01:17:38 - Update README with setup instructions
 Commit at 2025-06-30T23:46:59 - Fix edge case in data parsing
 Commit at 2025-06-30T22:46:09 - Clean up unused variables
+Commit at 2025-07-03T00:05:53 - Add unit tests for core module
