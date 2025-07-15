@@ -14911,3 +14911,4 @@ Commit at 2025-07-11T03:44:29 - Update project dependencies
 Commit at 2025-07-12T09:29:06 - Initial commit for new module
 Commit at 2025-07-12T03:15:40 - Revert previous change
 Commit at 2025-07-14T20:54:39 - Minor typo fixes
+Commit at 2025-07-14T21:40:26 - Update README with setup instructions
