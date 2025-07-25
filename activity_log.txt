@@ -14935,3 +14935,4 @@ Commit at 2025-07-22T01:11:35 - Fix edge case in data parsing
 Commit at 2025-07-23T23:54:06 - Hotfix for null reference bug
 Commit at 2025-07-24T09:28:18 - Revert previous change
 Commit at 2025-07-24T03:27:58 - Revert previous change
+Commit at 2025-07-25T03:19:57 - Update README with setup instructions
