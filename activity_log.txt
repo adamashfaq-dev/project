@@ -14353,3 +14353,4 @@ Commit at 2025-07-24T19:55:41 - WIP: experimenting with new layout
 Commit at 2025-07-26T22:28:26 - Improve UI spacing and layout
 Commit at 2025-07-28T21:06:40 - Hotfix for null reference bug
 Commit at 2025-07-29T23:12:36 - Update project dependencies
+Commit at 2025-07-29T21:24:35 - Update CI/CD pipeline config
