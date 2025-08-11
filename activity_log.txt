@@ -14366,3 +14366,4 @@ Commit at 2025-08-09T03:45:05 - Optimize query performance
 Commit at 2025-08-11T02:16:16 - Improve UI spacing and layout
 Commit at 2025-08-11T01:02:32 - Merge branch 'feature/update'
 Commit at 2025-08-11T03:14:09 - Merge branch 'feature/update'
+Commit at 2025-08-10T22:56:17 - Update README with setup instructions
