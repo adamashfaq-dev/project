@@ -14976,3 +14976,4 @@ Commit at 2025-08-13T20:10:32 - Update project dependencies
 Commit at 2025-08-13T19:57:35 - Initial commit for new module
 Commit at 2025-08-15T00:25:01 - Hotfix for null reference bug
 Commit at 2025-08-15T03:30:07 - WIP: experimenting with new layout
+Commit at 2025-08-15T00:39:56 - Add unit tests for core module
