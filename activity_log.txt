@@ -14978,3 +14978,4 @@ Commit at 2025-08-15T00:25:01 - Hotfix for null reference bug
 Commit at 2025-08-15T03:30:07 - WIP: experimenting with new layout
 Commit at 2025-08-15T00:39:56 - Add unit tests for core module
 Commit at 2025-08-14T19:05:12 - Clean up unused variables
+Commit at 2025-08-19T21:34:23 - Update README with setup instructions
