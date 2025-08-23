@@ -14397,3 +14397,4 @@ Commit at 2025-08-22T09:16:01 - Implement error handling middleware
 Commit at 2025-08-21T19:11:10 - Update project dependencies
 Commit at 2025-08-21T22:00:31 - Refactor component architecture
 Commit at 2025-08-21T21:44:04 - WIP: experimenting with new layout
+Commit at 2025-08-23T06:35:45 - Fix broken link in documentation
