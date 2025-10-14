@@ -7488,3 +7488,4 @@ Commit at 2025-10-10T20:13:20 - Update project dependencies
 Commit at 2025-10-11T00:17:24 - Fix broken link in documentation
 Commit at 2025-10-14T01:16:39 - Update README with setup instructions
 Commit at 2025-10-13T20:45:46 - Minor typo fixes
+Commit at 2025-10-13T20:25:33 - Clean up unused variables
