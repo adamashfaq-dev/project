@@ -7573,3 +7573,4 @@ Commit at 2025-11-25T22:09:56 - Patch security vulnerability
 Commit at 2025-11-26T02:23:53 - Fix edge case in data parsing
 Commit at 2025-11-26T21:11:58 - Clean up unused variables
 Commit at 2025-11-28T20:47:50 - Fix edge case in data parsing
+Commit at 2025-11-28T20:51:07 - Update README with setup instructions
