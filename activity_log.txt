@@ -7716,3 +7716,4 @@ Commit at 2026-02-27T07:51:04 - Revert previous change
 Commit at 2026-02-28T03:55:16 - Minor typo fixes
 Commit at 2026-03-03T22:16:39 - Merge branch 'feature/update'
 Commit at 2026-03-05T01:26:28 - Patch security vulnerability
+Commit at 2026-03-06T03:09:46 - Update README with setup instructions
