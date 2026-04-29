@@ -7812,3 +7812,4 @@ Commit at 2026-04-23T23:30:47 - Initial commit for new module
 Commit at 2026-04-25T01:28:52 - Initial commit for new module
 Commit at 2026-04-24T23:21:39 - Improve UI spacing and layout
 Commit at 2026-04-28T03:49:04 - WIP: experimenting with new layout
+Commit at 2026-04-29T09:06:54 - Add unit tests for core module
