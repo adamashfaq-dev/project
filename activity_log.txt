@@ -7834,3 +7834,4 @@ Commit at 2026-05-12T22:14:47 - Improve UI spacing and layout
 Commit at 2026-05-12T19:15:37 - Optimize query performance
 Commit at 2026-05-12T19:56:18 - Revert previous change
 Commit at 2026-05-14T03:39:51 - Update project dependencies
+Commit at 2026-05-14T08:38:21 - Fix broken link in documentation
