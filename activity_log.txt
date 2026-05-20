@@ -15408,3 +15408,4 @@ Commit at 2026-05-18T21:31:30 - Patch security vulnerability
 Commit at 2026-05-19T01:53:07 - Update project dependencies
 Commit at 2026-05-18T22:57:14 - Fix broken link in documentation
 Commit at 2026-05-18T23:46:36 - Optimize query performance
+Commit at 2026-05-20T00:25:15 - Update README with setup instructions
