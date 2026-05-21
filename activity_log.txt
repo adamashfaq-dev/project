@@ -7844,3 +7844,4 @@ Commit at 2026-05-14T21:54:01 - Merge branch 'feature/update'
 Commit at 2026-05-18T21:28:47 - Update project dependencies
 Commit at 2026-05-18T19:24:23 - WIP: experimenting with new layout
 Commit at 2026-05-19T01:47:03 - Clean up unused variables
+Commit at 2026-05-21T00:41:22 - Fix broken link in documentation
