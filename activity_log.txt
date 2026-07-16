@@ -15509,3 +15509,4 @@ Commit at 2026-07-15T03:24:44 - Optimize query performance
 Commit at 2026-07-15T20:41:41 - Add unit tests for core module
 Commit at 2026-07-15T20:14:03 - Add unit tests for core module
 Commit at 2026-07-15T19:55:33 - Initial commit for new module
+Commit at 2026-07-16T03:07:36 - Update README with setup instructions
