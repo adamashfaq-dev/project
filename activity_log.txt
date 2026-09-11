@@ -8040,3 +8040,4 @@ Commit at 2026-09-09T02:25:25 - Hotfix for null reference bug
 Commit at 2026-09-10T01:43:20 - Clean up unused variables
 Commit at 2026-09-10T01:52:19 - Optimize query performance
 Commit at 2026-09-09T20:55:23 - Improve UI spacing and layout
+Commit at 2026-09-10T19:21:04 - Update README with setup instructions
