@@ -15610,3 +15610,4 @@ Commit at 2026-09-15T03:37:04 - Clean up unused variables
 Commit at 2026-09-14T21:51:59 - Initial commit for new module
 Commit at 2026-09-14T19:22:37 - Update project dependencies
 Commit at 2026-09-14T23:36:49 - WIP: experimenting with new layout
+Commit at 2026-09-14T21:50:55 - Add unit tests for core module
