@@ -15630,3 +15630,4 @@ Commit at 2026-09-19T03:08:05 - Add unit tests for core module
 Commit at 2026-09-21T21:01:02 - Merge branch 'feature/update'
 Commit at 2026-09-21T22:35:42 - Fix edge case in data parsing
 Commit at 2026-09-22T01:21:11 - Refactor component architecture
+Commit at 2026-09-21T19:20:39 - Update README with setup instructions
