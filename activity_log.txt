@@ -15685,3 +15685,4 @@ Commit at 2026-10-22T19:33:16 - Improve UI spacing and layout
 Commit at 2026-10-28T00:26:09 - Fix edge case in data parsing
 Commit at 2026-10-28T22:22:54 - Add unit tests for core module
 Commit at 2026-10-29T22:57:24 - Initial commit for new module
+Commit at 2026-11-02T00:49:32 - Update README with setup instructions
