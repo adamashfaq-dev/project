@@ -8143,3 +8143,4 @@ Commit at 2026-11-05T03:14:52 - Improve UI spacing and layout
 Commit at 2026-11-04T22:18:18 - WIP: experimenting with new layout
 Commit at 2026-11-06T23:24:47 - Merge branch 'feature/update'
 Commit at 2026-11-06T23:30:56 - WIP: experimenting with new layout
+Commit at 2026-11-06T19:33:55 - Update README with setup instructions
