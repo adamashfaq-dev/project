@@ -8155,3 +8155,4 @@ Commit at 2026-11-12T00:59:29 - Revert previous change
 Commit at 2026-11-13T21:22:37 - Improve UI spacing and layout
 Commit at 2026-11-14T07:16:54 - Update CI/CD pipeline config
 Commit at 2026-11-14T06:53:29 - Refactor component architecture
+Commit at 2026-11-13T23:36:09 - Update README with setup instructions
