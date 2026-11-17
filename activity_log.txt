@@ -15714,3 +15714,4 @@ Commit at 2026-11-13T22:20:57 - Improve UI spacing and layout
 Commit at 2026-11-17T02:46:02 - WIP: experimenting with new layout
 Commit at 2026-11-17T01:09:01 - Minor typo fixes
 Commit at 2026-11-17T03:31:44 - Add unit tests for core module
+Commit at 2026-11-17T02:28:01 - Update README with setup instructions
